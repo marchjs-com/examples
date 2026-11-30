@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sürükle bırak sayfa tasarımı: her bileşen palette, sayfanın kendisi tuval, katmanlar ve özellik denetçisi; her işlem .tsx dosyasına temiz kod yazar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CardDesigner.tsx",
+			"src": "examples://components/ui-designer/CardDesigner.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CafePageBuilder.tsx",
+			"src": "examples://components/ui-designer/CafePageBuilder.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UiDesignerLab.tsx",
+			"src": "examples://components/ui-designer/UiDesignerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UiDesignerLab.test.tsx",
+			"src": "examples://components/ui-designer/UiDesignerLab.test.tsx"
+		}
+	]
+}

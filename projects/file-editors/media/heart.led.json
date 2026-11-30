@@ -1,0 +1,11 @@
+{
+  "fps": 3,
+  "palette": {
+    "r": "#ff3b5c",
+    "p": "#ff8fab"
+  },
+  "frames": [
+    [".rr.rr..", "rrrrrrr.", "rrrrrrr.", ".rrrrr..", "..rrr...", "...r....", "........", "........"],
+    [".pp.pp..", "prrprrp.", "rrrrrrr.", ".rrrrr..", "..rrr...", "...r....", "........", "........"]
+  ]
+}

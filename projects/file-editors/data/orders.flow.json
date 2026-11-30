@@ -1,0 +1,39 @@
+{
+  "schema": "march.flow/v1",
+  "name": "New order",
+  "nodes": [
+    {
+      "id": "n1",
+      "type": "order-in",
+      "label": "Order received",
+      "x": 40,
+      "y": 80
+    },
+    {
+      "id": "n2",
+      "type": "check-stock",
+      "label": "Check stock",
+      "x": 300,
+      "y": 80
+    },
+    {
+      "id": "n3",
+      "type": "notify",
+      "label": "Tell the customer",
+      "x": 560,
+      "y": 80
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "n1.out",
+      "to": "n2.in"
+    },
+    {
+      "id": "e2",
+      "from": "n2.out",
+      "to": "n3.in"
+    }
+  ]
+}

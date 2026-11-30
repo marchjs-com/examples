@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ada",
+      "role": "Designer"
+    },
+    {
+      "id": 2,
+      "name": "Can",
+      "role": "Developer"
+    },
+    {
+      "id": 3,
+      "name": "Elif",
+      "role": "Product"
+    }
+  ],
+  "teams": [
+    {
+      "id": "core",
+      "members": [1, 2]
+    }
+  ]
+}

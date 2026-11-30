@@ -1,0 +1,16 @@
+{
+  "en": {
+    "chart": "Sales by quarter",
+    "led": "LED sprite",
+    "palette": "Brand palette",
+    "people": "Mock users",
+    "subtitle": "Every card reads a file you can edit in its own editor."
+  },
+  "tr": {
+    "chart": "Çeyreklere göre satış",
+    "led": "LED çizimi",
+    "palette": "Marka paleti",
+    "people": "Örnek kullanıcılar",
+    "subtitle": "Her kart, kendi düzenleyicisinde değiştirebileceğin bir dosyayı okur."
+  }
+}

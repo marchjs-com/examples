@@ -1,0 +1,21 @@
+{
+  "name": "Brand",
+  "colors": [
+    {
+      "name": "Sunset",
+      "value": "#f2801f"
+    },
+    {
+      "name": "Berry",
+      "value": "#d6336c"
+    },
+    {
+      "name": "Sea",
+      "value": "#1c7ed6"
+    },
+    {
+      "name": "Leaf",
+      "value": "#2f9e44"
+    }
+  ]
+}
