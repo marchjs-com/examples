@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Tarayıcıda git: değişiklikler, parça parça hazırlama, commit, geçmiş grafiği, dallar, çakışma çözücü, GitHub.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PoemDrafts.tsx",
+			"src": "examples://components/source-control/PoemDrafts.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProjectRepo.tsx",
+			"src": "examples://components/source-control/ProjectRepo.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SourceControlLab.tsx",
+			"src": "examples://components/source-control/SourceControlLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SourceControlLab.test.tsx",
+			"src": "examples://components/source-control/SourceControlLab.test.tsx"
+		}
+	]
+}
