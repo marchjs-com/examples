@@ -1,0 +1,72 @@
+/* Styles of the redesign page: the page frame, the drawn product mock, and the small before / after screens of
+   screens.tsx (.sc-rd-…). The blocks style themselves. Theme tokens only (var(--m-…)), so the page follows the light
+   / dark theme and any theme you load. */
+
+/* the page frame: clips horizontal overflow without breaking position: sticky */
+.sc-sample-page { position: relative; min-width: 0; overflow-x: clip; background: var(--m-bg); }
+
+/* product mock: a small app drawn with markup (data/demo-kit.tsx › MockApp) */
+.sc-mock { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); aspect-ratio: 16 / 10; width: 100%; background: var(--m-surface); color: var(--m-text); font-size: 0; }
+.sc-mock i, .sc-mock b { display: block; }
+.sc-mock-side { display: flex; flex-direction: column; align-items: center; gap: .6rem; padding: .8rem 0; border-inline-end: 1px solid var(--m-border); background: var(--m-surface-2); }
+.sc-mock-logo { width: 1.5rem; height: 1.5rem; border-radius: .45rem; background: var(--m-brand-gradient); margin-block-end: .4rem; }
+.sc-mock-nav { width: 1.4rem; height: .5rem; border-radius: 99px; background: var(--m-border); }
+.sc-mock-nav.is-on { background: var(--m-accent, var(--m-primary)); }
+.sc-mock-main { display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; gap: 4%; padding: 3.5%; min-width: 0; }
+.sc-mock-top { display: flex; justify-content: space-between; align-items: center; }
+.sc-mock-search { width: 38%; height: .9rem; border-radius: 99px; background: var(--m-surface-2); border: 1px solid var(--m-border); }
+.sc-mock-avatar { width: 1.3rem; height: 1.3rem; border-radius: 50%; background: var(--m-brand-gradient); }
+.sc-mock-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3%; }
+.sc-mock-kpi { display: flex; flex-direction: column; gap: .35rem; padding: 7%; border-radius: .6rem; border: 1px solid var(--m-border); background: var(--m-bg); }
+.sc-mock-line { height: .35rem; width: 55%; border-radius: 99px; background: var(--m-border); }
+.sc-mock-num { height: .8rem; width: 70%; border-radius: 99px; }
+.sc-mock-num.c1 { background: var(--m-brand-orange, var(--m-cat-1)); } .sc-mock-num.c2 { background: var(--m-brand-blue, var(--m-cat-2)); } .sc-mock-num.c3 { background: var(--m-brand-green, var(--m-cat-3)); }
+.sc-mock-spark { height: .45rem; width: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--m-surface-2), color-mix(in srgb, var(--m-accent, var(--m-primary)) 35%, transparent)); }
+.sc-mock-chart { display: flex; align-items: flex-end; gap: 2.2%; padding: 3%; border-radius: .6rem; border: 1px solid var(--m-border); background: var(--m-bg); min-height: 0; }
+.sc-mock-chart i { flex: 1 1 0; height: var(--h); border-radius: .3rem .3rem 0 0; background: linear-gradient(180deg, var(--m-accent, var(--m-primary)), color-mix(in srgb, var(--m-accent, var(--m-primary)) 25%, transparent)); }
+.sc-mock-rows { display: grid; gap: .4rem; }
+.sc-mock-row { display: flex; align-items: center; gap: 3%; }
+.sc-mock-dot { width: .7rem; height: .7rem; border-radius: 50%; background: var(--m-border-strong); }
+.sc-mock-row .sc-mock-line { flex: 1; }
+.sc-mock-pill { width: 12%; height: .55rem; border-radius: 99px; background: color-mix(in srgb, var(--m-success) 45%, transparent); }
+
+
+/* the "before" side of the whole-screen comparison: the same mock, greyed out */
+.sc-ba-old { filter: grayscale(1) contrast(.82) brightness(1.04); }
+
+/* the comparisons: a big one, a three-column grid of small ones (one column on narrow pages; the @container rule
+   follows the width of the site frame, the @media rule the window), and the old / new screens */
+.sc-rd-hero { box-shadow: var(--m-shadow-4); }
+.sc-rd-tip { margin: var(--m-space-3) 0 0; text-align: center; font-size: var(--m-text-sm); }
+.sc-rd-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--m-space-5); }
+@media (max-width: 900px) { .sc-rd-grid { grid-template-columns: minmax(0, 1fr); } }
+@container m-site (max-width: 900px) { .sc-rd-grid { grid-template-columns: minmax(0, 1fr); } }
+.sc-rd-fig { margin: 0; display: grid; gap: var(--m-space-3); }
+.sc-rd-fig .m-ba { box-shadow: var(--m-shadow-2); }
+.sc-rd-fig figcaption { font-size: var(--m-text-sm); color: var(--m-muted); line-height: 1.5; }
+.sc-rd-fig figcaption b { display: block; color: var(--m-text); font-size: var(--m-text-md); }
+.sc-rd-feed, .sc-rd-profile, .sc-rd-read { box-sizing: border-box; block-size: 100%; inline-size: 100%; background: var(--m-surface); color: var(--m-text); }
+.sc-rd-feed { display: grid; align-content: space-evenly; gap: var(--m-space-2); padding: var(--m-space-5) var(--m-space-4); }
+.sc-rd-feed.is-old { gap: 0; background: var(--m-surface-2); font-size: var(--m-text-xs); filter: grayscale(1); }
+.sc-rd-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--m-space-2); padding: .35rem .2rem; border-block-end: 1px solid var(--m-border); }
+.sc-rd-row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sc-rd-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .2rem var(--m-space-3); padding: var(--m-space-2) var(--m-space-3); border-radius: var(--m-radius-3); background: var(--m-bg); box-shadow: var(--m-shadow-1); font-size: var(--m-text-xs); }
+.sc-rd-card div { display: grid; min-width: 0; }
+.sc-rd-card span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--m-muted); }
+.sc-rd-card small { padding: .1rem .5rem; border-radius: var(--m-radius-full); background: var(--m-surface-2); }
+.sc-rd-av { display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border-radius: 50%; background: var(--m-border); color: var(--m-bg); font-style: normal; font-weight: var(--m-weight-semibold); }
+.sc-rd-av.c1 { background: var(--m-brand-orange, var(--m-primary)); } .sc-rd-av.c2 { background: var(--m-brand-blue, var(--m-primary)); } .sc-rd-av.c3 { background: var(--m-brand-green, var(--m-primary)); }
+.sc-rd-profile { display: grid; justify-items: center; align-content: center; gap: var(--m-space-1); padding: var(--m-space-4); text-align: center; font-size: var(--m-text-sm); }
+.sc-rd-profile.is-old { background: var(--m-surface-2); filter: grayscale(1); }
+.sc-rd-profile.is-old span { font-size: var(--m-text-xs); color: var(--m-muted); }
+.sc-rd-profile.is-new { align-content: start; padding: 0 0 var(--m-space-3); }
+.sc-rd-cover { inline-size: 100%; block-size: 5.5rem; background: var(--m-brand-gradient); }
+.sc-rd-profile.is-new .sc-rd-av { inline-size: 3.2rem; block-size: 3.2rem; margin-block-start: -1.8rem; border: 3px solid var(--m-surface); font-size: var(--m-text-lg); }
+.sc-rd-profile.is-new > span { color: var(--m-muted); }
+.sc-rd-nums { display: flex; gap: var(--m-space-4); margin-block-start: var(--m-space-2); }
+.sc-rd-nums p { margin: 0; display: grid; font-size: var(--m-text-xs); color: var(--m-muted); }
+.sc-rd-nums b { font-size: var(--m-text-lg); color: var(--m-text); }
+.sc-rd-read { display: grid; align-content: center; padding: var(--m-space-4) var(--m-space-5); }
+.sc-rd-read p { margin: 0; }
+.sc-rd-read.is-old { background: var(--m-surface-2); font-size: var(--m-text-xs); line-height: 1.25; color: var(--m-muted); text-align: justify; }
+.sc-rd-read.is-new { font-size: var(--m-text-lg); line-height: 1.6; }

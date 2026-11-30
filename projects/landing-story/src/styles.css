@@ -1,0 +1,17 @@
+/* Styles of the story page: the page frame, the width of the story, and the decorative scenes of the passages
+   (data/saturday.tsx › Scene). BranchingStory styles itself. Theme tokens only (var(--m-…)); the scenes take their
+   colour from --m-accent, which BranchingStory sets from each passage's `color`. */
+
+/* the page frame: clips horizontal overflow without breaking position: sticky */
+.sc-sample-page { position: relative; min-width: 0; overflow-x: clip; background: var(--m-bg); }
+
+/* the story column and the scenes: three soft shapes and a big label in the passage colour (markup only, no images) */
+.sc-bs-scene { position: relative; display: grid; place-items: center; min-block-size: 12rem; block-size: 100%; overflow: hidden; border-radius: var(--m-radius-3); background: radial-gradient(120% 90% at 20% 10%, color-mix(in srgb, var(--m-accent, var(--m-primary)) 55%, transparent), transparent 60%), linear-gradient(160deg, color-mix(in srgb, var(--m-accent, var(--m-primary)) 28%, var(--m-surface-2)), var(--m-surface-2)); }
+.sc-bs-scene i { position: absolute; border-radius: 50%; background: color-mix(in srgb, var(--m-accent, var(--m-primary)) 35%, transparent); }
+.sc-bs-scene i:nth-child(1) { inline-size: 9rem; block-size: 9rem; inset-block-start: -2rem; inset-inline-end: -1rem; }
+.sc-bs-scene i:nth-child(2) { inline-size: 5rem; block-size: 5rem; inset-block-end: 1rem; inset-inline-start: 1.5rem; opacity: .7; }
+.sc-bs-scene i:nth-child(3) { inline-size: 2.5rem; block-size: 2.5rem; inset-block-start: 40%; inset-inline-start: 45%; opacity: .5; }
+.sc-bs-scene span { position: relative; font-size: var(--m-text-4xl); font-weight: var(--m-weight-bold, 700); color: var(--m-accent-text, var(--m-text)); letter-spacing: -.02em; }
+.sc-bs-wave i:nth-child(2), .sc-bs-table i:nth-child(1) { border-radius: var(--m-radius-4); }
+.sc-bs-dice i { border-radius: var(--m-radius-3); transform: rotate(18deg); }
+.sc-story-wrap { max-inline-size: 64rem; margin-inline: auto; }

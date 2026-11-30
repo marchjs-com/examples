@@ -1,0 +1,27 @@
+{
+	"name": "landing-honest",
+	"title": "Herkes için değil",
+	"description": "Anti-landing: önce kimin için olmadığı (işaretle, sonucu gör), geride kalınan satırlarıyla karşılaştırma.",
+	"kind": "website",
+	"entry": "src/main.tsx",
+	"tags": [
+		"landing",
+		"anti-landing",
+		"comparison"
+	],
+	"blocks": [
+		"NotForYou",
+		"HonestCompare",
+		"SiteNav",
+		"Hero",
+		"CtaBand",
+		"SiteFooter",
+		"SiteSection"
+	],
+	"features": [
+		"self-check list with toggle cards and a verdict",
+		"honest comparison table with notes where the product is behind",
+		"behind-only filter",
+		"plain call to action"
+	]
+}

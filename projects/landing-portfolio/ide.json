@@ -1,0 +1,51 @@
+{
+	"layout": "project",
+	"description": "Süzgeçli proje ızgarası, kapağın ayrıntı sayfasına büyüdüğü geçiş, yatay vaka şeridi, deneyim çizelgesi, iletişim formu.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "march.project.json",
+			"src": "examples://projects/landing-portfolio/march.project.json"
+		},
+		{
+			"type": "code",
+			"name": "README.md",
+			"src": "examples://projects/landing-portfolio/README.md"
+		},
+		{
+			"type": "code",
+			"name": "src/main.tsx",
+			"src": "examples://projects/landing-portfolio/src/main.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/about.ts",
+			"src": "examples://projects/landing-portfolio/src/data/about.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/details.tsx",
+			"src": "examples://projects/landing-portfolio/src/data/details.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/projects.tsx",
+			"src": "examples://projects/landing-portfolio/src/data/projects.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/detail.tsx",
+			"src": "examples://projects/landing-portfolio/src/detail.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/more.tsx",
+			"src": "examples://projects/landing-portfolio/src/more.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/styles.css",
+			"src": "examples://projects/landing-portfolio/src/styles.css"
+		}
+	]
+}

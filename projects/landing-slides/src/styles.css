@@ -1,0 +1,38 @@
+/* Styles of the slides project: the page around the deck and the few classes the slides use. The deck itself
+   (stage, controls, speaker view, print layout) is styled by Presentation. Theme tokens only (var(--m-…)). */
+
+/* the page: a centred column with the title, the deck, the speaker view button and the help line */
+.sc-sample-slides { display: flex; flex-direction: column; gap: var(--m-space-3); max-width: 72rem; margin-inline: auto; padding: var(--m-space-5) var(--m-space-4); }
+.sc-sample-slides > .m-btn { align-self: center; }
+.sc-slides-title { margin: 0; font-size: var(--m-text-xl); }
+.sc-slides-help { margin: 0; text-align: center; font-size: var(--m-text-sm); }
+
+/* slide type: cqw is a percentage of the stage width, so the text scales with the 16:9 stage */
+.sc-deck-kicker { font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 1.6cqw; }
+.sc-deck-title { font-size: 6.2cqw !important; line-height: 1.02; }
+.sc-deck-mock { border-radius: 1.2cqw; overflow: hidden; box-shadow: var(--m-shadow-3); }
+
+/* product mock: a small app drawn with markup (data/demo-kit.tsx › MockApp) */
+.sc-mock { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); aspect-ratio: 16 / 10; width: 100%; background: var(--m-surface); color: var(--m-text); font-size: 0; }
+.sc-mock i, .sc-mock b { display: block; }
+.sc-mock-side { display: flex; flex-direction: column; align-items: center; gap: .6rem; padding: .8rem 0; border-inline-end: 1px solid var(--m-border); background: var(--m-surface-2); }
+.sc-mock-logo { width: 1.5rem; height: 1.5rem; border-radius: .45rem; background: var(--m-brand-gradient); margin-block-end: .4rem; }
+.sc-mock-nav { width: 1.4rem; height: .5rem; border-radius: 99px; background: var(--m-border); }
+.sc-mock-nav.is-on { background: var(--m-accent, var(--m-primary)); }
+.sc-mock-main { display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; gap: 4%; padding: 3.5%; min-width: 0; }
+.sc-mock-top { display: flex; justify-content: space-between; align-items: center; }
+.sc-mock-search { width: 38%; height: .9rem; border-radius: 99px; background: var(--m-surface-2); border: 1px solid var(--m-border); }
+.sc-mock-avatar { width: 1.3rem; height: 1.3rem; border-radius: 50%; background: var(--m-brand-gradient); }
+.sc-mock-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3%; }
+.sc-mock-kpi { display: flex; flex-direction: column; gap: .35rem; padding: 7%; border-radius: .6rem; border: 1px solid var(--m-border); background: var(--m-bg); }
+.sc-mock-line { height: .35rem; width: 55%; border-radius: 99px; background: var(--m-border); }
+.sc-mock-num { height: .8rem; width: 70%; border-radius: 99px; }
+.sc-mock-num.c1 { background: var(--m-brand-orange, var(--m-cat-1)); } .sc-mock-num.c2 { background: var(--m-brand-blue, var(--m-cat-2)); } .sc-mock-num.c3 { background: var(--m-brand-green, var(--m-cat-3)); }
+.sc-mock-spark { height: .45rem; width: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--m-surface-2), color-mix(in srgb, var(--m-accent, var(--m-primary)) 35%, transparent)); }
+.sc-mock-chart { display: flex; align-items: flex-end; gap: 2.2%; padding: 3%; border-radius: .6rem; border: 1px solid var(--m-border); background: var(--m-bg); min-height: 0; }
+.sc-mock-chart i { flex: 1 1 0; height: var(--h); border-radius: .3rem .3rem 0 0; background: linear-gradient(180deg, var(--m-accent, var(--m-primary)), color-mix(in srgb, var(--m-accent, var(--m-primary)) 25%, transparent)); }
+.sc-mock-rows { display: grid; gap: .4rem; }
+.sc-mock-row { display: flex; align-items: center; gap: 3%; }
+.sc-mock-dot { width: .7rem; height: .7rem; border-radius: 50%; background: var(--m-border-strong); }
+.sc-mock-row .sc-mock-line { flex: 1; }
+.sc-mock-pill { width: 12%; height: .55rem; border-radius: 99px; background: color-mix(in srgb, var(--m-success) 45%, transparent); }

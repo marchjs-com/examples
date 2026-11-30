@@ -1,0 +1,36 @@
+{
+	"layout": "project",
+	"description": "Özellik listesi yerine oynanan bir hafta sonu: her seçim ürünün başka bir yüzünü gösterir; geri sarılan yol, bulunan sonlar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "march.project.json",
+			"src": "examples://projects/landing-story/march.project.json"
+		},
+		{
+			"type": "code",
+			"name": "README.md",
+			"src": "examples://projects/landing-story/README.md"
+		},
+		{
+			"type": "code",
+			"name": "src/main.tsx",
+			"src": "examples://projects/landing-story/src/main.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/footer.ts",
+			"src": "examples://projects/landing-story/src/data/footer.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/saturday.tsx",
+			"src": "examples://projects/landing-story/src/data/saturday.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/styles.css",
+			"src": "examples://projects/landing-story/src/styles.css"
+		}
+	]
+}

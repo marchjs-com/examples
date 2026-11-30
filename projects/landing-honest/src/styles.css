@@ -1,0 +1,4 @@
+/* Styles of the honest page. Every section is a March block that styles itself, so only the page frame is left here:
+   it clips horizontal overflow without breaking position: sticky and paints the theme background. Theme tokens only
+   (var(--m-…)), so the page follows the light / dark theme and any theme you load. */
+.sc-sample-page { position: relative; min-width: 0; overflow-x: clip; background: var(--m-bg); }
