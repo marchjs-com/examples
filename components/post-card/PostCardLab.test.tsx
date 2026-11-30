@@ -15,12 +15,14 @@ import { test, expect, renderTest } from "march/testing"
 import { PostCardLab } from "./PostCardLab.tsx"
 
 // Pressing the like button calls onLike: the Lab logs it, the count grows from 41 to 42 and aria-pressed turns true
-// (that attribute is how assistive technology learns the state).
+// (that attribute is how assistive technology learns the state). The button's accessible name is the label followed by
+// the count ("Beğen, 41"), so a screen reader hears the number too; the test finds the button by that name.
 test("Beğen'e basınca onLike sayıyı bir artırır ve düğme basılı durur", async () => {
   const s = renderTest(() => <PostCardLab />)
-  const like = await s.click("Beğen")
+  const like = await s.click("Beğen, 41")
   expect(s.sees("beğenildi")).toBe(true)
   expect(like.getAttribute("aria-pressed")).toBe("true")
+  expect(like.getAttribute("aria-label")).toBe("Beğen, 42")
   expect(s.sees("42")).toBe(true)
 })
 

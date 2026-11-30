@@ -69,7 +69,7 @@ export function CafePageBuilder() {
     {/* The builder's own bar: undo lives on the canvas bar; here are the page-level actions. */}
     <Toolbar label="Sayfa">
       <Button size="sm" variant="secondary" on:click={() => { $showCode = !$showCode }}>{() => ($showCode ? "Kodu gizle" : "Kodu göster")}</Button>
-      <Button size="sm" variant="ghost" on:click={() => { void navigator.clipboard?.writeText($page).then(() => toast("TSX kopyalandı")) }}>TSX'i kopyala</Button>
+      <Button size="sm" variant="ghost" on:click={() => { void navigator.clipboard?.writeText($page).then(() => toast("TSX kopyalandı")) }}>{"TSX'i kopyala"}</Button>
       <Button size="sm" variant="ghost" on:click={() => { designer.commit(FIRST, "Baştan başla", null) }}>Baştan başla</Button>
     </Toolbar>
     {/* The designer: categories orders and names the palette's groups. The default devices (desktop, tablet,

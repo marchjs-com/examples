@@ -73,7 +73,7 @@ export function SourceControlLab() {
       <Button onClick={editFiles}>Dosyaları değiştir</Button>
       <Button onClick={makeConflict}>Çakışma oluştur</Button>
       <Button onClick={stashWork}>İşi rafa kaldır</Button>
-      <Segmented label="Bölümler" value={sections} options={[{ value: "all", label: "hepsi" }, { value: "work", label: "değişiklik + geçmiş" }]} />
+      <Segmented aria-label="Bölümler" value={sections} options={[{ value: "all", label: "hepsi" }, { value: "work", label: "değişiklik + geçmiş" }]} />
       <Toggle label="Hareket" value={motion} />
       <Toggle label="Türkçe metinler" value={turkish} />
     </div>
