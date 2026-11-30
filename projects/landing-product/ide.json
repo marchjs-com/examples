@@ -1,0 +1,71 @@
+{
+	"layout": "project",
+	"description": "Yüzen menü, kaydırınca düzleşen ürün karesi, bento, hikâye, fiyatlar, yorum duvarı, SSS ve altbilgi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "march.project.json",
+			"src": "examples://projects/landing-product/march.project.json"
+		},
+		{
+			"type": "code",
+			"name": "README.md",
+			"src": "examples://projects/landing-product/README.md"
+		},
+		{
+			"type": "code",
+			"name": "src/main.tsx",
+			"src": "examples://projects/landing-product/src/main.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/demo-kit.tsx",
+			"src": "examples://projects/landing-product/src/data/demo-kit.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/faq.ts",
+			"src": "examples://projects/landing-product/src/data/faq.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/features.ts",
+			"src": "examples://projects/landing-product/src/data/features.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/footer.ts",
+			"src": "examples://projects/landing-product/src/data/footer.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/pricing.ts",
+			"src": "examples://projects/landing-product/src/data/pricing.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/stats.ts",
+			"src": "examples://projects/landing-product/src/data/stats.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/story.tsx",
+			"src": "examples://projects/landing-product/src/data/story.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/testimonials.ts",
+			"src": "examples://projects/landing-product/src/data/testimonials.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/more.tsx",
+			"src": "examples://projects/landing-product/src/more.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/styles.css",
+			"src": "examples://projects/landing-product/src/styles.css"
+		}
+	]
+}

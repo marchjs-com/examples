@@ -1,0 +1,36 @@
+{
+	"layout": "project",
+	"description": "Sen bakarken büyüyen sayaçlar ve durmadan gelen etkinlik duvarı: sayfa kalabalık olduğunu söylemez, gösterir.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "march.project.json",
+			"src": "examples://projects/landing-live/march.project.json"
+		},
+		{
+			"type": "code",
+			"name": "README.md",
+			"src": "examples://projects/landing-live/README.md"
+		},
+		{
+			"type": "code",
+			"name": "src/main.tsx",
+			"src": "examples://projects/landing-live/src/main.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/activity.ts",
+			"src": "examples://projects/landing-live/src/data/activity.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/footer.ts",
+			"src": "examples://projects/landing-live/src/data/footer.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/styles.css",
+			"src": "examples://projects/landing-live/src/styles.css"
+		}
+	]
+}

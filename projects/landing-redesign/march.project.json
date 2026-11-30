@@ -1,0 +1,29 @@
+{
+	"name": "landing-redesign",
+	"title": "Yeniden tasarım",
+	"description": "Anlatmak yerine göster: eski ve yeni ekran sürüklenen ayırıcıyla; akış, profil ve okuma için ayrı karşılaştırmalar.",
+	"kind": "website",
+	"entry": "src/main.tsx",
+	"tags": [
+		"landing",
+		"redesign",
+		"before-after"
+	],
+	"blocks": [
+		"BeforeAfter",
+		"SiteNav",
+		"Hero",
+		"StatsBand",
+		"CtaBand",
+		"SiteFooter",
+		"SiteSection"
+	],
+	"features": [
+		"whole-screen before / after comparison",
+		"vertical comparison",
+		"pointer-following comparison",
+		"keyboard-controlled dividers",
+		"count-up stats",
+		"gradient call to action"
+	]
+}

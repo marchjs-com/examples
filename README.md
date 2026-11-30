@@ -7,12 +7,30 @@ these files: each page has real-life examples, a `<Name>Lab.tsx` that uses every
 ```
 components/<page>/<File>.tsx      e.g. components/button/ButtonLab.tsx
 components/<page>/ide.json        the page's MarchIDE: its layout, description and files
-ide.json                          every page's ide.json in one file (node tools/bundle.mjs writes it)
+projects/<name>/…                 a multi-file March Project, opened with layout: "project"
+ide.json                          every page's and project's ide.json in one file (node tools/bundle.mjs writes it)
 ```
 
 The showcase reads them pinned to a commit (`cdn.jsdelivr.net/gh/marchjs-com/examples@<sha>/…`), so a March release
 always shows the examples written for it. It loads the root `ide.json` once, in the background, when the site opens.
 After changing a page's `ide.json`, run `node tools/bundle.mjs` (`--check` fails when the root file is out of date).
+
+## Projects (7)
+
+Multi-file March Projects: a whole site in a folder, with `march.project.json` (name, title, entry, the blocks and
+features it uses), a `README.md`, `src/main.tsx` (the entry, whose default export is the app), its parts, data files
+and styles. MarchIDE opens them with `layout: "project"`; the root `ide.json` keys them `projects/<name>`. The seven
+`landing-*` projects are the sample landing sites of marchjs.com › Örnek uygulamalar, made standalone.
+
+| Project | Title | Files |
+| --- | --- | --- |
+| [landing-product](projects/landing-product) | Ürün tanıtım sayfası | march.project.json, README.md, src/main.tsx, src/data/demo-kit.tsx, src/data/faq.ts, src/data/features.ts, src/data/footer.ts, src/data/pricing.ts, src/data/stats.ts, src/data/story.tsx, src/data/testimonials.ts, src/more.tsx, src/styles.css, ide.json |
+| [landing-portfolio](projects/landing-portfolio) | Kişisel portfolyo | march.project.json, README.md, src/main.tsx, src/data/about.ts, src/data/details.tsx, src/data/projects.tsx, src/detail.tsx, src/more.tsx, src/styles.css, ide.json |
+| [landing-slides](projects/landing-slides) | Sunum | march.project.json, README.md, src/main.tsx, src/data/demo-kit.tsx, src/data/slides.tsx, src/styles.css, ide.json |
+| [landing-redesign](projects/landing-redesign) | Yeniden tasarım | march.project.json, README.md, src/main.tsx, src/data/demo-kit.tsx, src/data/footer.ts, src/data/posts.ts, src/screens.tsx, src/styles.css, ide.json |
+| [landing-honest](projects/landing-honest) | Herkes için değil | march.project.json, README.md, src/main.tsx, src/data/compare.ts, src/data/footer.ts, src/data/not-for-you.ts, src/styles.css, ide.json |
+| [landing-live](projects/landing-live) | Canlı duvar | march.project.json, README.md, src/main.tsx, src/data/activity.ts, src/data/footer.ts, src/styles.css, ide.json |
+| [landing-story](projects/landing-story) | Kendi hikâyeni seç | march.project.json, README.md, src/main.tsx, src/data/footer.ts, src/data/saturday.tsx, src/styles.css, ide.json |
 
 ## Pages (226)
 

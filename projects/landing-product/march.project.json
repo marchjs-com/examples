@@ -1,0 +1,42 @@
+{
+	"name": "landing-product",
+	"title": "Ürün tanıtım sayfası",
+	"description": "Yüzen menü, kaydırınca düzleşen ürün karesi, bento, hikâye, fiyatlar, yorum duvarı, SSS ve altbilgi.",
+	"kind": "website",
+	"entry": "src/main.tsx",
+	"tags": [
+		"landing",
+		"product",
+		"pricing",
+		"lazy-loading"
+	],
+	"blocks": [
+		"SiteNav",
+		"Hero",
+		"LogoCloud",
+		"SiteSection",
+		"FeatureGrid",
+		"ScrollStory",
+		"StatsBand",
+		"Counter",
+		"Pricing",
+		"Testimonials",
+		"Faq",
+		"CtaBand",
+		"SiteFooter",
+		"ScrollProgress"
+	],
+	"features": [
+		"floating navigation with in-page links",
+		"product hero that flattens on scroll",
+		"logo marquee",
+		"bento feature grid with a counter",
+		"pinned scroll story",
+		"count-up stats",
+		"monthly / yearly pricing",
+		"lazily loaded lower half",
+		"testimonial wall",
+		"split FAQ",
+		"footer with newsletter"
+	]
+}

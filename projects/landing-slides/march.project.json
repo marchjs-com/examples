@@ -1,0 +1,27 @@
+{
+	"name": "landing-slides",
+	"title": "Sunum",
+	"description": "Klavye, kaydırma ve dokunma; adım adım maddeler, konuşmacı penceresi, tam ekran, URL'de slayt numarası, yazdır.",
+	"kind": "website",
+	"entry": "src/main.tsx",
+	"tags": [
+		"presentation",
+		"slides",
+		"router"
+	],
+	"blocks": [
+		"Presentation",
+		"Slide",
+		"Appear",
+		"Counter"
+	],
+	"features": [
+		"keyboard, wheel, swipe and button navigation",
+		"step-by-step bullets",
+		"slide number in the query string",
+		"speaker view with notes and timer",
+		"cross-tab sync",
+		"full screen",
+		"print: one slide per page"
+	]
+}

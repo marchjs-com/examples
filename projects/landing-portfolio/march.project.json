@@ -1,0 +1,34 @@
+{
+	"name": "landing-portfolio",
+	"title": "Kişisel portfolyo",
+	"description": "Süzgeçli proje ızgarası, kapağın ayrıntı sayfasına büyüdüğü geçiş, yatay vaka şeridi, deneyim çizelgesi, iletişim formu.",
+	"kind": "website",
+	"entry": "src/main.tsx",
+	"tags": [
+		"landing",
+		"portfolio",
+		"shared-transition",
+		"form",
+		"lazy-loading"
+	],
+	"blocks": [
+		"SiteNav",
+		"Hero",
+		"ProjectGrid",
+		"ProjectDetail",
+		"HorizontalScroll",
+		"Roadmap",
+		"StatsBand",
+		"FeatureGrid",
+		"SiteFooter",
+		"SiteSection"
+	],
+	"features": [
+		"filterable project grid",
+		"cover morphs into the detail page and back (shared element transition)",
+		"pinned horizontal case-study strip",
+		"career line that fills on scroll",
+		"contact form with validation and a thank-you note",
+		"lazily loaded detail page and lower half"
+	]
+}

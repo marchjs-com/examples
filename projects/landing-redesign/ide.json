@@ -1,0 +1,46 @@
+{
+	"layout": "project",
+	"description": "Anlatmak yerine göster: eski ve yeni ekran sürüklenen ayırıcıyla; akış, profil ve okuma için ayrı karşılaştırmalar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "march.project.json",
+			"src": "examples://projects/landing-redesign/march.project.json"
+		},
+		{
+			"type": "code",
+			"name": "README.md",
+			"src": "examples://projects/landing-redesign/README.md"
+		},
+		{
+			"type": "code",
+			"name": "src/main.tsx",
+			"src": "examples://projects/landing-redesign/src/main.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/demo-kit.tsx",
+			"src": "examples://projects/landing-redesign/src/data/demo-kit.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/footer.ts",
+			"src": "examples://projects/landing-redesign/src/data/footer.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/posts.ts",
+			"src": "examples://projects/landing-redesign/src/data/posts.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/screens.tsx",
+			"src": "examples://projects/landing-redesign/src/screens.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/styles.css",
+			"src": "examples://projects/landing-redesign/src/styles.css"
+		}
+	]
+}
