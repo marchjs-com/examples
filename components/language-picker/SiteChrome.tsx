@@ -2,19 +2,20 @@
 //
 // A product site's top bar and footer, each with a language switch: a compact globe button in the bar, a row of
 // links in the footer. Both read and write the same locale signal, so a choice in one is seen in the other at once.
-// The heavier languages are lazy packs (loadLocale): their texts download only when someone picks them. This is the
-// shape to copy for a multilingual site.
+// This is the shape to copy for a multilingual site.
 import { LanguagePicker, Button } from "march/ui"
 import { messages, t } from "march"
-import { loadLocale } from "march/i18n"
 
-// Turkish ships with the page; German and Japanese are lazy packs. In a real app each pack is its own file
-// (`loadLocale("de", () => import("./locales/de.ts"))`); here the "download" is an async function so the example is
-// self-contained. Registering a pack is enough for the picker to list it: knownLocales() includes every locale with
-// messages or a lazy pack, plus English (the language the texts are written in).
+// Every language registered with messages() is listed by the picker by itself: knownLocales() gives the language the
+// texts are written in (English) plus every locale with messages or a lazy pack.
+// On a real site, ship only the default language with the page and make the others lazy packs, so their texts
+// download only when someone picks them:
+//   import { loadLocale } from "march/i18n"
+//   loadLocale("de", () => import("./locales/de.ts"))   // the picker lists "de" at once; the file loads on the pick
+// (MarchIDE's preview has no march/i18n module, so this example registers all four with messages().)
 messages("tr", { "Pricing": "Fiyatlar", "Docs": "Belgeler", "Start free": "Ücretsiz başla", "Build faster, ship calmer.": "Daha hızlı kur, daha sakin yayınla." })
-loadLocale("de", async () => ({ "Pricing": "Preise", "Docs": "Doku", "Start free": "Kostenlos starten", "Build faster, ship calmer.": "Schneller bauen, gelassener ausliefern." }))
-loadLocale("ja", async () => ({ "Pricing": "料金", "Docs": "ドキュメント", "Start free": "無料で始める", "Build faster, ship calmer.": "より速く作り、落ち着いて届ける。" }))
+messages("de", { "Pricing": "Preise", "Docs": "Doku", "Start free": "Kostenlos starten", "Build faster, ship calmer.": "Schneller bauen, gelassener ausliefern." })
+messages("ja", { "Pricing": "料金", "Docs": "ドキュメント", "Start free": "無料で始める", "Build faster, ship calmer.": "より速く作り、落ち着いて届ける。" })
 
 export function SiteChrome() {
   return <div sx={{ flex: "col", gap: 4 }}>
