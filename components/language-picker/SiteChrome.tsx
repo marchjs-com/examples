@@ -5,7 +5,8 @@
 // The heavier languages are lazy packs (loadLocale): their texts download only when someone picks them. This is the
 // shape to copy for a multilingual site.
 import { LanguagePicker, Button } from "march/ui"
-import { messages, loadLocale, t } from "march"
+import { messages, t } from "march"
+import { loadLocale } from "march/i18n"
 
 // Turkish ships with the page; German and Japanese are lazy packs. In a real app each pack is its own file
 // (`loadLocale("de", () => import("./locales/de.ts"))`); here the "download" is an async function so the example is
