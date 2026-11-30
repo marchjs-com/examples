@@ -9,6 +9,8 @@ dot, Ctrl+S, undo / redo and Source Control behave as for any file.
 
 | File | Editor |
 | --- | --- |
+| `march.project.json` | the project manifest: keys grouped and explained, what can be added or removed |
+| `src/styles.css` | the visual stylesheet editor: rules, controls by property kind with theme tokens first, live preview, side by side with the CSS |
 | `app.settings.json` | this project's own form editor, defined in `editors/settings.editor.json` |
 | `editors/settings.editor.json` | the visual editor of a form editor definition (fields on the left, the form live on the right) |
 | `data/app.i18n.json` | translation table: keys × languages, missing texts marked and counted |
