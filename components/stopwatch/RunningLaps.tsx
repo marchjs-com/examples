@@ -3,7 +3,7 @@
 // worst lap, and a summary card shows the average lap and the pace per kilometre.
 // Use this pattern for any split timing (swimming lengths, presentation sections, cooking steps): onLap hands you
 // every lap and the list of laps so far, and you compute what your users care about.
-import { Stopwatch, Card, Stat } from "march/ui"
+import { Stopwatch, Card, StatTile } from "march/ui"
 
 // Minutes and seconds of a duration in ms, for the summary ("1:32").
 const mmss = (ms: number) => `${Math.floor(ms / 60000)}:${String(Math.floor((ms % 60000) / 1000)).padStart(2, "0")}`
@@ -21,11 +21,12 @@ export function RunningLaps() {
       <Stopwatch decimals={1} label="Tur zamanlayıcı"
         texts={{ start: "Başlat", stop: "Durdur", resume: "Sürdür", lap: "Tur", reset: "Sıfırla", lapName: (n: number) => `${n}. tur` }}
         onLap={(_l, all) => { $laps = all.map((x) => x.lap) }} onReset={() => { $laps = [] }} />
-      {/* The summary: Stat shows a label and a value; the pace is the average lap × 2.5 (400 m × 2.5 = 1 km). */}
+      {/* The summary: StatTile (march/ui) shows a label and a value; reach for Stat from march/charts when you also
+          want a delta arrow or a sparkline. The pace is the average lap × 2.5 (400 m × 2.5 = 1 km). */}
       <div sx={{ flex: "col", gap: 3 }}>
-        <Stat label="Tur sayısı" value={$laps.length} />
-        <Stat label="Ortalama tur" value={$laps.length ? mmss(avg()) : "—"} />
-        <Stat label="Tempo (dk/km)" value={$laps.length ? mmss(avg() * 2.5) : "—"} />
+        <StatTile label="Tur sayısı" value={$laps.length} />
+        <StatTile label="Ortalama tur" value={$laps.length ? mmss(avg()) : "—"} />
+        <StatTile label="Tempo (dk/km)" value={$laps.length ? mmss(avg() * 2.5) : "—"} />
       </div>
     </div>
   </Card>

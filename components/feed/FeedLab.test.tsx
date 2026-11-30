@@ -35,10 +35,14 @@ test("akış boşalınca empty içeriği görünür", async () => {
 })
 
 // postProps are passed to every PostCard: the custom like label appears, and pressing it runs onLike, which writes to the log.
+// The like button's accessible name carries the count after the label ("Beğen, 3"), and the sample posts' counts depend
+// on how many posts were made before, so the test takes the first like button of the main feed and checks its name.
 test("postProps her gönderiye gider: Beğen düğmesi onLike'ı çalıştırır", async () => {
   const s = renderTest(() => <FeedLab />, onScreen())
-  await s.wait(() => s.find("Beğen"), { timeout: 5000 })   // posts are drawn frame by frame, so wait for them
-  await s.click("Beğen")
+  await s.wait(() => s.get(".lab-feed .m-like"), { timeout: 5000 })   // posts are drawn frame by frame, so wait for them
+  const like = s.get(".lab-feed .m-like")!
+  expect(/^Beğen, \d+$/.test(like.getAttribute("aria-label") ?? "")).toBe(true)
+  await s.click(like)
   await s.wait(() => s.sees("beğeni: Üye"))
   expect(s.sees("beğeni: Üye")).toBe(true)
 })

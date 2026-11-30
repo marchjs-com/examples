@@ -4,7 +4,7 @@
 // Use mode="needle" when the dial itself does not move with the user (a wall display, a weather card): the rose stays
 // put with north on top and the needle points to the direction. Use the default rose mode for something that turns
 // (a ship, a phone, a drone).
-import { Compass, Button, Card, Stat } from "march/ui"
+import { Compass, Button, Card, StatTile } from "march/ui"
 
 export function WindStation() {
   // The latest reading. In a real app these come from your weather API or sensor; any number of degrees is fine.
@@ -23,7 +23,7 @@ export function WindStation() {
       <Compass heading={$dir} mode="needle" points={8} cardinals={["K", "KD", "D", "GD", "G", "GB", "B", "KB"]}
         label="Rüzgâr yönü" color="brand-blue" size={210} />
       <div sx={{ flex: "col", gap: 3 }}>
-        <Stat label="Hız" value={`${$speed} km/sa`} />
+        <StatTile label="Hız" value={`${$speed} km/sa`} />
         <Button size="sm" on:click={read}>Yeni ölçüm</Button>
       </div>
     </div>
