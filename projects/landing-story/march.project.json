@@ -1,0 +1,27 @@
+{
+	"name": "landing-story",
+	"title": "Kendi hikâyeni seç",
+	"description": "Özellik listesi yerine oynanan bir hafta sonu: her seçim ürünün başka bir yüzünü gösterir; geri sarılan yol, bulunan sonlar.",
+	"kind": "website",
+	"entry": "src/main.tsx",
+	"tags": [
+		"landing",
+		"story",
+		"interactive"
+	],
+	"blocks": [
+		"BranchingStory",
+		"SiteNav",
+		"Hero",
+		"CtaBand",
+		"SiteFooter",
+		"SiteSection"
+	],
+	"features": [
+		"choose-your-own-path story with five endings",
+		"rewindable trail",
+		"endings counter",
+		"number keys for choices",
+		"call to action at every ending"
+	]
+}

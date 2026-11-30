@@ -1,0 +1,36 @@
+{
+	"layout": "project",
+	"description": "Klavye, kaydırma ve dokunma; adım adım maddeler, konuşmacı penceresi, tam ekran, URL'de slayt numarası, yazdır.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "march.project.json",
+			"src": "examples://projects/landing-slides/march.project.json"
+		},
+		{
+			"type": "code",
+			"name": "README.md",
+			"src": "examples://projects/landing-slides/README.md"
+		},
+		{
+			"type": "code",
+			"name": "src/main.tsx",
+			"src": "examples://projects/landing-slides/src/main.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/demo-kit.tsx",
+			"src": "examples://projects/landing-slides/src/data/demo-kit.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/slides.tsx",
+			"src": "examples://projects/landing-slides/src/data/slides.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/styles.css",
+			"src": "examples://projects/landing-slides/src/styles.css"
+		}
+	]
+}

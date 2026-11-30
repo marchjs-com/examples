@@ -1,0 +1,29 @@
+{
+	"name": "landing-live",
+	"title": "Canlı duvar",
+	"description": "Sen bakarken büyüyen sayaçlar ve durmadan gelen etkinlik duvarı: sayfa kalabalık olduğunu söylemez, gösterir.",
+	"kind": "website",
+	"entry": "src/main.tsx",
+	"tags": [
+		"landing",
+		"live",
+		"social-proof"
+	],
+	"blocks": [
+		"LiveFeed",
+		"LiveCounter",
+		"Counter",
+		"SiteNav",
+		"Hero",
+		"CtaBand",
+		"SiteFooter",
+		"SiteSection"
+	],
+	"features": [
+		"live counters that grow on screen",
+		"activity wall",
+		"list feed with drop / fall motion",
+		"pausable feeds",
+		"sample activity generator"
+	]
+}

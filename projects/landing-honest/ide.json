@@ -1,0 +1,41 @@
+{
+	"layout": "project",
+	"description": "Anti-landing: önce kimin için olmadığı (işaretle, sonucu gör), geride kalınan satırlarıyla karşılaştırma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "march.project.json",
+			"src": "examples://projects/landing-honest/march.project.json"
+		},
+		{
+			"type": "code",
+			"name": "README.md",
+			"src": "examples://projects/landing-honest/README.md"
+		},
+		{
+			"type": "code",
+			"name": "src/main.tsx",
+			"src": "examples://projects/landing-honest/src/main.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/data/compare.ts",
+			"src": "examples://projects/landing-honest/src/data/compare.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/footer.ts",
+			"src": "examples://projects/landing-honest/src/data/footer.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/data/not-for-you.ts",
+			"src": "examples://projects/landing-honest/src/data/not-for-you.ts"
+		},
+		{
+			"type": "code",
+			"name": "src/styles.css",
+			"src": "examples://projects/landing-honest/src/styles.css"
+		}
+	]
+}

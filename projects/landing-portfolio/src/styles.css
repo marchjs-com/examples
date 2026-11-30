@@ -1,0 +1,40 @@
+/* Styles of the portfolio: only the pieces that are not March blocks (the page frame, generated covers, the hero
+   portrait, case-study cards, the about column and the contact form). Theme tokens only (var(--m-…)), so the page
+   follows the light / dark theme and any theme you load. */
+
+/* the page frame: clips horizontal overflow without breaking position: sticky */
+.sc-sample-page { position: relative; min-width: 0; overflow-x: clip; background: var(--m-bg); }
+
+/* generated project covers (data/projects.tsx › Cover): three shapes in a colour pair per cover */
+.sc-cover { position: relative; width: 100%; height: 100%; min-height: 8rem; overflow: hidden; background: color-mix(in srgb, var(--sc-c1) 22%, var(--m-surface)); }
+.sc-cover i { position: absolute; border-radius: 50%; }
+.sc-cover i:nth-child(1) { inset: -20% 35% 30% -15%; background: var(--sc-c1); opacity: .9; }
+.sc-cover i:nth-child(2) { inset: 35% -15% -25% 40%; background: var(--sc-c2); opacity: .75; border-radius: 2rem; transform: rotate(18deg); }
+.sc-cover i:nth-child(3) { inset: 30% 30% 30% 30%; background: var(--m-surface); opacity: .55; }
+.sc-cover.a1 { --sc-c1: var(--m-brand-orange, var(--m-cat-1)); --sc-c2: var(--m-brand-purple, var(--m-cat-4)); }
+.sc-cover.a2 { --sc-c1: var(--m-brand-blue, var(--m-cat-2)); --sc-c2: var(--m-brand-green, var(--m-cat-3)); }
+.sc-cover.a3 { --sc-c1: var(--m-brand-green, var(--m-cat-3)); --sc-c2: var(--m-brand-blue, var(--m-cat-2)); }
+.sc-cover.a4 { --sc-c1: var(--m-brand-purple, var(--m-cat-4)); --sc-c2: var(--m-brand-orange, var(--m-cat-1)); }
+.sc-cover.a5 { --sc-c1: var(--m-cat-5); --sc-c2: var(--m-cat-6); }
+.sc-cover.a6 { --sc-c1: var(--m-cat-7); --sc-c2: var(--m-cat-8); }
+
+/* the hero picture: a portrait-shaped cover */
+.sc-portrait { aspect-ratio: 4 / 5; }
+.sc-portrait .sc-cover { height: 100%; }
+
+/* case-study cards of the horizontal strip */
+.sc-case { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--m-radius-4); border: 1px solid var(--m-border); background: var(--m-surface); }
+.sc-case .sc-cover { aspect-ratio: 16 / 10; }
+.sc-case > div { padding: var(--m-space-4); display: flex; flex-direction: column; gap: var(--m-space-1); }
+.sc-case h3 { margin: 0; } .sc-case p { margin: 0; color: var(--m-muted); }
+
+/* about: text and numbers side by side, stacked on narrow screens */
+.sc-about { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--m-space-6); align-items: center; }
+.sc-about p { margin: 0; font-size: var(--m-text-lg); line-height: 1.7; color: var(--m-text-2, var(--m-text)); }
+@media (max-width: 760px) { .sc-about { grid-template-columns: minmax(0, 1fr); } }
+
+/* contact form and its thank-you note */
+.sc-contact { display: flex; flex-direction: column; gap: var(--m-space-3); align-items: stretch; }
+.sc-contact-field { display: flex; flex-direction: column; gap: var(--m-space-1); font-size: var(--m-text-sm); font-weight: var(--m-weight-medium); }
+.sc-contact > .m-btn { align-self: flex-start; }
+.sc-sent { margin: 0; padding: var(--m-space-5); border-radius: var(--m-radius-3); background: var(--m-success-soft); text-align: center; font-weight: 600; }
