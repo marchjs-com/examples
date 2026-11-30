@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Uygulamanın dilleri kendi adlarıyla; seçimi uygular ve hatırlar, ilk ziyarette tarayıcının dilini seçer.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "GreetingSwitch.tsx",
+			"src": "examples://components/language-picker/GreetingSwitch.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SiteChrome.tsx",
+			"src": "examples://components/language-picker/SiteChrome.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LanguagePickerLab.tsx",
+			"src": "examples://components/language-picker/LanguagePickerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LanguagePickerLab.test.tsx",
+			"src": "examples://components/language-picker/LanguagePickerLab.test.tsx"
+		}
+	]
+}
