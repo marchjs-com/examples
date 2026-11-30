@@ -1,0 +1,13 @@
+{
+  "name": "file-editors",
+  "title": "Dosya düzenleyicileri turu",
+  "description": "Her dosya türü kendi görsel düzenleyicisinde açılır: tema, animasyon, akış, çeviri, API, .env, altyazı, LED, grafik, örnek veri ve projenin kendi form düzenleyicisi.",
+  "kind": "app",
+  "entry": "src/main.tsx",
+  "tags": ["editors", "file types", "editor.json", "i18n", "charts", "led"],
+  "features": [
+    "every file opens in its visual editor, </> switches to the code",
+    "a project-defined form editor (editors/settings.editor.json)",
+    "the app reads the same files the editors write"
+  ]
+}

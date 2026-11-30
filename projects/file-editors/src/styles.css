@@ -1,0 +1,9 @@
+/* The board's own layout. Everything else is March components and theme tokens; the accent comes from
+   app.settings.json through the --board-accent custom property set in main.tsx. */
+.board { max-inline-size: 72rem; margin-inline: auto; padding: var(--m-space-5) var(--m-space-4); display: grid; gap: var(--m-space-4); }
+.board-head h1 { margin: 0; font: 800 var(--m-text-2xl, 1.75rem) var(--m-font-display); color: var(--board-accent); }
+.board-sub { margin: 0; color: var(--m-muted); }
+.board.is-compact { gap: var(--m-space-2); padding-block: var(--m-space-3); }
+.board-led { display: grid; place-items: center; padding: var(--m-space-3); border-radius: var(--m-radius-3, 12px); background: #0b0d12; }
+.board-led > * { inline-size: 8rem; }
+.board-name { flex: 1; font-weight: 600; }

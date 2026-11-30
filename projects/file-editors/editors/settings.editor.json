@@ -1,0 +1,20 @@
+{
+  "format": "march.editor/1",
+  "title": "App settings",
+  "x-tr": "Uygulama ayarları",
+  "description": "This project's own form editor: every *.settings.json file opens with these fields.",
+  "group": "Proje",
+  "match": { "suffix": [".settings.json"] },
+  "schema": {
+    "type": "object",
+    "required": ["title"],
+    "properties": {
+      "title": { "type": "string", "title": "App title", "x-tr": "Uygulama başlığı", "maxLength": 40, "default": "Studio board" },
+      "accent": { "type": "string", "title": "Accent", "x-tr": "Vurgu rengi", "format": "color", "default": "#f2801f" },
+      "language": { "type": "string", "title": "Language", "x-tr": "Dil", "enum": ["en", "tr"], "default": "en" },
+      "compact": { "type": "boolean", "title": "Compact cards", "x-tr": "Sık kartlar", "default": false },
+      "columns": { "type": "integer", "title": "Columns", "x-tr": "Sütun", "minimum": 1, "maximum": 4, "default": 3 }
+    }
+  },
+  "ui": { "order": ["title", "language", "accent", "columns", "compact"] }
+}

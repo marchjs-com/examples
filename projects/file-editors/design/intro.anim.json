@@ -1,0 +1,36 @@
+{
+  "duration": 1600,
+  "tracks": [
+    {
+      "id": "t1",
+      "target": "logo",
+      "prop": "x",
+      "keys": [
+        {
+          "at": 0,
+          "value": -80
+        },
+        {
+          "at": 800,
+          "value": 0,
+          "easing": "out"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "target": "logo",
+      "prop": "opacity",
+      "keys": [
+        {
+          "at": 0,
+          "value": 0
+        },
+        {
+          "at": 600,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

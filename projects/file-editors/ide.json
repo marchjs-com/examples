@@ -1,0 +1,96 @@
+{
+	"layout": "project",
+	"description": "Her dosya türü kendi görsel düzenleyicisinde açılır: tema, animasyon, akış, çeviri, API, .env, altyazı, LED, grafik, örnek veri ve projenin kendi form düzenleyicisi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "march.project.json",
+			"src": "examples://projects/file-editors/march.project.json"
+		},
+		{
+			"type": "code",
+			"name": "README.md",
+			"src": "examples://projects/file-editors/README.md"
+		},
+		{
+			"type": "code",
+			"name": "src/main.tsx",
+			"src": "examples://projects/file-editors/src/main.tsx"
+		},
+		{
+			"type": "code",
+			"name": "src/styles.css",
+			"src": "examples://projects/file-editors/src/styles.css"
+		},
+		{
+			"type": "code",
+			"name": "app.settings.json",
+			"src": "examples://projects/file-editors/app.settings.json"
+		},
+		{
+			"type": "code",
+			"name": "editors/settings.editor.json",
+			"src": "examples://projects/file-editors/editors/settings.editor.json"
+		},
+		{
+			"type": "code",
+			"name": ".env.example",
+			"src": "examples://projects/file-editors/.env.example"
+		},
+		{
+			"type": "code",
+			"name": "data/app.i18n.json",
+			"src": "examples://projects/file-editors/data/app.i18n.json"
+		},
+		{
+			"type": "code",
+			"name": "data/openapi.json",
+			"src": "examples://projects/file-editors/data/openapi.json"
+		},
+		{
+			"type": "code",
+			"name": "data/orders.flow.json",
+			"src": "examples://projects/file-editors/data/orders.flow.json"
+		},
+		{
+			"type": "code",
+			"name": "data/sales.chart.json",
+			"src": "examples://projects/file-editors/data/sales.chart.json"
+		},
+		{
+			"type": "code",
+			"name": "data/seed.mock.json",
+			"src": "examples://projects/file-editors/data/seed.mock.json"
+		},
+		{
+			"type": "code",
+			"name": "design/brand.palette.json",
+			"src": "examples://projects/file-editors/design/brand.palette.json"
+		},
+		{
+			"type": "code",
+			"name": "design/brand.theme.json",
+			"src": "examples://projects/file-editors/design/brand.theme.json"
+		},
+		{
+			"type": "code",
+			"name": "design/intro.anim.json",
+			"src": "examples://projects/file-editors/design/intro.anim.json"
+		},
+		{
+			"type": "code",
+			"name": "design/pop.easing.json",
+			"src": "examples://projects/file-editors/design/pop.easing.json"
+		},
+		{
+			"type": "code",
+			"name": "media/heart.led.json",
+			"src": "examples://projects/file-editors/media/heart.led.json"
+		},
+		{
+			"type": "code",
+			"name": "media/intro.vtt",
+			"src": "examples://projects/file-editors/media/intro.vtt"
+		}
+	]
+}
