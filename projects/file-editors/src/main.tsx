@@ -25,19 +25,34 @@ import { PixelSprite } from "march/led";
 import { signal } from "march";
 // The data files. Their shapes are what the editors write: the editors keep the JSON stable (two spaces, key order
 // kept, short lists on one line), so a diff of an edit stays small and readable in Source Control.
-import settings from "../app.settings.json";
-import texts from "../data/app.i18n.json";
-import chart from "../data/sales.chart.json";
-import seed from "../data/seed.mock.json";
-import palette from "../design/brand.palette.json";
-import heart from "../media/heart.led.json";
+import settingsFile from "../app.settings.json";
+import textsFile from "../data/app.i18n.json";
+import chartFile from "../data/sales.chart.json";
+import seedFile from "../data/seed.mock.json";
+import paletteFile from "../design/brand.palette.json";
+import heartFile from "../media/heart.led.json";
+
+// The project build reads a JSON import as plain data with no type of its own, so each file gets its shape here.
+// These shapes are exactly what the visual editors write (the settings form, the chart form, the mock data tree…);
+// when you add a field in an editor, add it here too and TypeScript checks every use of it.
+interface Settings { title: string; language: string; accent: string; columns: number; compact: boolean }
+type Texts = Record<string, Record<string, string>>;
+interface Chart { kind: string; title?: string; labels: string[]; series: { name: string; values: number[] }[] }
+interface Seed { users: { id: number; name: string; role: string }[]; teams: { id: string; members: number[] }[] }
+interface Palette { name: string; colors: { name: string; value: string }[] }
+interface Sprite { fps?: number; palette?: Record<string, string>; frames: string[][] }
+const settings = settingsFile as Settings;
+const texts = textsFile as Texts;
+const chart = chartFile as Chart;
+const seed = seedFile as Seed;
+const palette = paletteFile as Palette;
+const heart = heartFile as Sprite;
 
 // The language starts from app.settings.json (change it there, in the settings form) and can be switched here.
 // `texts` maps languages to { key: text }; `tr()` reads a key in the chosen language and falls back to English, so
 // a key that is still missing in one language (the i18n editor marks it) never shows up empty.
-type Lang = keyof typeof texts;
-const lang = signal<Lang>((settings.language as Lang) ?? "en");
-const tr = (key: keyof (typeof texts)["en"]): string => texts[lang()]?.[key] ?? texts.en[key];
+const lang = signal<string>(settings.language ?? "en");
+const tr = (key: string): string => texts[lang()]?.[key] ?? texts["en"]?.[key] ?? key;
 
 // The chart file keeps one list of labels and one list of values per series. BarChart wants rows, so each label
 // becomes a row with one column per series ("s0", "s1"…); `series` names those columns for the legend and tooltip.
@@ -51,13 +66,13 @@ export default function App() {
   // hands the colour to the stylesheet as --board-accent through the CSSOM (a CSP-safe inline style).
   return (
     <main class={settings.compact ? "board is-compact" : "board"} ref={(el: HTMLElement) => el.style.setProperty("--board-accent", settings.accent)}>
-      <Stack direction="row" align="center" justify="space-between" wrap class="board-head">
+      <Stack direction="row" align="center" justify="between" wrap class="board-head">
         <Stack gap={1}>
           <h1>{settings.title}</h1>
           <p class="board-sub">{() => tr("subtitle")}</p>
         </Stack>
         {/* Segmented writes the chosen language into the `lang` signal; every tr() call above re-reads it. */}
-        <Segmented value={lang} options={(Object.keys(texts) as Lang[]).map((l) => ({ value: l, label: l.toUpperCase() }))} aria-label="Language" />
+        <Segmented value={lang} options={Object.keys(texts).map((l) => ({ value: l, label: l.toUpperCase() }))} aria-label="Language" />
       </Stack>
       <Grid cols={settings.columns} min="16rem" gap={4}>
         <Card title={() => tr("chart")} subtitle={chart.title}>
@@ -65,7 +80,7 @@ export default function App() {
         </Card>
         {/* PixelSprite plays a .led.json file as it is: palette letters, frames and fps. Paint it in the LED
             editor (drag to paint, right button erases) and the sprite here follows on the next build. */}
-        <Card title={() => tr("led")} subtitle={`${heart.frames.length} frames · ${heart.fps} fps`}>
+        <Card title={() => tr("led")} subtitle={`${heart.frames.length} frames · ${heart.fps ?? 4} fps`}>
           <div class="board-led"><PixelSprite sprite={heart} label="Heart" /></div>
         </Card>
         <Card title={() => tr("palette")} subtitle={palette.name}>
