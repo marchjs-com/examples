@@ -43,6 +43,8 @@ test("rafa kaldırınca değişiklik kalmaz", async () => {
   await ready(s, "No changes")
   await s.click("İşi rafa kaldır")
   expect(await ready(s, "Everything is committed.")).toBe(true)
-  await s.click("Stashes")
+  // the tab's name carries its count ("Stashes 1"), so it is found by role and its first word, not by exact text
+  const stashes = [...document.querySelectorAll('[role="tab"]')].find((t) => t.textContent!.trim().startsWith("Stashes"))
+  await s.click(stashes as Element)
   expect(await ready(s, "On main: yarım iş")).toBe(true)
 })
