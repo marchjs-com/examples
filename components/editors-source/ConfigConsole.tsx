@@ -47,6 +47,6 @@ export function ConfigConsole() {
       marks={$marks} format={format}
       status={$result.ok ? "ok" : "error"}
       message={$result.ok ? `${Object.keys($result.value).length} ayar, geçerli JSON` : `Hata: ${$result.message}`}
-      onSave={(text: string) => { if (check(text).ok) toast("Ayarlar kaydedildi", { kind: "success" }); else toast("Önce JSON'u düzeltin", { kind: "warning" }) }} />
+      onSave={(text: string) => { if (check(text).ok) toast("Ayarlar kaydedildi", { kind: "success" }); else toast("Önce JSON'u düzeltin", { kind: "warn" }) }} />
   </Card>
 }
