@@ -5,7 +5,7 @@
 // When to use this pattern: an editor next to a Debugger, linked by the session: the editor's gutter toggles
 // breakpoints, and the line where the program stopped is highlighted.
 // Keyboard: the panel's buttons carry their keys (Continue F8, Step over F10, Step into F11, Stop Shift+F5, Start F5).
-import { Debugger, CodeEditor, createDebugSession, type DebugMeta } from "march/ui"
+import { Debugger, SourceEditor, createDebugSession, type DebugMeta } from "march/ui"
 
 // The source shown in the editor. Line numbers matter: breakpoints and steps refer to them.
 const FILE = "sepet.js"
@@ -50,9 +50,9 @@ export function DiscountDebug() {
   session.addWatch("rate")
   session.addWatch("code")
   return <div sx={{ flex: "col", gap: 2 }}>
-    {/* A read-only CodeEditor: lineMarks draws the session's breakpoints in the gutter, activeLine highlights the line
+    {/* A read-only SourceEditor (the full code engine, language "js"): lineMarks draws the session's breakpoints in the gutter, activeLine highlights the line
             where the program is paused, and onGutter (a click on a line number) toggles a breakpoint in the session. */}
-    <CodeEditor lineNumbers readonly value={SOURCE} label={FILE} copy={false}
+    <SourceEditor language="js" readonly value={SOURCE} label={FILE} height="16rem" options={{ minimap: false }}
       lineMarks={() => session.breakpoints().map((b) => ({ line: b.line, kind: b.enabled ? "breakpoint" : "off" }))}
       activeLine={() => session.litLine(FILE)} onGutter={(line: number) => session.toggleBreakpoint(FILE, line)} />
     {/* onStart begins a session with the recording data and runs the program. depth={1} opens values one level at first. */}
