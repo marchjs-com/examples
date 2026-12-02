@@ -56,7 +56,7 @@ export function SourceEditorLab() {
   return <Card class="lab-source">
     <div sx={{ flex: ["row", "wrap"], gap: 2, mb: 2 }}>
       {/* language is live: the engine changes its grammar without a rebuild */}
-      <Segmented bind:value={$language} label="Dil" options={[{ value: "typescript", label: "TS" }, { value: "css", label: "CSS" }, { value: "json", label: "JSON" }]} />
+      <Segmented bind:value={$language} aria-label="Dil" options={[{ value: "typescript", label: "TS" }, { value: "css", label: "CSS" }, { value: "json", label: "JSON" }]} />
       {/* goTo: a new object each time puts the caret (or a selection) there, focused and in view */}
       <Button size="sm" onClick={() => { $goTo = { from: $code.indexOf("add("), to: $code.indexOf("add(") + 3 } }}>add'e git</Button>
       {/* marks: "flash" lights a range up once; "error" / "warning" are problems with their title */}
