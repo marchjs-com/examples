@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Tam kod editörü: sözdizimi ağacı, katlama, tamamlama, değer editörleri, mini harita, Vim/Emacs; March temasıyla, görünür olunca yüklenir.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BrandColors.tsx",
+			"src": "examples://components/editors-source/BrandColors.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ConfigConsole.tsx",
+			"src": "examples://components/editors-source/ConfigConsole.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SourceEditorLab.tsx",
+			"src": "examples://components/editors-source/SourceEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SourceEditorLab.test.tsx",
+			"src": "examples://components/editors-source/SourceEditorLab.test.tsx"
+		}
+	]
+}
