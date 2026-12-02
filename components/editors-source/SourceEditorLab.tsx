@@ -68,7 +68,7 @@ export function SourceEditorLab() {
     </div>
     {/* eager: load the engine at once (default: when the editor first comes into view); onReady hands over the engine.
         options: any engine option, live. theme: own colours over the March theme's; motion="subtle" softens the
-        engine's animations. The language callbacks below are the same as CodeEditor's. keys uses CodeEditor's key
+        engine's animations. The language callbacks below answer the editor's questions. keys uses the editor's key
         names (here every key stays on). The foot line: message with its dot (status), pressable (onMessage), then the
         hint, Format, shortcuts and copy buttons; the source chips filter the suggestion rows by their `source`.
         The gutter: breakpoints (a "log" one shows its title); a click or F9 calls onGutter. */}
