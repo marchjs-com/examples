@@ -13,7 +13,7 @@ import { FollowChipLab } from "./FollowChipLab.tsx"
 // - expect(x).toBe(y), toContain…: the assertions, as in Jest or Vitest.
 // The selectors combine the lab-* classes of FollowChipLab.tsx with the chip's own hook (m-chip2).
 
-// Proves the basics: the default chip carries its default text ("Şimdiye dön" = "back to now"), pressing its button
+// Proves the basics: the basic chip shows the label we gave it ("Şimdiye dön" = "back to now"), pressing its button
 // calls onClick (the counter shows "1 basış" = "1 press"), and show={false} (the toggle) removes the chip from the DOM.
 test("show ile görünür, basınca sayar, gizlenir", async () => {
   const s = renderTest(() => <FollowChipLab />)

@@ -17,8 +17,10 @@ import { ListenTogetherLab } from "./ListenTogetherLab.tsx"
 
 // Proves presence: the host's panel is named with the listener count ("2 dinleyici" = "2 listeners", from the labels
 // prop), the custom status function shows "host", and the guest's panel marks who runs the room.
-test("iki dinleyici aynı odada: ad, sayı ve ev sahibi durumu", () => {
+test("iki dinleyici aynı odada: ad, sayı ve ev sahibi durumu", async () => {
   const s = renderTest(() => <ListenTogetherLab />)
+  // the guest announces itself on its first heartbeat, so wait until the host's panel has counted both listeners
+  await s.wait(() => s.get(".lab-host")?.getAttribute("aria-label") === "2 dinleyici", { timeout: 3000 })
   expect(s.get(".lab-host")?.getAttribute("aria-label")).toBe("2 dinleyici")
   expect(s.get(".lab-status")?.textContent).toBe("host")
   expect(s.get(".lab-guest .m-lt-host")?.textContent).toBe("Ev sahibi")

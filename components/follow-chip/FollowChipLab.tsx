@@ -37,10 +37,11 @@ export function FollowChipLab() {
       <span class="lab-count">{$presses} basış · izliyor: {() => (f.following() ? "evet" : "hayır")}</span>
     </div>
     {/* 1. The basic chip: show is a plain boolean here, direction sets which way the arrow points, onClick runs when
-        pressed. With no label or icon it uses the default text ("Şimdiye dön" = "back to now") and a default arrow.
+        pressed. label is the text: left out, the chip says "Back to now" in the page language, so a Turkish app gives its own
+        ("Şimdiye dön"). With no icon it uses a default arrow.
         The wrapper is position: relative with a fixed height, because the chip floats inside its nearest such box. */}
     <div class="lab-a" style={{ position: "relative", height: "5rem" }}>
-      <FollowChip show={$shown} direction={$dir} onClick={() => { $presses++ }} />
+      <FollowChip show={$shown} direction={$dir} onClick={() => { $presses++ }} label="Şimdiye dön" />
     </div>
     <div class="lab-b" sx={{ flex: ["row", "wrap"], gap: 2 }}>
       {/* 2. Your own text, icon and tone: label replaces the text ("Canlıya dön" = "back to live"), icon takes any icon
@@ -57,7 +58,7 @@ export function FollowChipLab() {
           following. direction={f.away} is also a function: it points toward where the followed element is relative
           to the view (up or down). onClick calls f.back() to scroll back and resume, and f.mark() to record the new
           position as the place to return to. placement="top" pins the chip to the top edge of the list. */}
-      <FollowChip class="lab-follow" show={() => !f.following()} direction={f.away} onClick={() => { f.back(); f.mark() }} placement="top" />
+      <FollowChip class="lab-follow" show={() => !f.following()} direction={f.away} onClick={() => { f.back(); f.mark() }} placement="top" label="Şimdiye dön" />
     </div>
   </div>
 }

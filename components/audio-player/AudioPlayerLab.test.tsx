@@ -53,8 +53,12 @@ test("sesli mesaj: ilk çalışta 'yeni' söner; hız çipi 1× → 2×", async 
   await s.click(".lab-voice button.m-play")
   await s.flush()
   expect(s.get(".lab-fresh")!.textContent).toBe("dinlendi")
+  // The player remembers the speed in the app-wide audio preferences, so an earlier run may have left it at 2×:
+  // bring it back to 1× first, then check the 1× → 2× step.
+  if (!s.get(".lab-voice .m-ap-rate")!.textContent!.includes("1×")) await s.click(".lab-voice .m-ap-rate button")
   await s.click(".lab-voice .m-ap-rate button")
   expect(s.get(".lab-voice .m-ap-rate")!.textContent).toContain("2×")
+  await s.click(".lab-voice .m-ap-rate button") // back to 1× so the remembered speed stays clean for the next run
   await s.click(".lab-voice button.m-play")
   closeStickyPlayer("lab")
 })

@@ -22,6 +22,7 @@ import { TranscriptViewLab } from "./TranscriptViewLab.tsx"
 // second.
 test("konuşanlara göre paragraflar; konuşulan paragraf ve kelime vurgusu", async () => {
   const s = renderTest(() => <TranscriptViewLab />)
+  await s.flush()
   const paras = s.all(".lab-main .m-tr-para")
   expect(paras.length).toBe(3)
   expect(paras[0]!.querySelector(".m-tr-name")!.textContent).toBe("Mert")

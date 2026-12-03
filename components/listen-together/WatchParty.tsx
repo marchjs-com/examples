@@ -33,9 +33,9 @@ export function WatchParty() {
         <TimeDisplay player={player} size="sm" />
       </div>
       {/* The sync panel exists only after joining, so nothing is shared before the user agrees. host={!invited}: only
-          the person who created the room leads it. $name.peek() reads the name once, without subscribing to later
-          typing. reactions are the emoji buttons; announce tells screen readers about joins and reactions. */}
-      {() => ($joined ? <ListenTogether player={player} room={room} name={$name.peek()} host={!invited} reactions={["🔥", "💃", "🎉", "🙌"]} announce /> : null)}
+          the person who created the room leads it. name={$name} passes the name typed before joining (the field is gone once
+          the panel exists, so it cannot change afterwards). reactions are the emoji buttons; announce tells screen readers about joins and reactions. */}
+      {() => ($joined ? <ListenTogether player={player} room={room} name={$name} host={!invited} reactions={["🔥", "💃", "🎉", "🙌"]} announce /> : null)}
     </div>
   </Card>
 }

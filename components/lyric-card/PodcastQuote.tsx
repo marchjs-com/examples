@@ -28,7 +28,7 @@ export function PodcastQuote() {
     <Card title="Döküm">
       <div sx={{ flex: "col", gap: 1 }}>
         {/* One chip per sentence. selected is a function, so a chip lights up while its cue lies inside the range. */}
-        {CUES.map((c) => <Chip selected={() => c.start >= $from && c.end <= $to} on:click={() => pick(c)}>{c.text}</Chip>)}
+        {CUES.map((c) => <Chip selected={() => c.start >= $from && c.end <= $to} onClick={() => pick(c)}>{c.text}</Chip>)}
       </div>
     </Card>
     {/* The card: track + from + to cut the chosen range out of the cues (from and to are functions, so the card

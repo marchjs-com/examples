@@ -1,4 +1,4 @@
-import { AudioPlayer } from "march/player"
+import { AudioPlayer, type AudioPlayerApi } from "march/player"
 import { mediaPlayer, type MediaItem } from "march/av"
 import { Badge, Button, ChoicePicker, Card, IconButton } from "march/ui"
 import { animate } from "march/motion"
@@ -71,9 +71,9 @@ export function AudioPlayerLab() {
         keys session resume={{ minimum: 2 }} crossfade={2} sleepOptions={[5, 10]} exclusive mix={false} background="pause"
         download={(it: MediaItem) => <IconButton class="lab-dl" icon="download" size="sm" label={`${it.title} indir`} />}
         top={<Badge class="lab-top" tone="info">Laboratuvar</Badge>}
-        actions={(api) => <Button class="lab-act" size="sm" variant="ghost" on:click={() => api.next()}>Atla</Button>}
+        actions={(api: AudioPlayerApi) => <Button class="lab-act" size="sm" variant="ghost" on:click={() => api.next()}>Atla</Button>}
         controlsStart={<span class="lab-start">◀</span>} controlsEnd={<span class="lab-end">▶</span>}
-        footer={(api) => <small class="lab-foot">{() => `${api.title()} · ${api.artist()}`}</small>}
+        footer={(api: AudioPlayerApi) => <small class="lab-foot">{() => `${api.title()} · ${api.artist()}`}</small>}
         onReady={(api) => { $title = api.title() }} onTrackChange={(it) => { $log = `parça: ${it?.title ?? ""}` }}
         onPlay={() => { $log = "çalıyor" }} onPause={() => { $log = "durdu" }} onEnded={() => { $log = "bitti" }} onTimeUpdate={() => {}}
         onQueue={(q) => { $log = `sıra: ${q.items().length}` }} onExpand={(open) => { $log = open ? "açıldı" : "kapandı" }}

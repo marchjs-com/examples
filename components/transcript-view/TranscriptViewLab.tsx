@@ -69,8 +69,8 @@ export function TranscriptViewLab() {
       onExport={(f: string, text: string) => { $exported = `${f} · ${text.length} karakter` }} onWord={(x: string) => { $word = x }}
       dictionary={(word: string) => (GLOSS[word.toLocaleLowerCase("tr")] ? { gloss: GLOSS[word.toLocaleLowerCase("tr")]! } : null)} hints="inline" targetLang="en"
       speak={(text: string) => { $said = text }} sayButton
-      gap={2} motion labels={{ search: "Bul", none: "Hiç yok", back: "Ana ana dön", region: "Lab dökümü", say: "Oku" }} style={{ "--m-tr-height": "18rem" }} />
-    <div sx={{ grid: 2, gap: 2 }}>
+      gap={2} motion labels={{ search: "Bul", matches: "{0} / {1}", none: "Hiç yok", back: "Ana ana dön", region: "Lab dökümü", say: "Oku" }} style={{ "--m-tr-height": "18rem" }} />
+    <div sx={{ cols: 2, gap: 2 }}>
       {/* 2. With a player and only the paragraph highlight: player supplies the time and the seeking, so no time or onSeek.
           Speakers, avatars, tools, search and follow are all off. */}
       <Card title="Oynatıcıyla, yalnız paragraf">

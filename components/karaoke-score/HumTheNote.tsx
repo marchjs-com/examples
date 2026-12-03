@@ -24,7 +24,7 @@ export function HumTheNote() {
   onCleanup(onFrame((_now, dt) => { if ($on) $t += dt / 1000; if ($t > 19) { $on = false } }))
   // Start from the beginning; with demo=true the pretend singer sings, otherwise it is stopped and the real
   // microphone (asked for by the component itself) is used.
-  const start = (demo: boolean) => { $t = 0; $on = true; if (demo) singer.start(); else singer.stop() }
+  const start = (demo: boolean) => { $t = 0; $on = true; if (demo) singer.start?.(); else singer.stop?.() }
   return <div sx={{ flex: "col", gap: 3, p: 4, radius: "lg" }} style={{ background: "linear-gradient(160deg, #0f172a, #312e81)", color: "#fff", "--m-ks-lane-h": "14rem" }}>
     {/* - notes + time: the track and our clock (a function, so it is read again on every change).
         - source: where the pitch comes from; here the pretend singer. window={5}: show 5 seconds of notes at once.

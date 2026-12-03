@@ -1,5 +1,5 @@
-import { Playlist, PlayButton } from "march/player"
-import { mediaPlayer, queue } from "march/av"
+import { Playlist, PlayButton, type PlaylistApi, type PlaylistRowContext } from "march/player"
+import { mediaPlayer, queue, type MediaItem } from "march/av"
 import { Button, Card } from "march/ui"
 
 // PlaylistLab: every Playlist prop in one place, so you can see what each one changes and copy the line you need.
@@ -12,9 +12,10 @@ import { Button, Card } from "march/ui"
 // controls, sections, playedOpen, virtualize, estimate, follow, undo, header, actions, title, summary, row, cover,
 // equalizer, progress, tools, swipe, empty, labels, icons, motion, onPlay, onRemove, onReorder, onReady, readonly,
 // disabled, class.
-type Track = { src: string; title: string; artist?: string; cover?: string; duration?: number }
-// The handle onReady gives (PlaylistApi), reduced to what the "Sonraki" (next) button needs.
-type Api = { index: () => number; items: () => Track[]; play: (i: number) => void }
+// A track is a MediaItem: a file (`src`) with optional title, artist, cover and duration. The handle onReady gives is a
+// PlaylistApi; the "Sonraki" (next) button below needs only its index(), items() and play().
+type Track = MediaItem
+type Api = PlaylistApi
 // Four sample tracks; the media files ship with the IDE. `duration` (seconds) feeds the summary and the progress line.
 const TRACKS: Track[] = [
   { src: "/media/track-a.wav", title: "Sabah Kahvesi", artist: "Mavi Kuşlar", cover: "/media/cover-1.jpg", duration: 42 },
@@ -83,8 +84,8 @@ export function PlaylistLab() {
           toast, title={false} removes the title. cover and row are slots: a one-letter cover and a whole custom row
           (ctx.current() says if this row plays). empty is what shows when the list has no items. */}
       <Playlist bind:items={$lessons} bind:index={$lesson} playing bind:shuffle={$shuffle} bind:repeat={$repeat}
-        controls={["shuffle", "repeat"]} sections={false} undo={false} title={false} cover={(it: Track) => <span>{it.title.slice(0, 1)}</span>}
-        row={(it: Track, ctx: { current: () => boolean }) => <span class="lab-row">{() => `${ctx.current() ? "▶ " : ""}${it.title}`}</span>}
+        controls={["shuffle", "repeat"]} sections={false} undo={false} title={false} cover={(it: Track) => <span>{(it.title ?? "").slice(0, 1)}</span>}
+        row={(it: Track, ctx: PlaylistRowContext) => <span class="lab-row">{() => `${ctx.current() ? "▶ " : ""}${it.title}`}</span>}
         empty={<p class="lab-empty">Liste boş</p>} />
       {/* The state line the tests read: item count, shuffle flag and repeat mode. */}
       <small class="lab-state">{() => `${$lessons.length} ders · ${$shuffle ? "karışık" : "sırayla"} · ${$repeat}`}</small>

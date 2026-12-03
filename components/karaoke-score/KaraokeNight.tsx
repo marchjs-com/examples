@@ -27,7 +27,7 @@ export function KaraokeNight() {
   onCleanup(() => player.dispose())
   // "mic" means you sing; "demo" means a pretend singer follows the melody.
   let $voice = "mic"
-  return <Card title="Karaoke gecesi" subtitle="Birlikte söyle · Deniz ve Ece" sx={{ maxWidth: "44rem" }}>
+  return <Card title="Karaoke gecesi" subtitle="Birlikte söyle · Deniz ve Ece" style={{ maxWidth: "44rem" }}>
     {/* The transport row: a play button, the time (mode="both" shows elapsed and total), and a switch between singing
         yourself and the demo singer. All of them use the same player. */}
     <div sx={{ flex: ["row", "wrap", "center"], gap: 2, mb: 3 }}>
@@ -45,7 +45,7 @@ export function KaraokeNight() {
         - latency={0.08}: the microphone is heard 80 ms late, so notes are matched with that delay taken off. */}
     {() => {
       const demo = $voice === "demo" ? demoSinger({ notes: MELODY, time: () => player.time() }) : null
-      demo?.start()
+      demo?.start?.()
       return <KaraokeScore player={player} notes={MELODY} lyricsSrc="/media/melody.lrc" source={demo}
         requestSource={() => import("march/audio").then((m) => m.audioSource("mic"))} latency={0.08} />
     }}

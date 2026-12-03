@@ -1,6 +1,5 @@
 import { Button } from "march/ui"
-import { TimedComments } from "march/player"
-import type { TimedComment } from "march/ui"
+import { TimedComments, type TimedComment } from "march/player"
 
 // TimedCommentsLab: every TimedComments prop in one place, so you can see what each one changes and copy the line you
 // need. TimedComments puts remarks on a timeline: pins at the second they refer to, a popup while playback passes

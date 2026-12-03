@@ -14,7 +14,7 @@ export function CaptionSettingsLab() {
   const own = captionPrefs(false)
   // The color last chosen in the first panel, reported by onChange ("—" until something is chosen).
   let $last = "—"
-  return <div sx={{ grid: 2, gap: 3 }}>
+  return <div sx={{ cols: 2, gap: 3 }}>
     <Card title="Hepsi, kendi metinlerle">
       {/* 1. The full panel with custom choices.
           - storageKey: the name the preferences are saved under; every CaptionOverlay or panel using the same key

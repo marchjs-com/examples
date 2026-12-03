@@ -60,7 +60,7 @@ export function CaptionEditorLab() {
       bind:zoom={$zoom} snap bpm={120} bind:tap={$tap} validate={{ maxCps: 20 }} formats={["srt", "vtt", "lrc", "ass"]} copyFormat="vtt"
       filename="lab" onExport={(f: string, text: string) => { $exported = `${f} · ${text.length} karakter` }} transcribe={transcribe} lang="tr"
       parts={{ overview: true, waveform: true, status: true }} motion labels={{ editor: "Lab düzenleyici", split: "Kes", merge: "Kaynaştır" }} />
-    <div sx={{ grid: 2, gap: 2 }}>
+    <div sx={{ cols: 2, gap: 2 }}>
       {/* Loaded from files and read-only: src is the caption file and media the audio. readonly blocks every edit,
           motion={false} stops animations, parts={{ list: false }} hides the cue list so only the timeline remains. */}
       <Card title="Dosyadan ve medyayla, yalnız okunur">

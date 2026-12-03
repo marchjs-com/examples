@@ -16,12 +16,13 @@ import { CaptionEditorLab } from "./CaptionEditorLab.tsx"
 
 // Proves the first render: the region has its custom accessible name, the three cues appear both on the timeline and
 // as list rows, the too-fast third cue shows a warning row with a fix button, and the 90 peaks draw 90 waveform bars.
-test("ipuçları zaman çizelgesinde ve listede; hızlı satır uyarı ve düzeltme gösterir", () => {
+test("ipuçları zaman çizelgesinde ve listede; hızlı satır uyarı ve düzeltme gösterir", async () => {
   const s = renderTest(() => <CaptionEditorLab />)
+  await s.flush()
   expect(s.get(".lab-main")!.getAttribute("aria-label")).toBe("Lab düzenleyici")
   expect(s.all(".lab-main .m-ce-cue").length).toBe(3)
   expect(s.all(".lab-main .m-ce-row[aria-selected]").length).toBe(3)
-  expect(s.get(".lab-main .m-ce-row.has-issue .m-ce-fix")).toBeTruthy()
+  expect(s.get(".lab-main .m-ce-row.is-issue .m-ce-fix")).toBeTruthy()
   expect(s.all(".lab-main .m-ce-peaks rect").length).toBe(90)
 })
 
@@ -31,7 +32,7 @@ test("tek tıkla düzeltme bir değişiklik sayılır ve uyarıyı kaldırır", 
   const s = renderTest(() => <CaptionEditorLab />)
   await s.click(".lab-main .m-ce-fix")
   expect(s.get(".lab-changes")!.textContent).toBe("Değişiklik: 1")
-  expect(s.get(".lab-main .m-ce-row.has-issue")).toBe(null)
+  expect(s.get(".lab-main .m-ce-row.is-issue")).toBe(null)
 })
 
 // Proves the bound `tap` prop and the variants: the tap bar is absent until the button switches tap mode on, the

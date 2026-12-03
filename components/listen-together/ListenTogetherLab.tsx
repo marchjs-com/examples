@@ -27,8 +27,9 @@ export function ListenTogetherLab() {
   const hostPlayer = mediaPlayer({ id: "lab", src: "demo:lab", title: "Lab" }, { duration: 120, manager: false })
   const guestPlayer = mediaPlayer(null, { duration: 120, manager: false })
   // The guest uses the lower-level listenTogether() function: it returns a sync object that the component can take
-  // through its `sync` prop (instead of room + transport). presence: false and a long heartbeat keep the lab quiet.
-  const guest = listenTogether(guestPlayer, { room: "lab", transport: bus, id: "z-guest", name: "Misafir", presence: false, heartbeat: 60_000 })
+  // through its `sync` prop (instead of room + transport). presence: false keeps the lab out of the app's presence list. The short heartbeat (400 ms) makes the guest announce
+  // itself quickly, so the host's panel counts two listeners soon after the lab appears.
+  const guest = listenTogether(guestPlayer, { room: "lab", transport: bus, id: "z-guest", name: "Misafir", presence: false, heartbeat: 400 })
   // Filled by the onReady / onReaction callbacks below, so you can watch the events fire.
   let $room: Room | null = null
   let $last = ""

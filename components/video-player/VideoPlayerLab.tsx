@@ -1,8 +1,7 @@
-import { type VideoControl, type VideoGesture } from "march/media"
-import { VideoPlayer } from "march/player"
+import { VideoPlayer, type VideoControl, type VideoGesture } from "march/player"
 import { mediaPlayer, usePlayer, type VideoHandle } from "march/av"
 import { Badge, Button, Card } from "march/ui"
-import { play } from "march/motion"
+import { animate } from "march/motion"
 
 // VideoPlayerLab: every VideoPlayer prop in one place, so you can see what each one changes and copy the line you need.
 // VideoPlayer is a complete video player: a control bar, subtitles, chapters, quality choice, gestures, fullscreen and
@@ -36,10 +35,10 @@ const LABELS = {
 // Your own animations, by name: the controls slide up from below, a flash replaces the tap ripple, the skip bubble is
 // switched off (false) and the speed pill pops. A function gets the element (and, for chrome, whether it shows).
 const ANIMATIONS = {
-  chrome: (el: HTMLElement, o: { on: boolean }) => play(el, [{ opacity: o.on ? 0 : 1, transform: `translateY(${o.on ? 8 : 0}px)` }, { opacity: o.on ? 1 : 0, transform: `translateY(${o.on ? 0 : 8}px)` }], { duration: 240, fill: "none" }),
-  ripple: (el: HTMLElement) => play(el, [{ opacity: 0.8 }, { opacity: 0 }], { duration: 400, fill: "none" }),
+  chrome: (el: HTMLElement, o: { on: boolean }) => animate(el, [{ opacity: o.on ? 0 : 1, transform: `translateY(${o.on ? 8 : 0}px)` }, { opacity: o.on ? 1 : 0, transform: `translateY(${o.on ? 0 : 8}px)` }], { duration: 240, fill: "none" }),
+  ripple: (el: HTMLElement) => animate(el, [{ opacity: 0.8 }, { opacity: 0 }], { duration: 400, fill: "none" }),
   bubble: false as const,
-  pill: (el: HTMLElement) => play(el, [{ transform: "scale(1.2)" }, { transform: "none" }], { duration: 200, fill: "none" }),
+  pill: (el: HTMLElement) => animate(el, [{ transform: "scale(1.2)" }, { transform: "none" }], { duration: 200, fill: "none" }),
 }
 
 // Chip: a piece placed in a slot by a function. It finds the player with usePlayer() and shows the current second.

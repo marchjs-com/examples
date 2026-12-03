@@ -33,6 +33,7 @@ test("grup ve şerit adları kendi metinlerimiz; sözler tek satır; kaynak etki
 // custom rating part is drawn.
 test("ilk satırı söyleyince üç nota tutar; satır derecesi kendi listemizden; seri yanar", async () => {
   const s = renderTest(() => <KaraokeScoreLab />)
+  await s.flush() // the score attaches to the already running singer in a microtask: let it finish before singing
   await s.click(".lab-sing")
   expect(s.get(".lab-notes")!.textContent).toBe("0:hit 1:hit 2:hit ")
   expect(s.get(".lab-line")!.textContent).toBe("0 Kusursuz")
@@ -41,14 +42,15 @@ test("ilk satırı söyleyince üç nota tutar; satır derecesi kendi listemizde
   expect(s.get(".lab-own-rating")).toBeTruthy()
 })
 
-// Proves finishing and customization: "Bitir" (finish) calls onFinish with 3 of 6 notes and shows the summary card,
+// Proves finishing and customization: "Bitir" (finish) calls onFinish with 4 of 6 notes (the first line plus the fourth note, which has just begun when the lab stops singing at 4.2 s) and shows the summary card,
 // its "again" button calls onRestart, the still player has none of the parts we switched off, and a custom start
 // button part replaces the built-in one (it reads "dur" while listening, because the source is already on).
 test("bitir: özet kartı ve tekrar; kapalı parçalar yok; kendi mikrofon düğmem", async () => {
   const s = renderTest(() => <KaraokeScoreLab />)
+  await s.flush() // the score attaches to the already running singer in a microtask: let it finish before singing
   await s.click(".lab-sing")
   await s.click(".lab-end")
-  expect(s.get(".lab-done")!.textContent).toBe("3/6")
+  expect(s.get(".lab-done")!.textContent).toBe("4/6")
   expect(s.get(".lab-main .m-ks-summary")).toBeTruthy()
   await s.click(".lab-main .m-ks-again")
   expect(s.get(".lab-restarts")!.textContent).toBe("yeniden: 1")

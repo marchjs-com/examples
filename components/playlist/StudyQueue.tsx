@@ -18,7 +18,7 @@ export function StudyQueue() {
   // How many times each lesson repeats; the Playlist's repeat menu writes it through bind:repeatEach, and the
   // sentence under the list reads it back.
   let $times = 3
-  return <Card sx={{ flex: "col", gap: 3, maxWidth: "32rem" }}>
+  return <Card sx={{ flex: "col", gap: 3 }} style={{ maxWidth: "32rem" }}>
     {/* The transport row: play / pause, the current lesson title (it follows the queue), and the time as both elapsed
         and remaining (mode="both"). */}
     <div sx={{ flex: ["row", "center"], gap: 2 }}>

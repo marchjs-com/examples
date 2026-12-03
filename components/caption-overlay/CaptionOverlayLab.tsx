@@ -92,7 +92,7 @@ export function CaptionOverlayLab() {
     <div class="lab-inline" style={box}>
       <CaptionOverlay track={TR} time={1} storageKey={false} dictionary={DICT} hints="inline" targetLang="en" speak={false} motion={false} />
     </div>
-    <div sx={{ grid: 2, gap: 2 }}>
+    <div sx={{ cols: 2, gap: 2 }}>
       {/* 3. Your own look. settings is the viewer's style (size multiplier, color, edge, background opacity, font,
           position) given in code. speakers="label" writes the speaker as a text label; sdh as an object chooses what to
           keep (speakers yes, sounds no). animation as a function runs your own effect on each new cue (a typewriter). */}

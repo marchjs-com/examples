@@ -1,7 +1,6 @@
 import { Card } from "march/ui"
-import { TimedComments, PlayButton, TimeDisplay } from "march/player"
+import { TimedComments, PlayButton, TimeDisplay, type TimedComment } from "march/player"
 import { mediaPlayer } from "march/av"
-import type { TimedComment } from "march/ui"
 
 // A fake waveform (140 bars) so the comment track has something to draw without loading audio.
 const PEAKS = Array.from({ length: 140 }, (_, i) => 0.2 + 0.75 * Math.abs(Math.sin(i * 0.21) * Math.cos(i * 0.05)))

@@ -1,6 +1,5 @@
 import { Button, Segmented } from "march/ui"
-import { LyricCard } from "march/player"
-import type { LyricCardHandle } from "march/ui"
+import { LyricCard, type LyricCardHandle } from "march/player"
 
 // LyricCardLab: every LyricCard prop in one place, so you can see what each one changes and copy the line you need.
 // LyricCard is a shareable picture card for a few lines of lyrics, a quote or a proverb: it lays the text out on a

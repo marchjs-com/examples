@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Karaoke puanı: ses perdesi çizgisi, doğruluk, seri, kombo ve oyun sonu özeti.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "HumTheNote.tsx",
+			"src": "examples://components/karaoke-score/HumTheNote.tsx"
+		},
+		{
+			"type": "code",
+			"name": "KaraokeNight.tsx",
+			"src": "examples://components/karaoke-score/KaraokeNight.tsx"
+		},
+		{
+			"type": "code",
+			"name": "KaraokeScoreLab.tsx",
+			"src": "examples://components/karaoke-score/KaraokeScoreLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "KaraokeScoreLab.test.tsx",
+			"src": "examples://components/karaoke-score/KaraokeScoreLab.test.tsx"
+		}
+	]
+}

@@ -83,7 +83,7 @@ export function LyricsViewLab() {
         labels={{ back: "Şarkıya dön", list: "Rüzgâr şarkısının sözleri", instrumental: "Müzik arası", empty: "Söz yok", loading: "Yükleniyor", error: "Olmadı" }}
         style={{ height: "20rem" }} />
     </Card>
-    <div sx={{ grid: [2, "md"], gap: 3 }}>
+    <div sx={{ cols: 2, gap: 3 }}>
       {/* 2. animation="drum": lines sit on a 3D wheel. backChip replaces the "back to now" chip with your own node. */}
       <Card title="3B çark, kendi çipim">
         <LyricsView class="lab-drum" track={TRACK} time={() => $t} onSeek={seek} animation="drum" backChip={<Button size="sm">Şimdi</Button>} style={{ height: "12rem" }} />

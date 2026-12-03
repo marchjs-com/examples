@@ -2,7 +2,7 @@ import { KaraokeScore } from "march/player"
 import { Button, Card, Segmented } from "march/ui"
 import { mediaPlayer } from "march/av"
 import { demoSinger, detectPitch, midiToName, parseNoteTrack } from "march/av/pitch"
-import type { KaraokeHandle, KaraokeRating, NoteResult, PitchSource, ScoreState } from "march/media"
+import type { KaraokeHandle, KaraokeRating, NoteResult, PitchSource, ScoreState } from "march/player"
 import { onFrame } from "march/motion"
 import { onCleanup } from "march"
 
@@ -43,7 +43,7 @@ export function KaraokeScoreLab() {
   // We turn the singer into a pitch source that we update by hand: onUpdate registers a listener, `use` is a no-op
   // because there is no device to claim, and emit() tells every listener that a new reading is ready.
   const subs = new Set<(s: never) => void>()
-  const source: PitchSource = { ...singer, onUpdate: (fn) => { subs.add(fn); return () => { subs.delete(fn) } }, use: () => () => {} }
+  const source: PitchSource = { ...singer, onUpdate: (fn: (s: never) => void) => { subs.add(fn); return () => { subs.delete(fn) } }, use: () => () => {} }
   const emit = () => { for (const fn of subs) fn(undefined as never) }
   // The clock: while running, advance it every animation frame up to 8 seconds and emit a reading.
   onCleanup(onFrame((_now, dt) => { if ($on) { $t = Math.min(8, $t + dt / 1000); emit() } }))
@@ -53,13 +53,13 @@ export function KaraokeScoreLab() {
   // A virtual player (no media element, 8 seconds long) for the example that gets its clock from `player`.
   const virtual = mediaPlayer(null, { duration: 8, manager: false })
   onCleanup(() => virtual.dispose())
-  singer.start()
+  singer.start?.()
   return <div sx={{ flex: "col", gap: 3 }}>
     {/* The controls and read-outs. The class names (lab-sing, lab-end…) are hooks for the tests. The Segmented control
         picks the difficulty that the first score reads. */}
     <div sx={{ flex: ["row", "wrap", "center"], gap: 2 }}>
       <Button class="lab-play" size="sm" on:click={() => { $on = !$on }}>{() => ($on ? "Duraklat" : "Çal")}</Button>
-      <Button class="lab-sing" size="sm" variant="ghost" on:click={() => sing(4)}>İlk satırı söyle</Button>
+      <Button class="lab-sing" size="sm" variant="ghost" on:click={() => sing(4.2)}>İlk satırı söyle</Button>
       <Button class="lab-end" size="sm" variant="ghost" on:click={() => handle?.finish()}>Bitir</Button>
       <Segmented size="sm" bind:value={$level} aria-label="Zorluk" options={[{ value: "easy", label: "kolay" }, { value: "normal", label: "normal" }, { value: "hard", label: "zor" }]} />
       <span class="lab-score">{() => $score}</span>
@@ -101,7 +101,7 @@ export function KaraokeScoreLab() {
         onReady={(h: KaraokeHandle) => { handle = h }} />
       <small class="lab-restarts">{() => `yeniden: ${$restarts}`}</small>
     </Card>
-    <div sx={{ grid: [2, "md"], gap: 3 }}>
+    <div sx={{ cols: 2, gap: 3 }}>
       {/* 2. Still and bare: motion={false} stops all animation, and each part (counter, streak, rating, summary, start
           button, voice trace, note names, announcements) is switched off with false. What stays is the lane itself. */}
       <Card title="Hareket yok, sabit şerit, parçalar kapalı">
