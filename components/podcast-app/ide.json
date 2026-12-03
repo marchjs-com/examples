@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Eksiksiz podcast uygulaması: kütüphane, program ve bölüm sayfaları, döküm, bölüm başlıkları, sıradakiler ve mini oynatıcı.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BedtimeRadio.tsx",
+			"src": "examples://components/podcast-app/BedtimeRadio.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CommuteApp.tsx",
+			"src": "examples://components/podcast-app/CommuteApp.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastAppLab.tsx",
+			"src": "examples://components/podcast-app/PodcastAppLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastAppLab.test.tsx",
+			"src": "examples://components/podcast-app/PodcastAppLab.test.tsx"
+		}
+	]
+}
