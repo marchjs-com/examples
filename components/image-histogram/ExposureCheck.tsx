@@ -32,8 +32,8 @@ export function ExposureCheck() {
     <AdjustSlider label="Pozlama" bind:value={$ev} min={-3} max={3} step={0.05} unit="EV" />
     {/* The state of the two indicators ("gölge" = shadow, "parlak" = highlight, "açık" = on, "kapalı" = off). */}
     <div sx={{ flex: ["row", "wrap"], gap: 1 }}>
-      <Badge color={$shadows ? "info" : "neutral"}>gölge göstergesi: {$shadows ? "açık" : "kapalı"}</Badge>
-      <Badge color={$highlights ? "danger" : "neutral"}>parlak göstergesi: {$highlights ? "açık" : "kapalı"}</Badge>
+      <Badge tone={$shadows ? "info" : "neutral"}>gölge göstergesi: {$shadows ? "açık" : "kapalı"}</Badge>
+      <Badge tone={$highlights ? "danger" : "neutral"}>parlak göstergesi: {$highlights ? "açık" : "kapalı"}</Badge>
     </div>
   </div>
 }
