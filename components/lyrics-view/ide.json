@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Zamanlı şarkı sözleri: söylenen satır ortada, karaoke dolgu, düet, çeviri, enstrümantal ara.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "KaraokeNight.tsx",
+			"src": "examples://components/lyrics-view/KaraokeNight.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SongPage.tsx",
+			"src": "examples://components/lyrics-view/SongPage.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LyricsViewLab.tsx",
+			"src": "examples://components/lyrics-view/LyricsViewLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LyricsViewLab.test.tsx",
+			"src": "examples://components/lyrics-view/LyricsViewLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "İzleyicinin altyazı görünümü: yazı tipi, boyut, renkler, kutu, kenar ve konum; canlı önizlemeli, kaydedilir, bütün altyazılara yansır.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CinemaNight.tsx",
+			"src": "examples://components/caption-settings/CinemaNight.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PlayerPreferences.tsx",
+			"src": "examples://components/caption-settings/PlayerPreferences.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CaptionSettingsLab.tsx",
+			"src": "examples://components/caption-settings/CaptionSettingsLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CaptionSettingsLab.test.tsx",
+			"src": "examples://components/caption-settings/CaptionSettingsLab.test.tsx"
+		}
+	]
+}

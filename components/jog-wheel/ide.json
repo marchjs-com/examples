@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Çevirerek ileri geri sar; bırakınca atalet ile yavaşlar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TimeMachine.tsx",
+			"src": "examples://components/jog-wheel/TimeMachine.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FrameScrubber.tsx",
+			"src": "examples://components/jog-wheel/FrameScrubber.tsx"
+		},
+		{
+			"type": "code",
+			"name": "JogWheelLab.tsx",
+			"src": "examples://components/jog-wheel/JogWheelLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "JogWheelLab.test.tsx",
+			"src": "examples://components/jog-wheel/JogWheelLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Birlikte dinle: sekmeler ya da cihazlar arasında aynı anda çalma; dinleyiciler, eşzamanlama durumu, davet ve tepkiler.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BreatheTogether.tsx",
+			"src": "examples://components/listen-together/BreatheTogether.tsx"
+		},
+		{
+			"type": "code",
+			"name": "WatchParty.tsx",
+			"src": "examples://components/listen-together/WatchParty.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ListenTogetherLab.tsx",
+			"src": "examples://components/listen-together/ListenTogetherLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ListenTogetherLab.test.tsx",
+			"src": "examples://components/listen-together/ListenTogetherLab.test.tsx"
+		}
+	]
+}

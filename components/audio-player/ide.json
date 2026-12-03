@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Tek ses oynatıcı, on iki görünüm: tam, tek satır, mini, sesli mesaj, plak, kaset, şimdi çalıyor, ada, kart yığını, widget, hikâye, sesli kitap.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RecordShelf.tsx",
+			"src": "examples://components/audio-player/RecordShelf.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VoiceNotes.tsx",
+			"src": "examples://components/audio-player/VoiceNotes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AudioPlayerLab.tsx",
+			"src": "examples://components/audio-player/AudioPlayerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AudioPlayerLab.test.tsx",
+			"src": "examples://components/audio-player/AudioPlayerLab.test.tsx"
+		}
+	]
+}

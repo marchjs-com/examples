@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Dalga biçimi üstünde zamanlı yorumlar: anına iğnelenen avatarlar, çalarken açılan yorum, basınca o ana atlama.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SunsetTimelapse.tsx",
+			"src": "examples://components/timed-comments/SunsetTimelapse.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DemoTrackFeedback.tsx",
+			"src": "examples://components/timed-comments/DemoTrackFeedback.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimedCommentsLab.tsx",
+			"src": "examples://components/timed-comments/TimedCommentsLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimedCommentsLab.test.tsx",
+			"src": "examples://components/timed-comments/TimedCommentsLab.test.tsx"
+		}
+	]
+}

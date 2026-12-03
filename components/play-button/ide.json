@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Oynat ↔ duraklat simgesi biçim değiştirerek döner; yüklenirken çevresinde halka akar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MoodPads.tsx",
+			"src": "examples://components/play-button/MoodPads.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastEpisodes.tsx",
+			"src": "examples://components/play-button/PodcastEpisodes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PlayButtonLab.tsx",
+			"src": "examples://components/play-button/PlayButtonLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PlayButtonLab.test.tsx",
+			"src": "examples://components/play-button/PlayButtonLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Altyazı ve şarkı sözü düzenleyici: zaman çizelgesinde sürükle, Boşluk ile dokunarak eşle, böl, birleştir, düzelt, her biçime aktar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PoemTap.tsx",
+			"src": "examples://components/caption-editor/PoemTap.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SubtitleClip.tsx",
+			"src": "examples://components/caption-editor/SubtitleClip.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CaptionEditorLab.tsx",
+			"src": "examples://components/caption-editor/CaptionEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CaptionEditorLab.test.tsx",
+			"src": "examples://components/caption-editor/CaptionEditorLab.test.tsx"
+		}
+	]
+}

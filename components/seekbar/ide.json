@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Arabellek, bölümler ve işaretler; üstüne gelince zaman ve küçük resim önizlemesi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "DayScrubber.tsx",
+			"src": "examples://components/seekbar/DayScrubber.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LessonNotes.tsx",
+			"src": "examples://components/seekbar/LessonNotes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SeekbarLab.tsx",
+			"src": "examples://components/seekbar/SeekbarLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SeekbarLab.test.tsx",
+			"src": "examples://components/seekbar/SeekbarLab.test.tsx"
+		}
+	]
+}

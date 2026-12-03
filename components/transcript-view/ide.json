@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kaydın tam dökümü: konuşana göre paragraflar, kelimeye tıklayınca sarma, okunan kelimede kayan vurgu, arama ve dışa aktarma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PoemDuet.tsx",
+			"src": "examples://components/transcript-view/PoemDuet.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MeetingNotes.tsx",
+			"src": "examples://components/transcript-view/MeetingNotes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TranscriptViewLab.tsx",
+			"src": "examples://components/transcript-view/TranscriptViewLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TranscriptViewLab.test.tsx",
+			"src": "examples://components/transcript-view/TranscriptViewLab.test.tsx"
+		}
+	]
+}

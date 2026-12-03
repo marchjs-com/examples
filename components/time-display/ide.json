@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Geçen, kalan ya da ikisi; dokununca biçim değişir, canlı yayında CANLI yazar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "EggTimer.tsx",
+			"src": "examples://components/time-display/EggTimer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AudiobookFooter.tsx",
+			"src": "examples://components/time-display/AudiobookFooter.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimeDisplayLab.tsx",
+			"src": "examples://components/time-display/TimeDisplayLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimeDisplayLab.test.tsx",
+			"src": "examples://components/time-display/TimeDisplayLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kapağın renklerinde paylaşılabilir söz kartı: kare, hikâye ya da geniş; aynı kart görüntü olarak indirilir.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ProverbCard.tsx",
+			"src": "examples://components/lyric-card/ProverbCard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastQuote.tsx",
+			"src": "examples://components/lyric-card/PodcastQuote.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LyricCardLab.tsx",
+			"src": "examples://components/lyric-card/LyricCardLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LyricCardLab.test.tsx",
+			"src": "examples://components/lyric-card/LyricCardLab.test.tsx"
+		}
+	]
+}

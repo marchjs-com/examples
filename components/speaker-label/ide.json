@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Konuşanın adı her yerde aynı biçimde: renkli çip, [AD] etiketi ya da renkli ad; renk addan gelir.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RadioDrama.tsx",
+			"src": "examples://components/speaker-label/RadioDrama.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CourtTranscript.tsx",
+			"src": "examples://components/speaker-label/CourtTranscript.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SpeakerLabelLab.tsx",
+			"src": "examples://components/speaker-label/SpeakerLabelLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SpeakerLabelLab.test.tsx",
+			"src": "examples://components/speaker-label/SpeakerLabelLab.test.tsx"
+		}
+	]
+}

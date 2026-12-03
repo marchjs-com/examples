@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sürükle, tekerlek ya da klavye: ekolayzır bandı, denge, efekt miktarı.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MoodLamp.tsx",
+			"src": "examples://components/knob/MoodLamp.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MixerStrip.tsx",
+			"src": "examples://components/knob/MixerStrip.tsx"
+		},
+		{
+			"type": "code",
+			"name": "KnobLab.tsx",
+			"src": "examples://components/knob/KnobLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "KnobLab.test.tsx",
+			"src": "examples://components/knob/KnobLab.test.tsx"
+		}
+	]
+}

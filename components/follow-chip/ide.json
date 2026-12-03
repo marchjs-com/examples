@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Zamanı izleyen bir görünümde okuyucu uzaklaşınca çıkan ve şimdiye geri getiren çip.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ChatCatchUp.tsx",
+			"src": "examples://components/follow-chip/ChatCatchUp.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ReadingTimer.tsx",
+			"src": "examples://components/follow-chip/ReadingTimer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FollowChipLab.tsx",
+			"src": "examples://components/follow-chip/FollowChipLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FollowChipLab.test.tsx",
+			"src": "examples://components/follow-chip/FollowChipLab.test.tsx"
+		}
+	]
+}
