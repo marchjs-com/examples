@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Video ya da kamera, GPU'da canlı süzgeçler: önce/sonra, ışığa duyarlılık koruması.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TimeMachineTv.tsx",
+			"src": "examples://components/video-fx/TimeMachineTv.tsx"
+		},
+		{
+			"type": "code",
+			"name": "GreenScreenCall.tsx",
+			"src": "examples://components/video-fx/GreenScreenCall.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoFxLab.tsx",
+			"src": "examples://components/video-fx/VideoFxLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoFxLab.test.tsx",
+			"src": "examples://components/video-fx/VideoFxLab.test.tsx"
+		}
+	]
+}

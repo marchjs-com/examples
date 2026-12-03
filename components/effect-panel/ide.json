@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bir efektin denetimleri tanımından kurulur: kaydırıcı, seçim, anahtar, renk; çift tıkla sıfırla.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RetroTvKnobs.tsx",
+			"src": "examples://components/effect-panel/RetroTvKnobs.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VoiceCompressor.tsx",
+			"src": "examples://components/effect-panel/VoiceCompressor.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EffectPanelLab.tsx",
+			"src": "examples://components/effect-panel/EffectPanelLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EffectPanelLab.test.tsx",
+			"src": "examples://components/effect-panel/EffectPanelLab.test.tsx"
+		}
+	]
+}
