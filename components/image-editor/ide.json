@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kırp, filtre seç, ışığı ayarla, bitti: geri al, basılı tutunca asıl, tahmini dosya boyutu.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "AvatarMaker.tsx",
+			"src": "examples://components/image-editor/AvatarMaker.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PostComposer.tsx",
+			"src": "examples://components/image-editor/PostComposer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ImageEditorLab.tsx",
+			"src": "examples://components/image-editor/ImageEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ImageEditorLab.test.tsx",
+			"src": "examples://components/image-editor/ImageEditorLab.test.tsx"
+		}
+	]
+}

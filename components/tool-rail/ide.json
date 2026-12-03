@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Düzenleyici araç rayı: etkin araca kayan hap, kısayollar, adlar ipucunda, altında ya da üzerine gelince.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "DoodleTools.tsx",
+			"src": "examples://components/tool-rail/DoodleTools.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EditorSidebar.tsx",
+			"src": "examples://components/tool-rail/EditorSidebar.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ToolRailLab.tsx",
+			"src": "examples://components/tool-rail/ToolRailLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ToolRailLab.test.tsx",
+			"src": "examples://components/tool-rail/ToolRailLab.test.tsx"
+		}
+	]
+}

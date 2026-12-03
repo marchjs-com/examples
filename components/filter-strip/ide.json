@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Fotoğrafının canlı küçük resimleriyle filtre seç; üstüne gel, önizle.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MoodBoard.tsx",
+			"src": "examples://components/filter-strip/MoodBoard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PostComposer.tsx",
+			"src": "examples://components/filter-strip/PostComposer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FilterStripLab.tsx",
+			"src": "examples://components/filter-strip/FilterStripLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FilterStripLab.test.tsx",
+			"src": "examples://components/filter-strip/FilterStripLab.test.tsx"
+		}
+	]
+}

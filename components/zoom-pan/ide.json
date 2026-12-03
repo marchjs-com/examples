@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Fotoğrafı tekerlekle, parmakla ya da tuşlarla yakınlaştır ve kaydır; çift tıkla sığdır ↔ %100, 8× üstünde piksel ızgarası.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PixelPeek.tsx",
+			"src": "examples://components/zoom-pan/PixelPeek.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PhotoInspector.tsx",
+			"src": "examples://components/zoom-pan/PhotoInspector.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ZoomPanLab.tsx",
+			"src": "examples://components/zoom-pan/ZoomPanLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ZoomPanLab.test.tsx",
+			"src": "examples://components/zoom-pan/ZoomPanLab.test.tsx"
+		}
+	]
+}
