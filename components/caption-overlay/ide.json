@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Videonun üstünde altyazı: çift dil, SDH, dokununca sözlük ve söyleniş, gömülü yazıdan kaçan konum ve canlı altyazı; görünüm izleyicinin.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SilentFilm.tsx",
+			"src": "examples://components/caption-overlay/SilentFilm.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LanguageLesson.tsx",
+			"src": "examples://components/caption-overlay/LanguageLesson.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CaptionOverlayLab.tsx",
+			"src": "examples://components/caption-overlay/CaptionOverlayLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CaptionOverlayLab.test.tsx",
+			"src": "examples://components/caption-overlay/CaptionOverlayLab.test.tsx"
+		}
+	]
+}

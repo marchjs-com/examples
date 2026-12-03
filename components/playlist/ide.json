@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Çalma sırası: sürükleyerek sırala, karıştır, tekrar, A-B döngüsü, aralıklı tekrar, uyku zamanlayıcısı ve geçiş.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MixtapeCassette.tsx",
+			"src": "examples://components/playlist/MixtapeCassette.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StudyQueue.tsx",
+			"src": "examples://components/playlist/StudyQueue.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PlaylistLab.tsx",
+			"src": "examples://components/playlist/PlaylistLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PlaylistLab.test.tsx",
+			"src": "examples://components/playlist/PlaylistLab.test.tsx"
+		}
+	]
+}

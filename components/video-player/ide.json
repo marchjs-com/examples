@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kendini gizleyen denetimler, altyazı, bölümler ve önizleme kareleri; çift dokunuşla ±10 sn, kaydırarak sarma, basılı tutunca 2×.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "WindowSeat.tsx",
+			"src": "examples://components/video-player/WindowSeat.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CourseLesson.tsx",
+			"src": "examples://components/video-player/CourseLesson.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoPlayerLab.tsx",
+			"src": "examples://components/video-player/VideoPlayerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoPlayerLab.test.tsx",
+			"src": "examples://components/video-player/VideoPlayerLab.test.tsx"
+		}
+	]
+}

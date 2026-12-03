@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "0,25–4×, ince adımlar, ses perdesi korunur; akıllı hız sessizlikleri atlar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SnailToRocket.tsx",
+			"src": "examples://components/speed-control/SnailToRocket.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AudiobookPlayer.tsx",
+			"src": "examples://components/speed-control/AudiobookPlayer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SpeedControlLab.tsx",
+			"src": "examples://components/speed-control/SpeedControlLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SpeedControlLab.test.tsx",
+			"src": "examples://components/speed-control/SpeedControlLab.test.tsx"
+		}
+	]
+}

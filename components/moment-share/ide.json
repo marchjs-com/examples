@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bu anı paylaş: #t=1:23 bağlantısı, kopyala, sistem paylaşımı ve QR yeri; bağlantı açılınca o ana gider.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BirdsongMoment.tsx",
+			"src": "examples://components/moment-share/BirdsongMoment.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LectureTimestamps.tsx",
+			"src": "examples://components/moment-share/LectureTimestamps.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MomentShareLab.tsx",
+			"src": "examples://components/moment-share/MomentShareLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MomentShareLab.test.tsx",
+			"src": "examples://components/moment-share/MomentShareLab.test.tsx"
+		}
+	]
+}

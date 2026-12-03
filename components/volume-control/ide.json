@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sessiz, dikey ya da yatay, tekerlekle; %100'ün üstü, mono ve sağ-sol dengesi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "WhisperMeter.tsx",
+			"src": "examples://components/volume-control/WhisperMeter.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastBar.tsx",
+			"src": "examples://components/volume-control/PodcastBar.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VolumeControlLab.tsx",
+			"src": "examples://components/volume-control/VolumeControlLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VolumeControlLab.test.tsx",
+			"src": "examples://components/volume-control/VolumeControlLab.test.tsx"
+		}
+	]
+}
