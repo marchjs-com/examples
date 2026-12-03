@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Ses efektleri ya da video süzgeçleri sırayla: sürükle, kapat, kuru/ıslak, hazır ayarlar, A/B.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "EchoCanyon.tsx",
+			"src": "examples://components/effect-chain/EchoCanyon.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastCleanup.tsx",
+			"src": "examples://components/effect-chain/PodcastCleanup.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EffectChainLab.tsx",
+			"src": "examples://components/effect-chain/EffectChainLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EffectChainLab.test.tsx",
+			"src": "examples://components/effect-chain/EffectChainLab.test.tsx"
+		}
+	]
+}
