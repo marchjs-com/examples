@@ -14,7 +14,7 @@ export function MoodBoard() {
   // Reactive state: $look is the picked look's id ("cinematic" to start with); $hover is the look under the pointer or
   // keyboard focus, and null when none is.
   let $look: string | null = "cinematic"
-  let $hover: Look | null = null
+  let $hover = null as Look | null
   return <div sx={{ flex: "col", gap: 2 }}>
     {/* The big photo. ops takes the previewed look if there is one, otherwise the picked one, otherwise the empty id
         (no look). look(id) returns the list of operations of that look. ratio / fit="cover" give a wide 21:9 crop;
