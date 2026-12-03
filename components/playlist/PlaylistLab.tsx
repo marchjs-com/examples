@@ -1,4 +1,4 @@
-import { Playlist, PlayButton } from "march/media"
+import { Playlist, PlayButton } from "march/player"
 import { mediaPlayer, queue } from "march/av"
 import { Button, Card } from "march/ui"
 

@@ -1,4 +1,4 @@
-import { Playlist, PlayButton } from "march/media"
+import { Playlist, PlayButton } from "march/player"
 import { Card } from "march/ui"
 
 // MixtapeCassette: a summer cassette, the Playlist used as a plain list with no queue object behind it.

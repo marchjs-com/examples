@@ -1,4 +1,4 @@
-import { LyricsView, PlayButton, Seekbar } from "march/media"
+import { LyricsView, PlayButton, Seekbar } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Card, Toggle } from "march/ui"
 import type { CueTrack } from "march/captions"

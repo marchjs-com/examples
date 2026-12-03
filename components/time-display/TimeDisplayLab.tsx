@@ -1,4 +1,4 @@
-import { TimeDisplay, PlayButton } from "march/media"
+import { TimeDisplay, PlayButton } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Badge, Card } from "march/ui"
 

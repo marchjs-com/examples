@@ -1,4 +1,4 @@
-import { KaraokeScore } from "march/media"
+import { KaraokeScore } from "march/player"
 import { Button } from "march/ui"
 import { demoSinger, parseNoteTrack } from "march/av/pitch"
 import { onFrame } from "march/motion"

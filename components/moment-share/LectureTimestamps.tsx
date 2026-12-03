@@ -1,4 +1,5 @@
-import { MomentShare, PlayButton, TimeDisplay, Seekbar, Button, Card } from "march/ui"
+import { Button, Card } from "march/ui"
+import { MomentShare, PlayButton, TimeDisplay, Seekbar } from "march/player"
 import { mediaPlayer } from "march/av"
 
 // LectureTimestamps: a lecture video. Jump to a chapter, send a classmate a "watch from here" link, and the most

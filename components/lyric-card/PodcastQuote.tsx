@@ -1,4 +1,5 @@
-import { LyricCard, Chip, Card } from "march/ui"
+import { Chip, Card } from "march/ui"
+import { LyricCard } from "march/player"
 import type { Cue } from "march/captions"
 
 // PodcastQuote: a quote card from a podcast episode. The listener picks sentences from the transcript (each one is a

@@ -1,4 +1,4 @@
-import { FollowChip, scrollFollower } from "march/media"
+import { FollowChip, scrollFollower } from "march/player"
 import { Button } from "march/ui"
 
 // ReadingTimer: an audiobook reader. The paragraph being read is kept in the middle of the view; if the reader

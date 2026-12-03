@@ -1,4 +1,4 @@
-import { ListenTogether, PlayButton } from "march/ui"
+import { ListenTogether, PlayButton } from "march/player"
 import { mediaPlayer } from "march/av"
 import { listenTogether, type SyncMessage, type SyncReaction, type SyncStatus, type ListenTogether as Room } from "march/av/sync"
 

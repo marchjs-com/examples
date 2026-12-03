@@ -1,4 +1,4 @@
-import { CaptionOverlay } from "march/media"
+import { CaptionOverlay } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Button } from "march/ui"
 

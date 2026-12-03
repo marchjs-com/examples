@@ -1,4 +1,4 @@
-import { AudioPlayer } from "march/media"
+import { AudioPlayer } from "march/player"
 import { Card, Avatar } from "march/ui"
 
 // VoiceNotes: a chat app with a voice message and a music bar at the bottom.

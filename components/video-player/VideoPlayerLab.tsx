@@ -1,4 +1,5 @@
-import { VideoPlayer, type VideoControl, type VideoGesture } from "march/media"
+import { type VideoControl, type VideoGesture } from "march/media"
+import { VideoPlayer } from "march/player"
 import { mediaPlayer, usePlayer, type VideoHandle } from "march/av"
 import { Badge, Button, Card } from "march/ui"
 import { play } from "march/motion"

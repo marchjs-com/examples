@@ -1,4 +1,4 @@
-import { VideoPlayer } from "march/media"
+import { VideoPlayer } from "march/player"
 import { Card } from "march/ui"
 
 // WindowSeat: a train window. A muted video loops with no control bar, and a corner text counts the stops that have

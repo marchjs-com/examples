@@ -1,4 +1,5 @@
-import { LyricCard, Button, Segmented } from "march/ui"
+import { Button, Segmented } from "march/ui"
+import { LyricCard } from "march/player"
 import type { LyricCardHandle } from "march/ui"
 
 // LyricCardLab: every LyricCard prop in one place, so you can see what each one changes and copy the line you need.

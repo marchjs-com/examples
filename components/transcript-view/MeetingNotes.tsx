@@ -1,4 +1,4 @@
-import { TranscriptView, PlayButton, Seekbar } from "march/media"
+import { TranscriptView, PlayButton, Seekbar } from "march/player"
 import { mediaPlayer } from "march/av"
 import { parseCaptions } from "march/captions"
 import { Card, Badge } from "march/ui"

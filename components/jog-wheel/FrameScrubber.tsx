@@ -1,4 +1,4 @@
-import { JogWheel, PlayButton, Seekbar } from "march/media"
+import { JogWheel, PlayButton, Seekbar } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Card } from "march/ui"
 

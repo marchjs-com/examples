@@ -1,4 +1,4 @@
-import { VolumeControl, PlayButton, TimeDisplay, Seekbar } from "march/media"
+import { VolumeControl, PlayButton, TimeDisplay, Seekbar } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Card } from "march/ui"
 

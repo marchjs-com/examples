@@ -1,4 +1,4 @@
-import { VolumeControl } from "march/media"
+import { VolumeControl } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Card } from "march/ui"
 

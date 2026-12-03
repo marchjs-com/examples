@@ -1,4 +1,4 @@
-import { LyricsView, syllables } from "march/media"
+import { LyricsView, syllables } from "march/player"
 import { Button, Card, Segmented } from "march/ui"
 import { onFrame } from "march/motion"
 import { onCleanup } from "march"

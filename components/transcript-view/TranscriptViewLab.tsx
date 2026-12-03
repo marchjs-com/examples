@@ -1,4 +1,4 @@
-import { TranscriptView } from "march/media"
+import { TranscriptView } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Button, Card } from "march/ui"
 

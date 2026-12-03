@@ -1,4 +1,4 @@
-import { MomentShare, PlayButton, seekToMoment } from "march/ui"
+import { MomentShare, PlayButton, seekToMoment } from "march/player"
 import { mediaPlayer, formatTime } from "march/av"
 import { link } from "march/icons"
 

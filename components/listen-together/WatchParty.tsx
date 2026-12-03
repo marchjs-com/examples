@@ -1,4 +1,5 @@
-import { ListenTogether, PlayButton, TimeDisplay, Seekbar, TextInput, Button, Card } from "march/ui"
+import { TextInput, Button, Card } from "march/ui"
+import { ListenTogether, PlayButton, TimeDisplay, Seekbar } from "march/player"
 import { mediaPlayer } from "march/av"
 import { roomFromUrl } from "march/av/sync"
 

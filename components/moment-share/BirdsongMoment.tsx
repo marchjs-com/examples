@@ -1,4 +1,4 @@
-import { MomentShare, PlayButton, TimeDisplay } from "march/ui"
+import { MomentShare, PlayButton, TimeDisplay } from "march/player"
 import { mediaPlayer } from "march/av"
 
 // BirdsongMoment: a recording of morning birds. While it plays, the listener presses one button to send a friend the

@@ -1,4 +1,4 @@
-import { ListenTogether, PlayButton } from "march/ui"
+import { ListenTogether, PlayButton } from "march/player"
 import { mediaPlayer } from "march/av"
 
 // BreatheTogether: a shared breathing exercise. Open this example in two tabs: the circle grows and shrinks at the

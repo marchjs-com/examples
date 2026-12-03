@@ -1,4 +1,4 @@
-import { JogWheel } from "march/media"
+import { JogWheel } from "march/player"
 
 // TimeMachine: turn the wheel to travel through the years.
 // One full turn is ten years and each detent is one year. The wheel shows the year in its middle, and a line below tells

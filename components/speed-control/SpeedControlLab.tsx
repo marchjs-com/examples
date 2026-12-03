@@ -1,4 +1,4 @@
-import { SpeedControl } from "march/media"
+import { SpeedControl } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Card } from "march/ui"
 

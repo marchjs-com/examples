@@ -1,4 +1,4 @@
-import { TimedComments, PlayButton } from "march/ui"
+import { TimedComments, PlayButton } from "march/player"
 import { mediaPlayer } from "march/av"
 
 // A smooth hill of heights (0–1) used as a stand-in waveform behind the pins.

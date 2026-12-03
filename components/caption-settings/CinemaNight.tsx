@@ -1,4 +1,4 @@
-import { CaptionSettings, CaptionOverlay } from "march/media"
+import { CaptionSettings, CaptionOverlay } from "march/player"
 
 // CinemaNight: a screen and a settings panel side by side. The panel offers only three settings (size, color, edge),
 // and the caption on the screen changes instantly, because both use the same storage key.

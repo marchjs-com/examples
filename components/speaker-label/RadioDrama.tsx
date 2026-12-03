@@ -1,4 +1,4 @@
-import { SpeakerLabel } from "march/media"
+import { SpeakerLabel } from "march/player"
 
 // RadioDrama: the script of a radio play. Every character's name is a chip in that character's own color, and the
 // same name always gets the same color on every line, so the reader can follow who speaks without reading the name.

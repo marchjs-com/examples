@@ -1,4 +1,4 @@
-import { AudioPlayer } from "march/media"
+import { AudioPlayer } from "march/player"
 import { mediaPlayer, type MediaItem } from "march/av"
 import { Badge, Button, ChoicePicker, Card, IconButton } from "march/ui"
 import { animate } from "march/motion"

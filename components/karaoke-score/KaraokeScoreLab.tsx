@@ -1,4 +1,4 @@
-import { KaraokeScore } from "march/media"
+import { KaraokeScore } from "march/player"
 import { Button, Card, Segmented } from "march/ui"
 import { mediaPlayer } from "march/av"
 import { demoSinger, detectPitch, midiToName, parseNoteTrack } from "march/av/pitch"

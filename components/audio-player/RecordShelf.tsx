@@ -1,4 +1,4 @@
-import { AudioPlayer } from "march/media"
+import { AudioPlayer } from "march/player"
 import { queue } from "march/av"
 import { IconButton, Picture } from "march/ui"
 

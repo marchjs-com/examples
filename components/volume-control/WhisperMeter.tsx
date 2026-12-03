@@ -1,4 +1,4 @@
-import { VolumeControl } from "march/media"
+import { VolumeControl } from "march/player"
 
 // WhisperMeter: from a whisper to a concert.
 // As the volume changes, a face and a short phrase change with it; muting shows the silent face. Above 100 % (max is

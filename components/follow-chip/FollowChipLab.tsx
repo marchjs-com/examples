@@ -1,4 +1,4 @@
-import { FollowChip, scrollFollower } from "march/media"
+import { FollowChip, scrollFollower } from "march/player"
 import { Button } from "march/ui"
 import { star } from "march/icons"
 

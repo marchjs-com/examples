@@ -1,4 +1,5 @@
-import { TimedComments, PlayButton, TimeDisplay, Card } from "march/ui"
+import { Card } from "march/ui"
+import { TimedComments, PlayButton, TimeDisplay } from "march/player"
 import { mediaPlayer } from "march/av"
 import type { TimedComment } from "march/ui"
 

@@ -1,4 +1,4 @@
-import { PlayButton } from "march/media"
+import { PlayButton } from "march/player"
 
 // Four ambient sounds. `ad` is the name (Rain, Forest, Sea, Fireplace) and `renk` a theme color token.
 const PADS = [

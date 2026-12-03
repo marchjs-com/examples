@@ -1,4 +1,4 @@
-import { SpeakerLabel, speakerSlot, speakerColor } from "march/media"
+import { SpeakerLabel, speakerSlot, speakerColor } from "march/player"
 import { Button } from "march/ui"
 
 // SpeakerLabelLab: every SpeakerLabel prop in one place, so you can see what each one changes and copy the line you

@@ -1,4 +1,5 @@
-import { LyricCard, Button } from "march/ui"
+import { Button } from "march/ui"
+import { LyricCard } from "march/player"
 
 // ProverbCard: the proverb of the day. Each press of the button shows a new saying in a new color set; the card can
 // be downloaded as an image. Use this pattern when the text and the palette are plain values you change over time:

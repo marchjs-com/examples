@@ -1,4 +1,4 @@
-import { CaptionSettings } from "march/media"
+import { CaptionSettings } from "march/player"
 import { Card } from "march/ui"
 
 // PlayerPreferences: the "Caption preferences" page of a video site. It shows all controls, offers high-contrast

@@ -1,5 +1,5 @@
 import { test, expect, renderTest } from "march/testing"
-import { closeStickyPlayer } from "march/media"
+import { closeStickyPlayer } from "march/player"
 import { AudioPlayerLab } from "./AudioPlayerLab.tsx"
 
 // Tests for AudioPlayerLab. They run in the MarchIDE "Tests" tab each time you save.

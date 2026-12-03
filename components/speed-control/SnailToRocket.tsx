@@ -1,4 +1,4 @@
-import { SpeedControl } from "march/media"
+import { SpeedControl } from "march/player"
 
 // SnailToRocket: pick a speed and a matching racer appears.
 // From a snail at 0.25x to a rocket at 3x, the emoji and its name change with the chosen rate. This shows

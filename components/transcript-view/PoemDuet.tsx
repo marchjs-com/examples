@@ -1,4 +1,4 @@
-import { TranscriptView, PlayButton } from "march/media"
+import { TranscriptView, PlayButton } from "march/player"
 import { mediaPlayer } from "march/av"
 
 // A small helper that builds one cue: start and end in seconds, the speaker's name, and the line of the poem.

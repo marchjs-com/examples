@@ -1,4 +1,4 @@
-import { CaptionOverlay, CaptionSettings, PlayButton, Seekbar } from "march/media"
+import { CaptionOverlay, CaptionSettings, PlayButton, Seekbar } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Disclosure, Checkbox } from "march/ui"
 

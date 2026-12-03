@@ -1,4 +1,4 @@
-import { VideoPlayer } from "march/media"
+import { VideoPlayer } from "march/player"
 import { usePlayer, type VideoHandle } from "march/av"
 import { Badge, Button, Card } from "march/ui"
 

@@ -1,4 +1,4 @@
-import { FollowChip, scrollFollower } from "march/media"
+import { FollowChip, scrollFollower } from "march/player"
 import { onCleanup } from "march"
 import { onFrame } from "march/motion"
 

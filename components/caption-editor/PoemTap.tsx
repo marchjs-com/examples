@@ -1,4 +1,4 @@
-import { CaptionEditor, linesToTrack } from "march/media"
+import { CaptionEditor, linesToTrack } from "march/player"
 
 // PoemTap: a poem synced to music by tapping. Play the melody and press Space at the start of each line; Ctrl+Z undoes
 // a wrong tap. Use this pattern to time plain text (a poem, lyrics, a script) to audio without typing timestamps.

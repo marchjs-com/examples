@@ -1,4 +1,4 @@
-import { SpeakerLabel, speakerColor } from "march/media"
+import { SpeakerLabel, speakerColor } from "march/player"
 import { Avatar } from "march/ui"
 
 // CourtTranscript: a court record. Each line is introduced by an SDH-style (subtitles for the deaf and hard of

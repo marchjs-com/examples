@@ -1,4 +1,4 @@
-import { Seekbar } from "march/media"
+import { Seekbar } from "march/player"
 import { Card } from "march/ui"
 
 // The phases of a day, as Seekbar chapters: `start` is in seconds since midnight, `title` is shown in the bubble.

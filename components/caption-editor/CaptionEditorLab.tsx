@@ -1,4 +1,4 @@
-import { CaptionEditor } from "march/media"
+import { CaptionEditor } from "march/player"
 import { mediaPlayer } from "march/av"
 import { Button, Card } from "march/ui"
 import type { CueTrack } from "march/captions"

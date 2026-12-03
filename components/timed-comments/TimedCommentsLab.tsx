@@ -1,4 +1,5 @@
-import { TimedComments, Button } from "march/ui"
+import { Button } from "march/ui"
+import { TimedComments } from "march/player"
 import type { TimedComment } from "march/ui"
 
 // TimedCommentsLab: every TimedComments prop in one place, so you can see what each one changes and copy the line you

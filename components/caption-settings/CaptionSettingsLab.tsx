@@ -1,4 +1,4 @@
-import { CaptionSettings, captionPrefs } from "march/media"
+import { CaptionSettings, captionPrefs } from "march/player"
 import { Card } from "march/ui"
 
 // CaptionSettingsLab: every CaptionSettings prop in one place, so you can see what each one changes and copy the line
