@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Her içeriğin üstünde kırpma çerçevesi: oranlar, daire, kılavuzlar, ufku düzleme.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PolaroidFrame.tsx",
+			"src": "examples://components/crop-box/PolaroidFrame.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProfilePicture.tsx",
+			"src": "examples://components/crop-box/ProfilePicture.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CropBoxLab.tsx",
+			"src": "examples://components/crop-box/CropBoxLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CropBoxLab.test.tsx",
+			"src": "examples://components/crop-box/CropBoxLab.test.tsx"
+		}
+	]
+}

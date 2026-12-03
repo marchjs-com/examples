@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Düzenleme listesini GPU'da canlı gösterir; basılı tut, aslını gör.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "GoldenHour.tsx",
+			"src": "examples://components/image-view/GoldenHour.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProductPhoto.tsx",
+			"src": "examples://components/image-view/ProductPhoto.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ImageViewLab.tsx",
+			"src": "examples://components/image-view/ImageViewLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ImageViewLab.test.tsx",
+			"src": "examples://components/image-view/ImageViewLab.test.tsx"
+		}
+	]
+}

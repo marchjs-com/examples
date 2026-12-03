@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Fotoğraf ayarı kaydırıcısı: nötr noktadan dolgu, boyalı iz, işaretli değer; çift tıkla ya da Delete ile sıfırla.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CoffeeHeat.tsx",
+			"src": "examples://components/adjust-slider/CoffeeHeat.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LightPanel.tsx",
+			"src": "examples://components/adjust-slider/LightPanel.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AdjustSliderLab.tsx",
+			"src": "examples://components/adjust-slider/AdjustSliderLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AdjustSliderLab.test.tsx",
+			"src": "examples://components/adjust-slider/AdjustSliderLab.test.tsx"
+		}
+	]
+}

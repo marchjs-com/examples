@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Ton eğrileri: RGB ve kanal kanal, sürüklenen noktalar, arkada histogram.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "Negative.tsx",
+			"src": "examples://components/curve-editor/Negative.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ToneStudio.tsx",
+			"src": "examples://components/curve-editor/ToneStudio.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CurveEditorLab.tsx",
+			"src": "examples://components/curve-editor/CurveEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CurveEditorLab.test.tsx",
+			"src": "examples://components/curve-editor/CurveEditorLab.test.tsx"
+		}
+	]
+}

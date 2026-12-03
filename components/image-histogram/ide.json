@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Fotoğrafın tonları: RGB, parlaklık, kırpılma uyarıları.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "FourScenes.tsx",
+			"src": "examples://components/image-histogram/FourScenes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ExposureCheck.tsx",
+			"src": "examples://components/image-histogram/ExposureCheck.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ImageHistogramLab.tsx",
+			"src": "examples://components/image-histogram/ImageHistogramLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ImageHistogramLab.test.tsx",
+			"src": "examples://components/image-histogram/ImageHistogramLab.test.tsx"
+		}
+	]
+}
