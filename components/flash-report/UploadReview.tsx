@@ -19,7 +19,8 @@ async function Review() {
   // Some browsers cannot record from a canvas; say so instead of showing an empty card.
   if (!clip) return <Alert tone="warn">Bu tarayıcı tuvalden video kaydedemiyor.</Alert>
   // $report: the finished report, or null while it is still being made. $published: the state shown after the button.
-  let $report: Report | null = null
+  // "as" keeps the type wide: TypeScript would otherwise narrow a never-reassigned-here null to null
+  let $report = null as Report | null
   let $published = ""
   return <div sx={{ flex: "col", gap: 3 }}>
     {/* The checker. src: the clip to check and play. onReport: called when the analysis ends; it stores the report,
