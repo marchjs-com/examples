@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Katmanlar, maskeler, seçimler, fırça motoru, dönüştürme, yazı, ayar katmanları, geçmiş; PSD ve dışa aktarma: tam bir fotoğraf düzenleyici.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SketchPad.tsx",
+			"src": "examples://components/photo-editor/SketchPad.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProductRetouch.tsx",
+			"src": "examples://components/photo-editor/ProductRetouch.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PhotoEditorLab.tsx",
+			"src": "examples://components/photo-editor/PhotoEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PhotoEditorLab.test.tsx",
+			"src": "examples://components/photo-editor/PhotoEditorLab.test.tsx"
+		}
+	]
+}
