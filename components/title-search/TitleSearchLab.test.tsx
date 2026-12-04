@@ -26,7 +26,8 @@ test("sorgu iki yapım bulur", async () => {
 test("tür çipi bind:genre'yi yazar", async () => {
   const s = renderTest(() => <TitleSearchLab />)
   const dram = s.all(".lab-main .m-tsearch-genre").find((b: Element) => b.textContent!.trim() === "Dram")!
-  await s.click(dram)
+  // a filter Chip is a pill whose press target is its inner button (.m-chip2-hit)
+  await s.click(dram.querySelector(".m-chip2-hit")!)
   expect(s.get(".lab-state")!.textContent).toBe("sorgu: kuz · tür: Dram")
 })
 
