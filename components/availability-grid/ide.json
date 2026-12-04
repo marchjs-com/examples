@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Gün × saat ızgarası: müsait saatleri sürükleyerek boya, grubun ısı haritasında kimin boş olduğunu gör ya da kapasiteli bir aralık rezerve et.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "QuietHours.tsx",
+			"src": "examples://components/availability-grid/QuietHours.tsx"
+		},
+		{
+			"type": "code",
+			"name": "WorkshopBooking.tsx",
+			"src": "examples://components/availability-grid/WorkshopBooking.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AvailabilityGridLab.tsx",
+			"src": "examples://components/availability-grid/AvailabilityGridLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AvailabilityGridLab.test.tsx",
+			"src": "examples://components/availability-grid/AvailabilityGridLab.test.tsx"
+		}
+	]
+}

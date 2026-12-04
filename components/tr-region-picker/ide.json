@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "İl → İlçe → Mahalle seçici: Türkçe arama, plaka koduyla bulma, mahalleler senin servisinden.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "HometownPlate.tsx",
+			"src": "examples://components/tr-region-picker/HometownPlate.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EventSignup.tsx",
+			"src": "examples://components/tr-region-picker/EventSignup.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TrRegionPickerLab.tsx",
+			"src": "examples://components/tr-region-picker/TrRegionPickerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TrRegionPickerLab.test.tsx",
+			"src": "examples://components/tr-region-picker/TrRegionPickerLab.test.tsx"
+		}
+	]
+}

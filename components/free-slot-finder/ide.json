@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Katılımcıların meşgul saatleri tek zaman çizelgesinde; herkesin boş olduğu saatler sıralı öneriler olarak, seçilen bant halinde.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "FriendsCall.tsx",
+			"src": "examples://components/free-slot-finder/FriendsCall.tsx"
+		},
+		{
+			"type": "code",
+			"name": "OrganizerMeeting.tsx",
+			"src": "examples://components/free-slot-finder/OrganizerMeeting.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FreeSlotFinderLab.tsx",
+			"src": "examples://components/free-slot-finder/FreeSlotFinderLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FreeSlotFinderLab.test.tsx",
+			"src": "examples://components/free-slot-finder/FreeSlotFinderLab.test.tsx"
+		}
+	]
+}

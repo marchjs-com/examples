@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Odak / kısa mola / uzun mola döngüsü; evre değişince renk değiştiren, molada soluyan büyük halka.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "IntervalWorkout.tsx",
+			"src": "examples://components/pomodoro/IntervalWorkout.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StudyDesk.tsx",
+			"src": "examples://components/pomodoro/StudyDesk.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PomodoroLab.tsx",
+			"src": "examples://components/pomodoro/PomodoroLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PomodoroLab.test.tsx",
+			"src": "examples://components/pomodoro/PomodoroLab.test.tsx"
+		}
+	]
+}

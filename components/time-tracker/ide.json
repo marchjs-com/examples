@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "İş ve projeye zaman tut: canlı süre, haftanın çubukları, güne göre kayıtlar, yerinde düzenleme ve geri al.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ReadingLog.tsx",
+			"src": "examples://components/time-tracker/ReadingLog.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EventCrewHours.tsx",
+			"src": "examples://components/time-tracker/EventCrewHours.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimeTrackerLab.tsx",
+			"src": "examples://components/time-tracker/TimeTrackerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimeTrackerLab.test.tsx",
+			"src": "examples://components/time-tracker/TimeTrackerLab.test.tsx"
+		}
+	]
+}

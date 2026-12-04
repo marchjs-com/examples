@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Salon, konser, tiyatro ve restoran için koltuk ve masa seçici; fiyat bölgeleri, canlı doluluk, yakınlaştırma ve toplam.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CampfireCircle.tsx",
+			"src": "examples://components/seat-picker/CampfireCircle.tsx"
+		},
+		{
+			"type": "code",
+			"name": "OpenAirCinema.tsx",
+			"src": "examples://components/seat-picker/OpenAirCinema.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SeatPickerLab.tsx",
+			"src": "examples://components/seat-picker/SeatPickerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SeatPickerLab.test.tsx",
+			"src": "examples://components/seat-picker/SeatPickerLab.test.tsx"
+		}
+	]
+}

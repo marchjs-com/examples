@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kaydırılan harita: işaretçiler, kümeler, ısı, rotalar, çizim; karolar senin kancan.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TreasureIsland.tsx",
+			"src": "examples://components/map-view/TreasureIsland.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MeetupFinder.tsx",
+			"src": "examples://components/map-view/MeetupFinder.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MapViewLab.tsx",
+			"src": "examples://components/map-view/MapViewLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MapViewLab.test.tsx",
+			"src": "examples://components/map-view/MapViewLab.test.tsx"
+		}
+	]
+}
