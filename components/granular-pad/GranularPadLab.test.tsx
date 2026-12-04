@@ -52,7 +52,7 @@ test("kapatılan parçalar", () => {
   const s = renderTest(() => <GranularPadLab />)
   expect(s.get(".lab-off .m-knob-dial")).toBeFalsy()
   expect(s.get(".lab-off .m-granular-freeze")).toBeFalsy()
-  expect(s.get(".lab-off canvas")).toBeFalsy()
+  expect(s.get(".lab-off .m-granular-particles")).toBeFalsy()
   expect(s.get(".lab-off .my-grains")).toBeTruthy()
   expect(s.get(".lab-off .m-granular-xy")!.getAttribute("aria-valuetext")!).toContain("80")
 })

@@ -54,7 +54,7 @@ test("boş yuva onInsertClick'i çağırır; insertName yuvayı adlandırır", a
 })
 
 // Proves the compact consoles: narrow with no sends, buses, record-arm or readout (and the own class); the filtered one
-// shows only the vocal strip and no master.
+// shows only the vocal track strip (filter picks tracks; bus strips stay) and no master.
 test("dar konsol parçaları gizler; filter yalnız vokali gösterir", async () => {
   const s = renderTest(() => <MixerLab />)
   const narrow = s.get(".lab-narrow .m-mixer")!
@@ -64,7 +64,7 @@ test("dar konsol parçaları gizler; filter yalnız vokali gösterir", async () 
   expect(s.get(".lab-narrow .m-mixer-buses")).toBeFalsy()
   expect(s.get(".lab-narrow .m-mixer-strip-toggle.is-arm")).toBeFalsy()
   expect(s.get(".lab-narrow .m-mixer-strip-readout")).toBeFalsy()
-  expect(s.all(".lab-filter .m-mixer-strip").length).toBe(1)
-  expect(s.get(".lab-filter .m-mixer-strip")!.getAttribute("aria-label")).toBe("Vokal")
+  expect(s.all(".lab-filter .m-mixer-tracks .m-mixer-strip").length).toBe(1)
+  expect(s.get(".lab-filter .m-mixer-tracks .m-mixer-strip")!.getAttribute("aria-label")).toBe("Vokal")
   expect(s.get(".lab-filter .m-mixer-master")).toBeFalsy()
 })

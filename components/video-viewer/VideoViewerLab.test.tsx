@@ -33,9 +33,9 @@ test("monitör: adlı bölge, resim, kendi etiketler, class, onReady", async () 
 // "none"; the quality button turns proxy off and onProxyChange reports it.
 test("kılavuz ve kalite düğmeleri durumu değiştirir ve bildirir", async () => {
   const s = renderTest(() => <VideoViewerLab />)
-  expect(s.get(".lab-main .m-vv-guides")!.hidden).toBe(false)
+  expect((s.get(".lab-main .m-vv-guides") as HTMLElement).hidden).toBe(false)
   await s.click(".lab-main .m-vv-guides-btn")
-  expect(s.get(".lab-main .m-vv-guides")!.hidden).toBe(true)
+  expect((s.get(".lab-main .m-vv-guides") as HTMLElement).hidden).toBe(true)
   expect(s.sees("kılavuz none")).toBe(true)
   expect(s.get(".lab-main .m-vv-quality")!.getAttribute("aria-pressed")).toBe("true")
   await s.click(".lab-main .m-vv-quality")
@@ -49,7 +49,7 @@ test("parçalar kapalı, 9:16 sahne, overlay", async () => {
   await s.flush()
   expect(s.get(".lab-parts .m-vv-tc")).toBeFalsy()
   for (const c of ["m-vv-guides-btn", "m-vv-quality", "m-vv-zoom", "m-vv-loop"]) expect(s.get(`.lab-parts .${c}`)).toBeFalsy()
-  expect(s.get(".lab-parts .m-vv")!.style.getPropertyValue("--m-vv-stage-aspect")).toBe("0.5625")
+  expect((s.get(".lab-parts .m-vv") as HTMLElement).style.getPropertyValue("--m-vv-stage-aspect")).toBe("0.5625")
   expect(s.get(".lab-parts .m-vv-overlay .my-overlay")!.textContent).toBe("30 fps")
 })
 
