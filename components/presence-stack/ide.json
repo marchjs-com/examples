@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kim burada: renkli avatarlar, durum halkaları, yazıyor balonu ve takip et.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "WhoIsHere.tsx",
+			"src": "examples://components/presence-stack/WhoIsHere.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DocCollaborators.tsx",
+			"src": "examples://components/presence-stack/DocCollaborators.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PresenceStackLab.tsx",
+			"src": "examples://components/presence-stack/PresenceStackLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PresenceStackLab.test.tsx",
+			"src": "examples://components/presence-stack/PresenceStackLab.test.tsx"
+		}
+	]
+}

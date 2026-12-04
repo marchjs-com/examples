@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sallanan zil, yuvarlanan rozet, gün grupları, yığınlar, kaydırma ve bildirim ayarları.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BellDemo.tsx",
+			"src": "examples://components/notification-center/BellDemo.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ActivityPage.tsx",
+			"src": "examples://components/notification-center/ActivityPage.tsx"
+		},
+		{
+			"type": "code",
+			"name": "NotificationCenterLab.tsx",
+			"src": "examples://components/notification-center/NotificationCenterLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "NotificationCenterLab.test.tsx",
+			"src": "examples://components/notification-center/NotificationCenterLab.test.tsx"
+		}
+	]
+}

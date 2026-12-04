@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "QR kodu dalga gibi belirir: logolu, noktalı ya da yuvarlak modüller, karanlık temada da okunur.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "WifiCard.tsx",
+			"src": "examples://components/qr-code/WifiCard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EventTicket.tsx",
+			"src": "examples://components/qr-code/EventTicket.tsx"
+		},
+		{
+			"type": "code",
+			"name": "QrCodeLab.tsx",
+			"src": "examples://components/qr-code/QrCodeLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "QrCodeLab.test.tsx",
+			"src": "examples://components/qr-code/QrCodeLab.test.tsx"
+		}
+	]
+}
