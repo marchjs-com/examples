@@ -32,7 +32,8 @@ export function PhotoUpload() {
   // The chosen quality (percent) and format, and the latest comparison result (null until the first one arrives).
   let $quality = 70
   let $format = "webp"
-  let $result: QualityResult | null = null
+  // "as" keeps the type wide: the result arrives later through onResult, TypeScript would otherwise narrow it to null
+  let $result = null as QualityResult | null
   // True when QualityCompare advises keeping the smaller copy (it is smaller and no difference is visible).
   const $ok = !!$result?.suggestion?.keepB
   return <Card title="Profil fotoğrafı">
