@@ -8,13 +8,13 @@
 //
 // Animation: motion={{ duration: 260, easing: "out" }} keeps the value ticks and the frame glide short; they stay on
 // the motion engine, so reduced motion and "Stop all" apply.
-import { Spreadsheet, type SpreadsheetApi } from "march/office"
+import { Spreadsheet, type SpreadsheetApi, type SheetCells } from "march/office"
 import { createCollab, memoryRoom } from "march/collab"
 import { undoHistory } from "march/managers/undo"
 import { Button, Toggle, UndoRedo } from "march/ui"
 
 export function SpreadsheetLab() {
-  let $cells = {
+  let $cells: SheetCells = {
     A1: { v: "Ürün", s: { b: true } }, B1: { v: "Fiyat", s: { b: true } }, C1: { v: "KDV'li", s: { b: true } },
     A2: { v: "Defter" }, B2: { v: 120 }, C2: { f: "KDV(B2)", s: { fmt: "currency" } },
     A3: { v: "Kalem" }, B3: { v: 35.5 }, C3: { f: "KDV(B3)", s: { fmt: "currency" } },
@@ -31,7 +31,8 @@ export function SpreadsheetLab() {
   let api: SpreadsheetApi | null = null
   return <div sx={{ flex: "col", gap: 3 }}>
     <div sx={{ flex: ["row", "wrap"], gap: 2 }}>
-      <UndoRedo history={history} size="sm" />
+      {/* UndoRedo: undo / redo buttons driven by our history (the class is a hook for the tests). */}
+      <UndoRedo history={history} size="sm" class="lab-history" />
       {/* api.set writes cells typed like in the grid (one undo step); the formulas recalculate. */}
       <Button size="sm" class="lab-raise" on:click={() => api?.set({ B2: "150", B3: "40" }, "Fiyat artışı")}>Fiyatları artır</Button>
       <Toggle bind:value={$readonly}>Salt okunur</Toggle>

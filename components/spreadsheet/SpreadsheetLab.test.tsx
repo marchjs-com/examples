@@ -29,12 +29,12 @@ test("fiyatlar artınca formüller yeniden hesaplanır", async () => {
   expect(s.get(".lab-status")?.textContent).toContain("değişiklik: 1")
 })
 
-// The undo button takes the price change back.
+// The undo button (the first one in our UndoRedo pair) takes the price change back.
 test("geri al eski fiyatları getirir", async () => {
   const s = renderTest(() => <SpreadsheetLab />)
   await s.flush()
   await s.click(s.get(".lab-raise")!)
-  await s.click("Geri al")
+  await s.click(s.get(".lab-history button")!)
   await s.flush()
   expect(cell(s, "B2")).toBe("120")
 })

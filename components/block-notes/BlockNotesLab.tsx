@@ -23,7 +23,8 @@ export function BlockNotesLab() {
   const collab = createCollab({ base: { blocks: {} }, transport: memoryRoom().join(), name: "Lab", color: "brand-green", history })
   return <div sx={{ flex: "col", gap: 3 }}>
     <div sx={{ flex: ["row", "wrap"], gap: 2 }}>
-      <UndoRedo history={history} size="sm" />
+      {/* UndoRedo: undo / redo buttons driven by our history (the class is a hook for the tests). */}
+      <UndoRedo history={history} size="sm" class="lab-history" />
       {/* api.insert adds a block (here our own "rating" type) after the last one; it is one undo step. */}
       <Button size="sm" class="lab-add" on:click={() => api?.insert({ type: "rating", data: { stars: 4 } })}>Puan ekle</Button>
       <Toggle bind:value={$readonly}>Salt okunur</Toggle>

@@ -11,11 +11,11 @@
 // so you can see the sync happen; swap it for broadcastTransport("budget") or socketTransport(ws) in a real app.
 //
 // Animation: a cell changed by the other person flashes; recalculated values tick. All on the motion engine.
-import { Spreadsheet } from "march/office"
+import { Spreadsheet, type SheetCells } from "march/office"
 import { createCollab, memoryRoom } from "march/collab"
 
 // The starting sheet: costs per quarter, a total column and a total row. The first replica seeds the room with it.
-const START = {
+const START: SheetCells = {
   A1: { v: "Kalem", s: { b: true } }, B1: { v: "Ç1", s: { b: true, align: "end" } }, C1: { v: "Ç2", s: { b: true, align: "end" } },
   D1: { v: "Ç3", s: { b: true, align: "end" } }, E1: { v: "Toplam", s: { b: true, align: "end" } },
   A2: { v: "Maaşlar" }, B2: { v: 420000 }, C2: { v: 420000 }, D2: { v: 455000 },

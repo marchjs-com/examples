@@ -11,11 +11,11 @@
 // Animation: recalculated values tick on the motion engine; the selection frame glides. Reduced motion and the global
 // speed / "Stop all" apply; motion={false} turns it off.
 // Keyboard: arrows move, typing replaces a cell, Enter commits and moves down, Ctrl+Z undoes.
-import { Spreadsheet } from "march/office"
+import { Spreadsheet, type SheetCells } from "march/office"
 
 export function SplitTheBill() {
   // The sheet as plain data. bind:cells keeps this signal up to date with every edit made in the grid.
-  let $cells = {
+  let $cells: SheetCells = {
     A1: { v: "Kişi", s: { b: true } }, B1: { v: "Sipariş", s: { b: true, align: "end" } },
     A2: { v: "Deniz" }, B2: { v: 420 },
     A3: { v: "Ece" }, B3: { v: 365 },

@@ -32,7 +32,7 @@ test("geri al eklenen bloğu kaldırır", async () => {
   const s = renderTest(() => <BlockNotesLab />)
   await s.flush()
   await s.click(s.get(".lab-add")!)
-  await s.click("Geri al")
+  await s.click(s.get(".lab-history button")!)
   await s.flush()
   expect(s.get(".lab-notes .m-bn-rating")).toBe(null)
 })
