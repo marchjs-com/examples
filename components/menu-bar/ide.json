@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Dosya, Düzen, Görünüm: menüler, istediğin kadar derin alt menüler, tek sekme durağı, ok tuşları, Alt + harf.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RetroDesktop.tsx",
+			"src": "examples://components/menu-bar/RetroDesktop.tsx"
+		},
+		{
+			"type": "code",
+			"name": "NotesApp.tsx",
+			"src": "examples://components/menu-bar/NotesApp.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MenuBarLab.tsx",
+			"src": "examples://components/menu-bar/MenuBarLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MenuBarLab.test.tsx",
+			"src": "examples://components/menu-bar/MenuBarLab.test.tsx"
+		}
+	]
+}
