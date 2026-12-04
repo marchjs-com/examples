@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sahne zamanlayıcısı: geri sayım ya da turlu kronometre; uyarı ve son dakika renkleri, süre aşımında kırmızı nabız.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PlankTimer.tsx",
+			"src": "examples://components/stage-timer/PlankTimer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TalkPanel.tsx",
+			"src": "examples://components/stage-timer/TalkPanel.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StageTimerLab.tsx",
+			"src": "examples://components/stage-timer/StageTimerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StageTimerLab.test.tsx",
+			"src": "examples://components/stage-timer/StageTimerLab.test.tsx"
+		}
+	]
+}

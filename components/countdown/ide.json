@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bir ana kadar geri sayar: çevrilen kartlar, yuvarlanan rakamlar, halkalar ya da düz metin; bitince kutlar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TeaTimer.tsx",
+			"src": "examples://components/countdown/TeaTimer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EventStarts.tsx",
+			"src": "examples://components/countdown/EventStarts.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CountdownLab.tsx",
+			"src": "examples://components/countdown/CountdownLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CountdownLab.test.tsx",
+			"src": "examples://components/countdown/CountdownLab.test.tsx"
+		}
+	]
+}

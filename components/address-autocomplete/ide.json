@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kendi servisinle adres arama: gecikmeli sorgu, eski isteği iptal, eşleşme vurgusu, son seçimler.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PinDrop.tsx",
+			"src": "examples://components/address-autocomplete/PinDrop.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EventVenue.tsx",
+			"src": "examples://components/address-autocomplete/EventVenue.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AddressAutocompleteLab.tsx",
+			"src": "examples://components/address-autocomplete/AddressAutocompleteLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AddressAutocompleteLab.test.tsx",
+			"src": "examples://components/address-autocomplete/AddressAutocompleteLab.test.tsx"
+		}
+	]
+}

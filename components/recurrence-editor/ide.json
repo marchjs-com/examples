@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Tekrar kuralı (RRULE): hazır kalıplar, günler, bitiş, Türkçe cümle ve sıradaki tarihler.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PlantWatering.tsx",
+			"src": "examples://components/recurrence-editor/PlantWatering.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EventSeries.tsx",
+			"src": "examples://components/recurrence-editor/EventSeries.tsx"
+		},
+		{
+			"type": "code",
+			"name": "RecurrenceEditorLab.tsx",
+			"src": "examples://components/recurrence-editor/RecurrenceEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "RecurrenceEditorLab.test.tsx",
+			"src": "examples://components/recurrence-editor/RecurrenceEditorLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Saat dilimleri tek cetvelde: imleci sürükle, her şehrin saati, farkı ve gün değişimi birlikte kayar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "NewYearWave.tsx",
+			"src": "examples://components/time-zone-converter/NewYearWave.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LiveStreamTimes.tsx",
+			"src": "examples://components/time-zone-converter/LiveStreamTimes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimeZoneConverterLab.tsx",
+			"src": "examples://components/time-zone-converter/TimeZoneConverterLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimeZoneConverterLab.test.tsx",
+			"src": "examples://components/time-zone-converter/TimeZoneConverterLab.test.tsx"
+		}
+	]
+}
