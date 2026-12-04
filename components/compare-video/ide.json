@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "İki video adım adım: sürüklenen bölücü, yan yana ya da A/B, tek çubuk ikisini de oynatır.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ColorGrade.tsx",
+			"src": "examples://components/compare-video/ColorGrade.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CodecShootout.tsx",
+			"src": "examples://components/compare-video/CodecShootout.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CompareVideoLab.tsx",
+			"src": "examples://components/compare-video/CompareVideoLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CompareVideoLab.test.tsx",
+			"src": "examples://components/compare-video/CompareVideoLab.test.tsx"
+		}
+	]
+}

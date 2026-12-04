@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Ses dilleri (sesli betimleme, yorum) ve altyazılar (SDH, zorunlu) iki sütunda, altında altyazı görünümü.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "FilmLanguages.tsx",
+			"src": "examples://components/track-panel/FilmLanguages.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AccessibleAudio.tsx",
+			"src": "examples://components/track-panel/AccessibleAudio.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TrackPanelLab.tsx",
+			"src": "examples://components/track-panel/TrackPanelLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TrackPanelLab.test.tsx",
+			"src": "examples://components/track-panel/TrackPanelLab.test.tsx"
+		}
+	]
+}

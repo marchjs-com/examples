@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Üstüne gelince büyüyen kart: sessiz önizleme, oynat / listeye ekle / beğen, etiketler, ilk 10 numarası.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BrowseGrid.tsx",
+			"src": "examples://components/title-card/BrowseGrid.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TopTen.tsx",
+			"src": "examples://components/title-card/TopTen.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TitleCardLab.tsx",
+			"src": "examples://components/title-card/TitleCardLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TitleCardLab.test.tsx",
+			"src": "examples://components/title-card/TitleCardLab.test.tsx"
+		}
+	]
+}

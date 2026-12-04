@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Karttan büyüyüp ona dönen ayrıntı penceresi: fragman, bölümler, benzerleri, oyuncular.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CardToDetail.tsx",
+			"src": "examples://components/title-detail/CardToDetail.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SeriesPage.tsx",
+			"src": "examples://components/title-detail/SeriesPage.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TitleDetailLab.tsx",
+			"src": "examples://components/title-detail/TitleDetailLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TitleDetailLab.test.tsx",
+			"src": "examples://components/title-detail/TitleDetailLab.test.tsx"
+		}
+	]
+}

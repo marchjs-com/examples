@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "WebGL'de 360° video ya da görsel: sürükleyerek bak, yakınlaştır, pusula, cihazla bak.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PanoramaTour.tsx",
+			"src": "examples://components/video-360/PanoramaTour.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LookAround.tsx",
+			"src": "examples://components/video-360/LookAround.tsx"
+		},
+		{
+			"type": "code",
+			"name": "Video360Lab.tsx",
+			"src": "examples://components/video-360/Video360Lab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "Video360Lab.test.tsx",
+			"src": "examples://components/video-360/Video360Lab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Oynatıcı beklerken görüntüyü karartan ve birleşip ayrılan sıvı lekeler çizen gösterge.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SlowStream.tsx",
+			"src": "examples://components/buffering-veil/SlowStream.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UploadWaiting.tsx",
+			"src": "examples://components/buffering-veil/UploadWaiting.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BufferingVeilLab.tsx",
+			"src": "examples://components/buffering-veil/BufferingVeilLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BufferingVeilLab.test.tsx",
+			"src": "examples://components/buffering-veil/BufferingVeilLab.test.tsx"
+		}
+	]
+}

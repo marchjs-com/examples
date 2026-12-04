@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Jenerikteki sonraki bölüm kartı: geri sayım çubuğu sıfırda oynatır; üstüne gelmek bekletir, Esc vazgeçer.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BingeNight.tsx",
+			"src": "examples://components/up-next/BingeNight.tsx"
+		},
+		{
+			"type": "code",
+			"name": "NextLesson.tsx",
+			"src": "examples://components/up-next/NextLesson.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UpNextLab.tsx",
+			"src": "examples://components/up-next/UpNextLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UpNextLab.test.tsx",
+			"src": "examples://components/up-next/UpNextLab.test.tsx"
+		}
+	]
+}

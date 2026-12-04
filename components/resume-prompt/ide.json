@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Oynatmadan önce “12:34 anından devam et” ya da “Baştan başla” seçimi, izlenen çizgiyle.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PickUpWhereYouLeft.tsx",
+			"src": "examples://components/resume-prompt/PickUpWhereYouLeft.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AudiobookResume.tsx",
+			"src": "examples://components/resume-prompt/AudiobookResume.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ResumePromptLab.tsx",
+			"src": "examples://components/resume-prompt/ResumePromptLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ResumePromptLab.test.tsx",
+			"src": "examples://components/resume-prompt/ResumePromptLab.test.tsx"
+		}
+	]
+}

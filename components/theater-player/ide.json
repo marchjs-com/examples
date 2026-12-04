@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Video sitesinin izleme sayfası: bölüm başlıkları, otomatik oynatmalı kuyruk, zamanlı yorumlar ve sinema modu.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CookingChannel.tsx",
+			"src": "examples://components/theater-player/CookingChannel.tsx"
+		},
+		{
+			"type": "code",
+			"name": "WatchParty.tsx",
+			"src": "examples://components/theater-player/WatchParty.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TheaterPlayerLab.tsx",
+			"src": "examples://components/theater-player/TheaterPlayerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TheaterPlayerLab.test.tsx",
+			"src": "examples://components/theater-player/TheaterPlayerLab.test.tsx"
+		}
+	]
+}

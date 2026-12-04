@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Canlı yayın: atan CANLI rozeti, canlıya dön, yuvarlanan izleyici sayısı ve yanında canlı sohbet.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "NightConcert.tsx",
+			"src": "examples://components/live-player/NightConcert.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LiveChat.tsx",
+			"src": "examples://components/live-player/LiveChat.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LivePlayerLab.tsx",
+			"src": "examples://components/live-player/LivePlayerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LivePlayerLab.test.tsx",
+			"src": "examples://components/live-player/LivePlayerLab.test.tsx"
+		}
+	]
+}

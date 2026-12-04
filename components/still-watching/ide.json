@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Uzun otomatik oynatmadan sonra soran perde: oynatıcıyı duraklatır, Devam et / Çık.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SleepyViewer.tsx",
+			"src": "examples://components/still-watching/SleepyViewer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "KidsTimer.tsx",
+			"src": "examples://components/still-watching/KidsTimer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StillWatchingLab.tsx",
+			"src": "examples://components/still-watching/StillWatchingLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StillWatchingLab.test.tsx",
+			"src": "examples://components/still-watching/StillWatchingLab.test.tsx"
+		}
+	]
+}

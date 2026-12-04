@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Göz atma ekranının büyük vitrini: Ken Burns kapak, sessiz fragman, özet, Oynat ve Daha fazla bilgi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "HomeHero.tsx",
+			"src": "examples://components/billboard/HomeHero.tsx"
+		},
+		{
+			"type": "code",
+			"name": "KidsHero.tsx",
+			"src": "examples://components/billboard/KidsHero.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BillboardLab.tsx",
+			"src": "examples://components/billboard/BillboardLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BillboardLab.test.tsx",
+			"src": "examples://components/billboard/BillboardLab.test.tsx"
+		}
+	]
+}

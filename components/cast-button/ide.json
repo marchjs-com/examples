@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Videoyu başka ekrana gönderen düğme; yalnız tarayıcı destekliyorsa görünür.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CastToTv.tsx",
+			"src": "examples://components/cast-button/CastToTv.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CastStatus.tsx",
+			"src": "examples://components/cast-button/CastStatus.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CastButtonLab.tsx",
+			"src": "examples://components/cast-button/CastButtonLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CastButtonLab.test.tsx",
+			"src": "examples://components/cast-button/CastButtonLab.test.tsx"
+		}
+	]
+}

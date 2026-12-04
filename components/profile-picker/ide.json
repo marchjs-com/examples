@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Profil ekranı: renkli avatarlar, çocuk profili, PIN kilidi, profilleri yönet.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "WhoIsWatching.tsx",
+			"src": "examples://components/profile-picker/WhoIsWatching.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FamilyManager.tsx",
+			"src": "examples://components/profile-picker/FamilyManager.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProfilePickerLab.tsx",
+			"src": "examples://components/profile-picker/ProfilePickerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProfilePickerLab.test.tsx",
+			"src": "examples://components/profile-picker/ProfilePickerLab.test.tsx"
+		}
+	]
+}
