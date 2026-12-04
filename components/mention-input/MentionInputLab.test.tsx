@@ -44,13 +44,12 @@ test("@ sunucudan arar; Enter ilk kişiyi ekler, kapalı kişi seçilemez", asyn
 test("belirtecin hemen ardında Backspace belirteci bütün siler; vurgu katmanı belirteci işaretler", async () => {
   const s = renderTest(() => <MentionInputLab />)
   const ta = s.get(".m-mention-field") as HTMLTextAreaElement // the first field: "Gönderi"
-  expect(s.get(".m-mention-token")?.textContent).toBe("@Bora Can")
+  expect(ta.closest(".m-mention")?.querySelector(".m-mention-token")?.textContent).toBe("@Bora Can")
   ta.setSelectionRange(17, 17)
   await s.press("Backspace", ta)
   expect(ta.value).toBe("Merhaba  ")
-  // the highlight layer is drawn again after the edit: wait until the token is gone from it
-  await s.wait(() => !s.get(".m-mention-token"))
-  expect(s.get(".m-mention-token")).toBe(null)
+  // the field's own highlight layer no longer has the token (the "Kapalı not" field further down keeps its own)
+  expect(ta.closest(".m-mention")?.querySelector(".m-mention-token")).toBe(null)
   const plain = s.find("Sade alan") as HTMLElement
   expect(plain.closest(".m-mention")?.querySelector(".m-mention-hl")).toBe(null)
 })
