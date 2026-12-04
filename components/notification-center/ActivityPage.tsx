@@ -29,9 +29,9 @@ export function ActivityPage() {
   let page = 0
   let failedOnce = false
   // Older notifications: three pages, then an empty array ends the loading.
-  const older = () => new Promise((ok) => setTimeout(() => {
+  const older = () => new Promise<NotificationItem[]>((ok) => setTimeout(() => {
     page++
-    ok(page > 3 ? [] as NotificationItem[] : [{ id: `o${page}`, kind: "follow", actors: [{ name: `Takipçi ${page}` }], text: "seni takip etmeye başladı", time: now - (4 + page) * D, read: true }])
+    ok(page > 3 ? [] : [{ id: `o${page}`, kind: "follow", actors: [{ name: `Takipçi ${page}` }], text: "seni takip etmeye başladı", time: now - (4 + page) * D, read: true }])
   }, 800))
   // The invite's "Reddet" fails the first time (the server stand-in rejects), so you can watch the rollback.
   const act = (_item: unknown, id: string) => (id === "no" && !failedOnce ? (failedOnce = true, Promise.reject(new Error("offline"))) : undefined)
