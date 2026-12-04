@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "İç içe yanıtlar, sabitleme, çözüldü, sıralama ve @bahsetmeli yazma alanıyla yorum bölümü.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CampfireChat.tsx",
+			"src": "examples://components/comment-thread/CampfireChat.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DesignReview.tsx",
+			"src": "examples://components/comment-thread/DesignReview.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CommentThreadLab.tsx",
+			"src": "examples://components/comment-thread/CommentThreadLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CommentThreadLab.test.tsx",
+			"src": "examples://components/comment-thread/CommentThreadLab.test.tsx"
+		}
+	]
+}

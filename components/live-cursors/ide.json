@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Ötekilerin imleçleri yayla süzülür: ad etiketi, seçim, tıklama halkası ve imleç sohbeti.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "GhostCursors.tsx",
+			"src": "examples://components/live-cursors/GhostCursors.tsx"
+		},
+		{
+			"type": "code",
+			"name": "Whiteboard.tsx",
+			"src": "examples://components/live-cursors/Whiteboard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LiveCursorsLab.tsx",
+			"src": "examples://components/live-cursors/LiveCursorsLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LiveCursorsLab.test.tsx",
+			"src": "examples://components/live-cursors/LiveCursorsLab.test.tsx"
+		}
+	]
+}

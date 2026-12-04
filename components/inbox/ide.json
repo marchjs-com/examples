@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sanal liste, etiketler, toplu işlemler, kaydırma ve sohbet bölmesiyle gelen kutusu.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PenPals.tsx",
+			"src": "examples://components/inbox/PenPals.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SupportDesk.tsx",
+			"src": "examples://components/inbox/SupportDesk.tsx"
+		},
+		{
+			"type": "code",
+			"name": "InboxLab.tsx",
+			"src": "examples://components/inbox/InboxLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "InboxLab.test.tsx",
+			"src": "examples://components/inbox/InboxLab.test.tsx"
+		}
+	]
+}

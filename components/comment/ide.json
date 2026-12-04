@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Tek yorum: yazar rengi, @bahsetmeler, yuvarlanan tepki sayıları, yanıtla ve menü.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "GuestNote.tsx",
+			"src": "examples://components/comment/GuestNote.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProductReviews.tsx",
+			"src": "examples://components/comment/ProductReviews.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CommentLab.tsx",
+			"src": "examples://components/comment/CommentLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CommentLab.test.tsx",
+			"src": "examples://components/comment/CommentLab.test.tsx"
+		}
+	]
+}

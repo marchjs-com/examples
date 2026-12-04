@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Oy verince çubuklar payına doğru büyür, yüzdeler yuvarlanır; çoklu seçim ve test modu.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PizzaVote.tsx",
+			"src": "examples://components/poll-card/PizzaVote.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TripPlanner.tsx",
+			"src": "examples://components/poll-card/TripPlanner.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PollCardLab.tsx",
+			"src": "examples://components/poll-card/PollCardLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PollCardLab.test.tsx",
+			"src": "examples://components/poll-card/PollCardLab.test.tsx"
+		}
+	]
+}
