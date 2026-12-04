@@ -21,6 +21,8 @@ test("own region name", () => {
 // Proves onClose: the × button is there and pressing it calls back.
 test("close calls onClose", async () => {
   const s = renderTest(() => <StoryCameraLab />)
+  // the drawn stand-in camera loads lazily: wait until the camera's controls are there
+  for (let i = 0; i < 100 && !s.get(".lab-main .m-scam-close"); i++) await new Promise((r) => setTimeout(r, 20))
   await s.click(".lab-main .m-scam-close")
   expect(s.get(".lab-state")!.textContent).toBe("closed")
 })
