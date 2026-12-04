@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Etiketler: öneriler, yapıştırınca bölme, renk, sınır, denetim, sürükleyerek sıralama.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MoodWords.tsx",
+			"src": "examples://components/tag-input/MoodWords.tsx"
+		},
+		{
+			"type": "code",
+			"name": "InviteGuests.tsx",
+			"src": "examples://components/tag-input/InviteGuests.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TagInputLab.tsx",
+			"src": "examples://components/tag-input/TagInputLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TagInputLab.test.tsx",
+			"src": "examples://components/tag-input/TagInputLab.test.tsx"
+		}
+	]
+}

@@ -27,11 +27,28 @@ test("satır içi seçki: pageSize kadar çizer, simge yok ve süzgeç yok; seç
   expect(s.all(".lab-picks .m-ipk-item").length).toBe(6)
   expect(s.get(".lab-picks .m-ipk-off")).toBe(null)
   expect(s.get(".lab-picks .m-ipk-groups")).toBe(null)
-  const sun = await s.click(s.get('.lab-picks [aria-label="sun"]') as Element)
+  // the grid's own button (a recently picked row above the grid may show the same icon)
+  const sun = await s.click(s.get('.lab-picks .m-ipk-grid [aria-label="sun"]') as Element)
   expect(s.text().includes("Seçki: sun")).toBe(true)
   expect(sun.getAttribute("aria-pressed")).toBe("true")
   await s.type(s.get(".lab-picks input") as Element, "coffee")
   await s.wait(() => s.all(".lab-picks .m-ipk-item").length === 1)
+})
+
+// The smart search: the panel starts with query="çöp" (Turkish for trash), which the built-in synonyms turn into
+// trash; typing "ev" (home) finds home; a pick goes to the front of the recent list (the Lab's own signal). The second
+// panel uses the Lab's own synonym lines: "kahve" finds coffee.
+test("akıllı arama: çöp trash'i bulur, ev home'u; seçilen son seçilenlerin başına geçer", async () => {
+  const s = renderTest(() => <IconPickerLab />)
+  await s.wait(() => s.get('.lab-smart .m-ipk-grid [aria-label="trash"]'))
+  await s.type(s.get(".lab-smart input") as Element, "ev")
+  await s.wait(() => s.get('.lab-smart .m-ipk-grid [aria-label="home"]'))
+  await s.click(s.get('.lab-smart .m-ipk-grid [aria-label="home"]') as Element)
+  expect(s.text().includes("Akıllı: home")).toBe(true)
+  expect(s.text().includes("son: home, settings")).toBe(true)
+  await s.type(s.get(".lab-own input") as Element, "kahve")
+  await s.wait(() => s.all(".lab-own .m-ipk-item").length === 1)
+  expect(s.get('.lab-own [aria-label="coffee"]') !== null).toBe(true)
 })
 
 // Our own chip leaves only the icons that match it (three, all starting with "user").

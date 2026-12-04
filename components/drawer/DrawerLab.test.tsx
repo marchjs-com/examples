@@ -5,7 +5,9 @@
 // - s.get / s.all(selector) find elements; s.sees(text) says whether the page shows a text; s.find(text) returns the
 //   element that shows it; s.click(target) clicks like a user (a visible text or an element) and waits for the view
 //   to update, so tests that click are async.
-// - s.flush(2) lets the drawer's entrance settle; the drawer is drawn in a layer on the page, which s.sees also searches.
+// - s.wait(() => s.get(".lab-drawer")) waits until the drawer is there (its sheet loads with the first Drawer, a
+//   moment after the button is clicked); s.flush(2) lets the entrance settle. The drawer is drawn in a layer on the
+//   page, which s.sees also searches.
 // - The tests check what a user or a screen reader can see (roles, aria attributes, visible text), not internal state,
 //   so they keep passing when the component's internals change.
 // To adapt them: copy one test, change the selector or the expected text.
@@ -16,6 +18,7 @@ import { DrawerLab } from "./DrawerLab.tsx"
 test("açılınca başlık ve içerik görünür", async () => {
   const s = renderTest(() => <DrawerLab startOpen={false} />)
   await s.click("Çekmeceyi aç")
+  await s.wait(() => s.get(".lab-drawer"))
   await s.flush(2)
   expect(s.sees("Duyurular")).toBe(true)
   expect(s.sees("Bugün iki yeni özellik yayında.")).toBe(true)
@@ -25,6 +28,7 @@ test("açılınca başlık ve içerik görünür", async () => {
 test("tutamaç handleLabel adını alır", async () => {
   const s = renderTest(() => <DrawerLab startOpen={false} />)
   await s.click("Çekmeceyi aç")
+  await s.wait(() => s.get(".lab-drawer"))
   await s.flush(2)
   expect(s.find("Çekmeceyi sürükle")).not.toBe(null)
 })
@@ -34,6 +38,7 @@ test("tutamaç handleLabel adını alır", async () => {
 test("snap ile ikinci durma noktasına geçer", async () => {
   const s = renderTest(() => <DrawerLab startOpen={false} />)
   await s.click("Çekmeceyi aç")
+  await s.wait(() => s.get(".lab-drawer"))
   await s.flush(2)
   await s.click("Boyutu değiştir")
   await s.flush(2)
@@ -45,6 +50,20 @@ test("kenar seçilince çekmece o kenardan açılır", async () => {
   const s = renderTest(() => <DrawerLab startOpen={false} />)
   await s.click("Üst")
   await s.click("Çekmeceyi aç")
+  await s.wait(() => s.get(".lab-drawer"))
   await s.flush(2)
   expect(s.get(".lab-drawer")?.classList.contains("m-sheet-top")).toBe(true)
+})
+
+// `peek`: the smallest snap point is a peek, so the sheet is non-modal (the page stays usable: the overlay is
+// "is-modeless") and it draws its own scrim (.m-sheet-scrim), which dims as the sheet grows.
+test("göz atma açıkken çekmece kipsizdir, kendi perdesi vardır", async () => {
+  const s = renderTest(() => <DrawerLab startOpen={false} />)
+  await s.click("Göz atma")
+  await s.click("Çekmeceyi aç")
+  await s.wait(() => s.get(".lab-drawer"))
+  await s.flush(2)
+  const overlay = s.get(".lab-drawer")?.closest(".m-overlay")
+  expect(overlay?.classList.contains("is-modeless")).toBe(true)
+  expect(!!overlay?.querySelector(".m-sheet-scrim")).toBe(true)
 })

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bir temel renkten palet: uyumlar, kilitle ve karıştır, kontrast tablosu, dışa aktarma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MoodPalette.tsx",
+			"src": "examples://components/palette-builder/MoodPalette.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BrandKit.tsx",
+			"src": "examples://components/palette-builder/BrandKit.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PaletteBuilderLab.tsx",
+			"src": "examples://components/palette-builder/PaletteBuilderLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PaletteBuilderLab.test.tsx",
+			"src": "examples://components/palette-builder/PaletteBuilderLab.test.tsx"
+		}
+	]
+}

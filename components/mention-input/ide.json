@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "@ ve # ile anma: imleçte öneriler, yapılı değer, vurgulanan belirteçler.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ThanksNote.tsx",
+			"src": "examples://components/mention-input/ThanksNote.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TaskComment.tsx",
+			"src": "examples://components/mention-input/TaskComment.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MentionInputLab.tsx",
+			"src": "examples://components/mention-input/MentionInputLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MentionInputLab.test.tsx",
+			"src": "examples://components/mention-input/MentionInputLab.test.tsx"
+		}
+	]
+}

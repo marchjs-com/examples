@@ -1,6 +1,6 @@
 {
 	"layout": "component",
-	"description": "Sağ tıklanan ya da Shift+F10 ile açılan menü: öğeler tıklanan hedefe göre değişir, klavye Menu ile aynı.",
+	"description": "Sağ tıklanan, dokunarak basılı tutulan ya da Shift+F10 ile açılan menü: öğeler tıklanan hedefe göre değişir, klavye Menu ile aynı.",
 	"sources": [
 		{
 			"type": "code",

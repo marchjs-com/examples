@@ -1,6 +1,6 @@
 {
 	"layout": "component",
-	"description": "Dört kenar, sürükle, durma noktaları",
+	"description": "Dört kenar, sürükle, durma noktaları; perde sürüklemeyi izler, göz atma, klavyeyle adım adım",
 	"sources": [
 		{
 			"type": "code",

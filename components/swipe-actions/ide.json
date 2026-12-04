@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Satırı kaydır, eylemleri göster: baştan ve sondan eylemler, tam kaydırma, titreşim, klavye menüsü.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "GroceryList.tsx",
+			"src": "examples://components/swipe-actions/GroceryList.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MailInbox.tsx",
+			"src": "examples://components/swipe-actions/MailInbox.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SwipeActionsLab.tsx",
+			"src": "examples://components/swipe-actions/SwipeActionsLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SwipeActionsLab.test.tsx",
+			"src": "examples://components/swipe-actions/SwipeActionsLab.test.tsx"
+		}
+	]
+}

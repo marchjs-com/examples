@@ -27,6 +27,8 @@ test("klavye düğmesi kendi metniyle yenilemeyi çalıştırır", async () => {
 test("yenilenirken kap aria-busy olur", async () => {
   const s = renderTest(() => <PullToRefreshLab />)
   await s.click("Şimdi yenile")
+  // the refresh starts once the area's moving part has loaded (a moment after the page opens)
+  await s.wait(() => s.get(".lab-ptr")?.getAttribute("aria-busy") === "true")
   expect(s.get(".lab-ptr")?.getAttribute("aria-busy")).toBe("true")
 })
 
@@ -42,4 +44,13 @@ test("kapalıyken klavye düğmesi devre dışı", async () => {
 test("içerik kaydırma alanında çizilir", () => {
   const s = renderTest(() => <PullToRefreshLab />)
   expect(s.sees("Öğe 12")).toBe(true)
+})
+
+// variant="ring": the indicator draws a progress ring (an SVG) instead of the turning glyph. The look is drawn when the
+// area's moving part has loaded, so the test waits for it.
+test("gösterge türü değişir: halka", async () => {
+  const s = renderTest(() => <PullToRefreshLab />)
+  await s.click("Halka")
+  await s.wait(() => s.get(".lab-ptr .m-ptr-ind.is-ring svg"))
+  expect(!!s.get(".lab-ptr .m-ptr-ind.is-ring svg")).toBe(true)
 })

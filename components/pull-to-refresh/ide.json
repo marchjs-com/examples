@@ -1,6 +1,6 @@
 {
   "layout": "component",
-  "description": "Dokunmatikte aşağı çek, yenile.",
+  "description": "Dokunmatikte aşağı çek, yenile: dönen, ok, noktalar, damla ya da halka göstergesi.",
   "sources": [
     {
       "type": "code",
