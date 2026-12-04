@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kota göstergesi: çubuk, halka ya da parçalı çubuk; eşiklerde uyarı tonu, kalan miktar, sıfırlanma ve yükseltme.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CoffeeCard.tsx",
+			"src": "examples://components/usage-meter/CoffeeCard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PlanUsage.tsx",
+			"src": "examples://components/usage-meter/PlanUsage.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UsageMeterLab.tsx",
+			"src": "examples://components/usage-meter/UsageMeterLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UsageMeterLab.test.tsx",
+			"src": "examples://components/usage-meter/UsageMeterLab.test.tsx"
+		}
+	]
+}

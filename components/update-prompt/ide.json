@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "\"Yeni sürüm hazır\": yüzen kart ya da şerit, Yeniden yükle ve Sonra, sürüm, yenilikler ve kurulum ilerlemesi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "FreshBread.tsx",
+			"src": "examples://components/update-prompt/FreshBread.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AppRelease.tsx",
+			"src": "examples://components/update-prompt/AppRelease.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UpdatePromptLab.tsx",
+			"src": "examples://components/update-prompt/UpdatePromptLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UpdatePromptLab.test.tsx",
+			"src": "examples://components/update-prompt/UpdatePromptLab.test.tsx"
+		}
+	]
+}

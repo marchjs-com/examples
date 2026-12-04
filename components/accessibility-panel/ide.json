@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Yazı boyutu, aralıklar, okunur yazı tipi, renk filtreleri, okuma cetveli, büyük imleç, hareket ve sesli okuma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ReadingCorner.tsx",
+			"src": "examples://components/accessibility-panel/ReadingCorner.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AppTopBar.tsx",
+			"src": "examples://components/accessibility-panel/AppTopBar.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AccessibilityPanelLab.tsx",
+			"src": "examples://components/accessibility-panel/AccessibilityPanelLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AccessibilityPanelLab.test.tsx",
+			"src": "examples://components/accessibility-panel/AccessibilityPanelLab.test.tsx"
+		}
+	]
+}

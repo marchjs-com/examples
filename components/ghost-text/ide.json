@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "İmlecin ardında soluk öneri: Tab ya da → alır, Ctrl+→ bir kelime, Escape bırakır; her metin alanına.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "EmojiFinish.tsx",
+			"src": "examples://components/ghost-text/EmojiFinish.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SupportReply.tsx",
+			"src": "examples://components/ghost-text/SupportReply.tsx"
+		},
+		{
+			"type": "code",
+			"name": "GhostTextLab.tsx",
+			"src": "examples://components/ghost-text/GhostTextLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "GhostTextLab.test.tsx",
+			"src": "examples://components/ghost-text/GhostTextLab.test.tsx"
+		}
+	]
+}

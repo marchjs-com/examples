@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Ölçü ve para birimi seçici: metrik ve emperyal, her satırda karşılığı, düğmede çevrilmiş miktar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RunDistance.tsx",
+			"src": "examples://components/unit-picker/RunDistance.tsx"
+		},
+		{
+			"type": "code",
+			"name": "RecipeCard.tsx",
+			"src": "examples://components/unit-picker/RecipeCard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UnitPickerLab.tsx",
+			"src": "examples://components/unit-picker/UnitPickerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UnitPickerLab.test.tsx",
+			"src": "examples://components/unit-picker/UnitPickerLab.test.tsx"
+		}
+	]
+}

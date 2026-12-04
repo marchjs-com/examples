@@ -43,3 +43,21 @@ test("the select lists the languages in the current language", async () => {
   expect(sel?.tagName).toBe("SELECT")
   expect([...(sel?.querySelectorAll("option") ?? [])].map((o) => o.textContent)).toEqual(["English", "Turkish", "German"])
 })
+
+// The search look loads on first use; its button is named "<label>: <current language>"; opening it shows the search
+// field named by searchLabel, and typing an English name finds the language in its own script.
+test("the search look: named button, our search label, finds a language by its English name", async () => {
+  await setLocale("en")
+  const s = renderTest(() => <LanguagePickerLab />)
+  await s.wait(() => s.get(".m-langpick-trigger"))
+  const btn = s.get(".m-langpick-trigger") as HTMLElement
+  expect(btn.getAttribute("aria-label")).toBe("Language (search): English")
+  await s.click(btn)
+  await s.wait(() => s.get(".m-langpick-find input"))
+  const field = s.get(".m-langpick-find input") as HTMLInputElement
+  expect(field.getAttribute("placeholder")).toBe("Find a language")
+  await s.type(field, "japanese")
+  const rows = s.all(".m-langpick-options .m-option-list-row")
+  expect(rows.length).toBe(1)
+  expect(rows[0]!.textContent).toContain("日本語")
+})
