@@ -1,0 +1,31 @@
+{
+	"layout": "component",
+	"description": "Fotoğraf, video ya da sesi seçtiğin boyuta sığdırır: hedef ölçer, canlı ilerleme, önce / sonra, kitaplığa kaydet.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "StickerShrink.tsx",
+			"src": "examples://components/size-target/StickerShrink.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProfilePhoto.tsx",
+			"src": "examples://components/size-target/ProfilePhoto.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SizeTargetLab.tsx",
+			"src": "examples://components/size-target/SizeTargetLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SizeTargetLab.test.tsx",
+			"src": "examples://components/size-target/SizeTargetLab.test.tsx"
+		},
+		{
+			"type": "code",
+			"name": "sticker.ts",
+			"src": "examples://components/size-target/sticker.ts"
+		}
+	]
+}

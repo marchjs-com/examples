@@ -29,6 +29,15 @@ test("Koş: kesme noktasında durur, onStart sayılır", async () => {
   expect(s.find("Sürdür (F8)")?.hasAttribute("disabled")).toBe(false)
 })
 
+// The Lab's own section (panels): its title, a badge with the number of runs and a body that follows the counters.
+test("kendi bölümü (panels) koşu sayısını rozetinde ve gövdesinde gösterir", async () => {
+  const s = renderTest(() => <DebuggerLab />)
+  expect(s.sees("Koşular")).toBe(true)
+  await s.click("Koş (F5)")
+  await s.wait(() => s.sees("Bu oturumda 1 koşu, 0 bitirme"))
+  expect(s.get(".m-dbg-sec.is-runs .m-dbg-title")?.textContent).toBe("Koşular")
+})
+
 // Stop calls onStop (counted) and ends the session, so the panel goes back to idle.
 test("Bitir onStop'u çağırır ve oturum biter", async () => {
   const s = renderTest(() => <DebuggerLab />)

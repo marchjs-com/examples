@@ -1,0 +1,31 @@
+{
+	"layout": "component",
+	"description": "Çevrimdışı kitaplık: süren indirmeler, cihazdaki medya, sıralama, kota çubuğu ve kalıcı depolama.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PocketRadio.tsx",
+			"src": "examples://components/download-queue/PocketRadio.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CourseDownloads.tsx",
+			"src": "examples://components/download-queue/CourseDownloads.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DownloadQueueLab.tsx",
+			"src": "examples://components/download-queue/DownloadQueueLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DownloadQueueLab.test.tsx",
+			"src": "examples://components/download-queue/DownloadQueueLab.test.tsx"
+		},
+		{
+			"type": "code",
+			"name": "tones.ts",
+			"src": "examples://components/download-queue/tones.ts"
+		}
+	]
+}

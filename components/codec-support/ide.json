@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bu cihaz hangi kodeği oynatır, çözer, kodlar ve kaydeder: donanım işaretli tablo, en iyi seçim, kopyalanabilir rapor.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CanItPlay.tsx",
+			"src": "examples://components/codec-support/CanItPlay.tsx"
+		},
+		{
+			"type": "code",
+			"name": "RecordingSettings.tsx",
+			"src": "examples://components/codec-support/RecordingSettings.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CodecSupportLab.tsx",
+			"src": "examples://components/codec-support/CodecSupportLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CodecSupportLab.test.tsx",
+			"src": "examples://components/codec-support/CodecSupportLab.test.tsx"
+		}
+	]
+}

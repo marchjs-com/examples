@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Yolda olan bir dosya: küçük görsel, ad, ilerleme, hız, kalan süre ve duruma uyan düğmeler; yükleme ya da indirme.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PostcardSend.tsx",
+			"src": "examples://components/transfer-row/PostcardSend.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastDownloads.tsx",
+			"src": "examples://components/transfer-row/PodcastDownloads.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TransferRowLab.tsx",
+			"src": "examples://components/transfer-row/TransferRowLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TransferRowLab.test.tsx",
+			"src": "examples://components/transfer-row/TransferRowLab.test.tsx"
+		}
+	]
+}

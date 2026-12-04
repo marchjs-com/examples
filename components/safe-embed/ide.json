@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Gizlilik dostu video gömme: önce afiş ve uyarı, oynatıcı yalnız tıklayınca; izin yöneticisi ve CSP yedeği.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MovieNight.tsx",
+			"src": "examples://components/safe-embed/MovieNight.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SharedLink.tsx",
+			"src": "examples://components/safe-embed/SharedLink.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SafeEmbedLab.tsx",
+			"src": "examples://components/safe-embed/SafeEmbedLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SafeEmbedLab.test.tsx",
+			"src": "examples://components/safe-embed/SafeEmbedLab.test.tsx"
+		}
+	]
+}
