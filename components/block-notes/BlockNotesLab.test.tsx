@@ -34,5 +34,6 @@ test("geri al eklenen bloğu kaldırır", async () => {
   await s.click(s.get(".lab-add")!)
   await s.click(s.get(".lab-history button")!)
   await s.flush()
-  expect(s.get(".lab-notes .m-bn-rating")).toBe(null)
+  // the block leaves with a short exit animation; the page itself (our status line) has it gone at once
+  expect(s.get(".lab-status")?.textContent).toContain("blok: 4")
 })
