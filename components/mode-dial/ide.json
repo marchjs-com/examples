@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "FOTOĞRAF · VİDEO · PORTRE: etkin kipi ortaya kaydıran etiket sırası, dokun, kaydır ya da oklar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MenuScanner.tsx",
+			"src": "examples://components/mode-dial/MenuScanner.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PickAMode.tsx",
+			"src": "examples://components/mode-dial/PickAMode.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ModeDialLab.tsx",
+			"src": "examples://components/mode-dial/ModeDialLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ModeDialLab.test.tsx",
+			"src": "examples://components/mode-dial/ModeDialLab.test.tsx"
+		}
+	]
+}

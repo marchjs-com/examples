@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Etkinlik kabini: tek basışla geri sayımlı fotoğraflar, şerit ya da polaroid baskı, çerçeve ve paylaşım.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "KioskBooth.tsx",
+			"src": "examples://components/photo-booth/KioskBooth.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PartyBooth.tsx",
+			"src": "examples://components/photo-booth/PartyBooth.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PhotoBoothLab.tsx",
+			"src": "examples://components/photo-booth/PhotoBoothLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PhotoBoothLab.test.tsx",
+			"src": "examples://components/photo-booth/PhotoBoothLab.test.tsx"
+		}
+	]
+}

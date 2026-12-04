@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Okuma çizgisinin önünden kendiliğinden kayan metin: sahne notları, hız, yazı boyutu ve aynalama.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "NewsDesk.tsx",
+			"src": "examples://components/teleprompter/NewsDesk.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ReadMe.tsx",
+			"src": "examples://components/teleprompter/ReadMe.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TeleprompterLab.tsx",
+			"src": "examples://components/teleprompter/TeleprompterLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TeleprompterLab.test.tsx",
+			"src": "examples://components/teleprompter/TeleprompterLab.test.tsx"
+		}
+	]
+}

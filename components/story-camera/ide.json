@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Dikey 9:16 kamera: fotoğraf için dokun, video için basılı tut, kaydırarak süzgeç, müzik ve gözden geçirme.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BirthdayClip.tsx",
+			"src": "examples://components/story-camera/BirthdayClip.tsx"
+		},
+		{
+			"type": "code",
+			"name": "QuickStory.tsx",
+			"src": "examples://components/story-camera/QuickStory.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StoryCameraLab.tsx",
+			"src": "examples://components/story-camera/StoryCameraLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StoryCameraLab.test.tsx",
+			"src": "examples://components/story-camera/StoryCameraLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Dokunulan yere inen odak karesi, pozlama kaydırıcısı ve AE/AF kilidi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ExposureLock.tsx",
+			"src": "examples://components/focus-reticle/ExposureLock.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TapToFocus.tsx",
+			"src": "examples://components/focus-reticle/TapToFocus.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FocusReticleLab.tsx",
+			"src": "examples://components/focus-reticle/FocusReticleLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FocusReticleLab.test.tsx",
+			"src": "examples://components/focus-reticle/FocusReticleLab.test.tsx"
+		}
+	]
+}

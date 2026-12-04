@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Telefon kamerası gibi: fotoğraf, video, portre, seri, zamanlayıcı, QR ve belge kipleri; görünümler, yakınlaştırma, dokunarak odak.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ScanTheTicket.tsx",
+			"src": "examples://components/camera/ScanTheTicket.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SnapAndShare.tsx",
+			"src": "examples://components/camera/SnapAndShare.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CameraLab.tsx",
+			"src": "examples://components/camera/CameraLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CameraLab.test.tsx",
+			"src": "examples://components/camera/CameraLab.test.tsx"
+		}
+	]
+}

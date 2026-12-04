@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Üçler kuralı, altın oran, kare, artı ve köşegen kılavuzları; türler arasında solar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "AvatarCrop.tsx",
+			"src": "examples://components/viewfinder-grid/AvatarCrop.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ThirdsGrid.tsx",
+			"src": "examples://components/viewfinder-grid/ThirdsGrid.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ViewfinderGridLab.tsx",
+			"src": "examples://components/viewfinder-grid/ViewfinderGridLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ViewfinderGridLab.test.tsx",
+			"src": "examples://components/viewfinder-grid/ViewfinderGridLab.test.tsx"
+		}
+	]
+}

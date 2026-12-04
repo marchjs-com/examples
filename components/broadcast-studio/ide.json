@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Canlı yayın masası: sahneler, önizleme ve program, geçişler, alt bant, kayan yazı, kayıt ve yayına geç.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TinyStudio.tsx",
+			"src": "examples://components/broadcast-studio/TinyStudio.tsx"
+		},
+		{
+			"type": "code",
+			"name": "WeeklyShow.tsx",
+			"src": "examples://components/broadcast-studio/WeeklyShow.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BroadcastStudioLab.tsx",
+			"src": "examples://components/broadcast-studio/BroadcastStudioLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BroadcastStudioLab.test.tsx",
+			"src": "examples://components/broadcast-studio/BroadcastStudioLab.test.tsx"
+		}
+	]
+}

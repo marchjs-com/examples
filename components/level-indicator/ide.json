@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Eğimle dönen ufuk çizgisi; düzleşince parlar, cihazın algılayıcılarını da okur.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "Horizon.tsx",
+			"src": "examples://components/level-indicator/Horizon.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PhonePhoto.tsx",
+			"src": "examples://components/level-indicator/PhonePhoto.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LevelIndicatorLab.tsx",
+			"src": "examples://components/level-indicator/LevelIndicatorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LevelIndicatorLab.test.tsx",
+			"src": "examples://components/level-indicator/LevelIndicatorLab.test.tsx"
+		}
+	]
+}
