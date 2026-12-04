@@ -22,7 +22,9 @@ test("etiket süzgeci ile başlar; sayım kendi metniyle söylenir", async () =>
   expect(s.get(".lab-full [role=status]")!.textContent).toBe("2 öğe · 0 seçili")
   await s.click(".lab-full .m-ml-clear")
   await s.wait(() => s.all(".lab-full .m-ml-tile").length >= 5)
-  expect(s.all(".lab-full .m-ml-tile").length).toBe(s.all(".lab-full [data-id]").length)
+  // every item shows again: the status line counts them with the Lab's own text, one tile each
+  const n = s.all(".lab-full .m-ml-tile").length
+  expect(s.get(".lab-full [role=status]")!.textContent).toBe(`${n} öğe · 0 seçili`)
 })
 
 // Clicking a tile selects it (aria-selected); pressing Delete runs the Lab's own replacement action, which only

@@ -2,7 +2,7 @@
 //
 // How these tests are written (march/testing):
 // - renderTest(() => <SafeEmbedLab />) mounts the component in a fresh, isolated root and returns a handle `s`.
-// - s.get(selector) finds one element (or null); s.queryAll(selector) finds all of them; s.sees(text) reads the
+// - s.get(selector) finds one element (or null); s.all(selector) finds all of them; s.sees(text) reads the
 //   visible text; s.click(target) acts like a user (a target is a visible text, a selector or an element) and waits for
 //   the view to update, so tests that interact are async.
 // - The tests check what a user or a screen reader can see (roles, aria attributes, visible text, the frame's address),
@@ -16,7 +16,7 @@ import { SafeEmbedLab } from "./SafeEmbedLab.tsx"
 // video and from where, and the notice is on the page.
 test("ilk adımda video sitesinden hiçbir şey yüklenmez: çerçeve yok, Oynat düğmesi videoyu ve yerini söyler", () => {
   const s = renderTest(() => <SafeEmbedLab />)
-  expect(s.queryAll("iframe").length).toBe(0)
+  expect(s.all("iframe").length).toBe(0)
   expect(s.get(".lab-main .m-embed-play")!.getAttribute("aria-label")).toContain("Big Buck Bunny")
   expect(s.get(".lab-main .m-embed-notice")).toBeTruthy()
 })
