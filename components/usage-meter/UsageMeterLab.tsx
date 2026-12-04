@@ -27,12 +27,13 @@ export function UsageMeterLab() {
     </div>
 
     {/* .lab-one: one resource (label, used, limit), our thresholds [50, 80], the percent, our labels, the upgrade
-        button from the warn level on, onLevel, a colour token, and a slower spring (motion). format "number". */}
+        button from the warn level on, onLevel, a colour token. format "number". motion={false}: the bar jumps to new
+        values (the level follows the drawn value, so the tests read it at once). */}
     <UsageMeter class="lab-one" label="Credits" used={() => $used} limit={100} format="number" thresholds={[50, 80]} showPercent
       upgrade="warn" onUpgrade={() => { $upgrades = $upgrades + 1 }} color="brand-green" size="lg"
       onLevel={(level: UsageLevel) => { $levels = [...$levels, level] }}
       labels={{ left: (x: string) => `${x} credits left`, warn: "Running low", danger: "Almost gone", full: "All used", upgrade: "Buy credits", of: (u: string, l: string) => `${u}/${l}` }}
-      motion={{ stiffness: 80, damping: 18, badge: true }} />
+      motion={false} />
 
     {/* .lab-many: several items with a title, one unlimited and one over its limit (`over` wording), our own badge
         drawing, no remaining line, resetsAt as an ISO text. motion={false} jumps to new values. */}
@@ -40,8 +41,10 @@ export function UsageMeterLab() {
       labels={{ unlimited: "No limit", over: (x: string) => `${x} too many`, resets: (when: string) => `Fresh again ${when}` }}
       badge={(level: UsageLevel) => <span class="lab-badge">{level}</span>} motion={false} />
 
-    {/* .lab-parts: a stacked bar with a legend; .lab-ring: rings, small, our format function, no badge. */}
-    <UsageMeter class="lab-parts" label="Photos and videos" limit={100} legend parts={[{ label: "Photos", value: 30 }, { label: "Videos", value: 25, color: "brand-purple" }]} upgrade={false} />
+    {/* .lab-parts: a stacked bar with a legend and a slower spring (motion: stiffness, damping, the badge pop);
+        .lab-ring: rings, small, our format function, no badge. */}
+    <UsageMeter class="lab-parts" label="Photos and videos" limit={100} legend parts={[{ label: "Photos", value: 30 }, { label: "Videos", value: 25, color: "brand-purple" }]} upgrade={false}
+      motion={{ stiffness: 80, damping: 18, badge: true }} />
     <UsageMeter class="lab-ring" variant="ring" size="sm" label="Tokens" used={150000} limit={200000} format={(n: number) => `${Math.round(n / 1000)}k`} badge={false} remaining={false} upgrade={false} />
   </div>
 }
