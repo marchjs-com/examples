@@ -1,10 +1,10 @@
 // DebuggerLab: the full-featured Debugger example; it uses every prop at least once.
 //
 // Props shown here: session, onStart / onStop, onReveal (go to a line), sections, layout, outputLines, open, timeline,
-// options, icons, labels, depth and class.
+// options, icons, labels, depth, class and panels (a section of your own).
 // Use it as a reference when you need one specific option: find the prop below, copy the line.
 // DebuggerLab.test.tsx (next to this file) checks this example; it runs in MarchIDE's Tests tab when you save.
-import { Debugger, Toggle, createDebugSession, type DebugMeta, type DebuggerSection } from "march/ui"
+import { Debugger, Toggle, createDebugSession, type DebugMeta, type DebuggerSectionId } from "march/ui"
 import { sparkles, star } from "march/icons"
 
 // Stand-in for what the instrumenter returns: `session.begin([meta])` takes one entry per instrumented file (its name,
@@ -20,8 +20,8 @@ function run() {
   for (const it of list) { d.s(0, 1, () => [() => sum, () => list]); sum += it.n }
   d.s(0, 2, () => [() => sum, () => list]); console.log("toplam", sum)
 }
-// Every section the panel knows.
-const ALL: DebuggerSection[] = ["watch", "scope", "stack", "breakpoints", "output"]
+// Every section the panel knows, and "runs": the id of the Lab's own section (see `panels` below).
+const ALL: DebuggerSectionId[] = ["watch", "scope", "stack", "breakpoints", "output", "runs"]
 
 // createDebugSession holds the recording, the breakpoints and the watch list. `evaluate` computes a watch expression in
 // the scope of the step shown (here a plain lookup); maxSteps limits how many steps are kept.
@@ -51,16 +51,19 @@ export function DebuggerLab() {
             - timeline / options: the recording's timeline and the switches (pause on exceptions, stop on entry…), here
               shown only in the full panel.
             - icons: your own icon per button; false leaves the text only (the tooltip stays).
-            - labels: every text, so the panel can speak your language; depth: how deep a value opens at first. */}
+            - labels: every text, so the panel can speak your language; depth: how deep a value opens at first.
+            - panels: sections of your own, { id, title, body, count? }. Their ids work in sections, layout and open like
+              the built-in ones; count draws a badge next to the title (here the number of runs). */}
     <Debugger
       session={session}
       onStart={() => { $runs++; session.begin([META]); run() }}
       onStop={() => { $stopped++; session.end() }}
       onReveal={(file, line) => $where = `${file}:${line}`}
-      sections={() => $full ? ALL : ["watch", "breakpoints"]}
-      layout={[["watch", "scope"], "breakpoints", ["stack", "output"]]}
+      panels={[{ id: "runs", title: "Koşular", count: () => $runs, body: () => <p class="lab-runs">Bu oturumda {$runs} koşu, {$stopped} bitirme</p> }]}
+      sections={() => $full ? ALL : ["watch", "breakpoints", "runs"]}
+      layout={[["watch", "scope"], "breakpoints", ["stack", "output"], "runs"]}
       outputLines={3}
-      open={["watch", "scope", "breakpoints", "output"]}
+      open={["watch", "scope", "breakpoints", "output", "runs"]}
       timeline={() => $full}
       options={() => $full}
       icons={{ start: sparkles, resume: star, back: false }}

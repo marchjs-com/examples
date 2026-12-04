@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Yükleme kuyruğu: özet, toplu düğmeler ve dosya başına bir satır; liste, sıkı ya da köşede halkaya katlanan tepsi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PhotoBurst.tsx",
+			"src": "examples://components/upload-queue/PhotoBurst.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ChatAttachments.tsx",
+			"src": "examples://components/upload-queue/ChatAttachments.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UploadQueueLab.tsx",
+			"src": "examples://components/upload-queue/UploadQueueLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UploadQueueLab.test.tsx",
+			"src": "examples://components/upload-queue/UploadQueueLab.test.tsx"
+		}
+	]
+}

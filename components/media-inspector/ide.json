@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bir videonun canlı istatistikleri: kodek, çözünürlük, kare hızı, tahmini bit hızı, tampon, düşen kareler; panel, videonun üstünde katman ya da Debugger bölümü.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "NeonPulse.tsx",
+			"src": "examples://components/media-inspector/NeonPulse.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LessonQuality.tsx",
+			"src": "examples://components/media-inspector/LessonQuality.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MediaInspectorLab.tsx",
+			"src": "examples://components/media-inspector/MediaInspectorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MediaInspectorLab.test.tsx",
+			"src": "examples://components/media-inspector/MediaInspectorLab.test.tsx"
+		}
+	]
+}

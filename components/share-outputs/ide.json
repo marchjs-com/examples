@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Tek kaynaktan her paylaşım boyutu: odak noktası, kırpma kipi, güvenli alanlar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "NeonSizes.tsx",
+			"src": "examples://components/share-outputs/NeonSizes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EventPromo.tsx",
+			"src": "examples://components/share-outputs/EventPromo.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ShareOutputsLab.tsx",
+			"src": "examples://components/share-outputs/ShareOutputsLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ShareOutputsLab.test.tsx",
+			"src": "examples://components/share-outputs/ShareOutputsLab.test.tsx"
+		}
+	]
+}

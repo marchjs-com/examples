@@ -1,0 +1,31 @@
+{
+	"layout": "component",
+	"description": "Tek dokunuşla çevrimdışı indirme: dolan halka, duraklat / sürdür, bitince çizilen onay, uzun basış menüsü.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "NightTune.tsx",
+			"src": "examples://components/offline-button/NightTune.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastEpisodes.tsx",
+			"src": "examples://components/offline-button/PodcastEpisodes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "OfflineButtonLab.tsx",
+			"src": "examples://components/offline-button/OfflineButtonLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "OfflineButtonLab.test.tsx",
+			"src": "examples://components/offline-button/OfflineButtonLab.test.tsx"
+		},
+		{
+			"type": "code",
+			"name": "tones.ts",
+			"src": "examples://components/offline-button/tones.ts"
+		}
+	]
+}

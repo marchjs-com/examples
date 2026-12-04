@@ -1,0 +1,31 @@
+{
+	"layout": "component",
+	"description": "Video ya da tuval animasyonunu nöbet riski taşıyan yanıp sönmelere karşı denetler (WCAG 2.3.1): risk şeridi, saniyedeki en yüksek yanıp sönme, canlı gösterge ve riskli klipten önce uyarı (yine de oynat / güvenli sürüm).",
+	"sources": [
+		{
+			"type": "code",
+			"name": "StrobeCheck.tsx",
+			"src": "examples://components/flash-report/StrobeCheck.tsx"
+		},
+		{
+			"type": "code",
+			"name": "UploadReview.tsx",
+			"src": "examples://components/flash-report/UploadReview.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FlashReportLab.tsx",
+			"src": "examples://components/flash-report/FlashReportLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FlashReportLab.test.tsx",
+			"src": "examples://components/flash-report/FlashReportLab.test.tsx"
+		},
+		{
+			"type": "code",
+			"name": "testClip.ts",
+			"src": "examples://components/flash-report/testClip.ts"
+		}
+	]
+}

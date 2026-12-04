@@ -1,0 +1,31 @@
+{
+	"layout": "component",
+	"description": "Özgün ile kopyayı karşılaştırır: PSNR / SSIM ya da ses için SNR, karar etiketi ve kayan gösterge; bölünmüş, yan yana, ısı haritası ve titreşim görünümleri; \"aynı kalite, %40 daha küçük\" önerisi.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SpotTheDifference.tsx",
+			"src": "examples://components/quality-compare/SpotTheDifference.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PhotoUpload.tsx",
+			"src": "examples://components/quality-compare/PhotoUpload.tsx"
+		},
+		{
+			"type": "code",
+			"name": "QualityCompareLab.tsx",
+			"src": "examples://components/quality-compare/QualityCompareLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "QualityCompareLab.test.tsx",
+			"src": "examples://components/quality-compare/QualityCompareLab.test.tsx"
+		},
+		{
+			"type": "code",
+			"name": "pictures.ts",
+			"src": "examples://components/quality-compare/pictures.ts"
+		}
+	]
+}

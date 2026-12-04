@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bütün editörlerin ortak medya kitaplığı: klasörler, etiketler, arama, kopya bulucu, sürükle-bırak içe aktarma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MoodBoard.tsx",
+			"src": "examples://components/media-library/MoodBoard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProfilePhoto.tsx",
+			"src": "examples://components/media-library/ProfilePhoto.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MediaLibraryLab.tsx",
+			"src": "examples://components/media-library/MediaLibraryLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MediaLibraryLab.test.tsx",
+			"src": "examples://components/media-library/MediaLibraryLab.test.tsx"
+		}
+	]
+}
