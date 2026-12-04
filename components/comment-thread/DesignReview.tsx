@@ -10,14 +10,14 @@
 //
 // Animation: new comments slide in, deleted ones leave first, resolved threads fold; all on the motion engine.
 // Accessibility: the sort switch is a named radio group; Escape closes a reply box or the mention suggestions.
-import { CommentThread } from "march/ui"
+import { CommentThread, type ThreadComment } from "march/ui"
 
 const me = { id: "deniz", name: "Deniz", role: "Tasarımcı" }
 const team = [{ id: "mert", name: "Mert" }, { id: "ece", name: "Ece" }, { id: "can", name: "Can" }]
 const ago = (m: number) => new Date(Date.now() - m * 60_000)
 
 export function DesignReview() {
-  let $comments = [
+  let $comments: ThreadComment[] = [
     { id: "d1", author: { id: "ece", name: "Ece", role: "PM" }, time: ago(300), body: "Karar: ana buton mor kalacak, @Mert ikonları günceller.", pinned: true, reactions: [{ emoji: "👍", count: 4 }] },
     { id: "d2", author: { id: "mert", name: "Mert" }, time: ago(200), body: "Kart köşeleri 12px mi 16px mi?", resolved: true },
     { id: "d3", parentId: "d2", author: { id: "can", name: "Can" }, time: ago(190), body: "16px, diğer ekranlarla aynı." },

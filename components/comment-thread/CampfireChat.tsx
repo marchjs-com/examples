@@ -10,12 +10,12 @@
 //
 // Animation: new comments slide in and flash, counts roll; all on the motion engine (reduced motion: instant).
 // Accessibility: a section with a heading "Yorumlar · 3", a feed of articles, a named composer (Ctrl+Enter sends).
-import { CommentThread } from "march/ui"
+import { CommentThread, type ThreadComment } from "march/ui"
 
 const me = { id: "me", name: "Sen" }
 
 export function CampfireChat() {
-  let $comments = [
+  let $comments: ThreadComment[] = [
     { id: "c1", author: { id: "ali", name: "Ali" }, time: new Date(Date.now() - 20 * 60_000), body: "Bu ateşin başında kim gitar çalacak? 🎸" },
     { id: "c2", parentId: "c1", author: { id: "zey", name: "Zeynep" }, time: new Date(Date.now() - 12 * 60_000), body: "Ben getiririm!", reactions: [{ emoji: "🔥", count: 2 }] },
   ]

@@ -8,18 +8,18 @@
 //
 // Animation: the typing bubble pops in and out, rings cross-fade on state changes; all on the motion engine.
 // Accessibility: avatars are toggle buttons (aria-pressed) once onFollow is given; `announce` reads joins and leaves.
-import { PresenceStack } from "march/ui"
+import { PresenceStack, type PresencePeer } from "march/ui"
 import { onCleanup } from "march"
 
 export function DocCollaborators() {
-  let $peers = [
-    { id: "u1", name: "Ayşe Kaya", state: "online" as const, activity: "editing" },
-    { id: "u2", name: "Mert", state: "online" as const, typing: false, activity: "editing" },
-    { id: "u3", name: "Ece", state: "online" as const, activity: "viewing" },
-    { id: "u4", name: "Can", state: "idle" as const, activity: "sayfa 3" },
-    { id: "u5", name: "Deniz", state: "away" as const },
-    { id: "u6", name: "Zeynep", state: "online" as const, activity: "viewing" },
-    { id: "u7", name: "Kaan", state: "offline" as const },
+  let $peers: PresencePeer[] = [
+    { id: "u1", name: "Ayşe Kaya", state: "online", activity: "editing" },
+    { id: "u2", name: "Mert", state: "online", typing: false, activity: "editing" },
+    { id: "u3", name: "Ece", state: "online", activity: "viewing" },
+    { id: "u4", name: "Can", state: "idle", activity: "sayfa 3" },
+    { id: "u5", name: "Deniz", state: "away" },
+    { id: "u6", name: "Zeynep", state: "online", activity: "viewing" },
+    { id: "u7", name: "Kaan", state: "offline" },
   ]
   let $follow: string | null = null
   // Mert starts or stops typing every 2.5 seconds (a stand-in for a presence channel).

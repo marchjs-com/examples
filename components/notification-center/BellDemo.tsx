@@ -8,13 +8,13 @@
 // Animation: the bell swing, the badge pop, items sliding in and the dot shrinking run on the motion engine; reduced
 // motion and "Stop all" apply.
 // Accessibility: the bell's name says the count ("Bildirimler, 2 okunmamış"); the list is a feed of articles.
-import { NotificationCenter, Button } from "march/ui"
+import { NotificationCenter, Button, type NotificationItem } from "march/ui"
 
 const WHO = ["Ayşe", "Mert", "Ece", "Can"]
 const WHAT = [{ kind: "like", text: "gönderini beğendi" }, { kind: "comment", text: "yorum yaptı" }, { kind: "follow", text: "seni takip etmeye başladı" }]
 
 export function BellDemo() {
-  let $items = [{ id: 1, kind: "mention", actors: [{ name: "Deniz" }], text: "senden bahsetti", body: "@sen bu akşam geliyor musun?", time: Date.now() - 600_000 }]
+  let $items: NotificationItem[] = [{ id: 1, kind: "mention", actors: [{ name: "Deniz" }], text: "senden bahsetti", body: "@sen bu akşam geliyor musun?", time: Date.now() - 600_000 }]
   // A new notification: a random person and a random kind, now.
   const push = () => {
     const w = WHAT[Math.floor(Math.random() * WHAT.length)]!

@@ -9,12 +9,12 @@
 // InboxLab.test.tsx (next to this file) checks this example; it runs in MarchIDE's Tests tab when you save.
 //
 // Animation: `animations` sets several by name (leave "fade", flash with own timing, the bulk bar off).
-import { Inbox } from "march/ui"
+import { Inbox, type InboxThread } from "march/ui"
 
 const ago = (m: number) => new Date(Date.now() - m * 60_000)
 
 export function InboxLab() {
-  let $threads = [
+  let $threads: InboxThread[] = [
     { id: "a", from: "Ayşe", subject: "Plan", snippet: "Cumartesi?", time: ago(5), unread: true, labels: ["fam"], messages: [{ id: "a1", text: "Cumartesi?", time: ago(5), senderName: "Ayşe" }] },
     { id: "b", from: "Mert", subject: "Fotoğraflar", snippet: "Yükledim", time: ago(90), starred: true, attachments: 2 },
   ]

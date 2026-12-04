@@ -7,12 +7,12 @@
 //
 // Animation: opening a thread slides the pane, a star pops, the read dot fades; all on the motion engine.
 // Accessibility: a region named "Inbox"; the list is a feed (arrow keys or j / k, Enter opens, s stars).
-import { Inbox } from "march/ui"
+import { Inbox, type InboxThread } from "march/ui"
 
 const t = (m: number) => new Date(Date.now() - m * 60_000)
 
 export function PenPals() {
-  let $threads = [
+  let $threads: InboxThread[] = [
     { id: "jp", from: { name: "Yuki", color: "brand-pink" as const }, subject: "Kiraz çiçekleri 🌸", snippet: "Parktaki ağaçlar bu hafta açtı…", time: t(12), unread: true,
       messages: [{ id: "m1", text: "Parktaki ağaçlar bu hafta açtı, sana bir fotoğraf yolluyorum!", time: t(12), senderName: "Yuki" }] },
     { id: "br", from: { name: "Lucas", color: "brand-green" as const }, subject: "Karnaval hazırlığı", snippet: "Kostümümü bitirdim sayılır", time: t(180),
@@ -22,7 +22,7 @@ export function PenPals() {
   ]
   // A reply is added to the thread's messages as "mine" (the stand-in for a server call).
   const reply = (th: { id: string }, text: string) => {
-    $threads = $threads.map((x) => (x.id !== th.id ? x : { ...x, snippet: text, messages: [...x.messages, { id: "r" + Date.now(), text, time: new Date(), mine: true, senderName: "Sen" } as never] }))
+    $threads = $threads.map((x) => (x.id !== th.id ? x : { ...x, snippet: text, messages: [...(x.messages ?? []), { id: "r" + Date.now(), text, time: new Date(), mine: true, senderName: "Sen" }] }))
   }
   // Inbox needs a height: the list and the thread scroll inside it.
   return <div style={{ height: "420px" }}>

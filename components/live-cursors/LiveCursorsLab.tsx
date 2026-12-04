@@ -19,7 +19,7 @@ export function LiveCursorsLab() {
   let area!: HTMLElement
   const refresh = () => $ids = api?.ids().join(",") ?? ""
   return <div sx={{ flex: "col", gap: 2 }}>
-    <div ref={area} class="lab-area" style={{ position: "relative", height: "180px" }} sx={{ radius: 2, shadow: 1 }}>
+    <div ref={(el: HTMLElement) => { area = el }} class="lab-area" style={{ position: "relative", height: "180px" }} sx={{ radius: 2, shadow: 1 }}>
       {/* cursors: one static cursor from data (px units). The rest of the props:
           - units="px", smooth, spring { stiffness, damping }, idleAfter (0: never fade).
           - shape / caretHeight / blink: the default look for cursors that do not say (pointer here).

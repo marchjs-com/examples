@@ -7,12 +7,12 @@
 // CommentThreadLab.test.tsx (next to this file) checks this example; it runs in MarchIDE's Tests tab when you save.
 //
 // Animation: new comments use enter="rise", deleted ones leave="fade"; motion can be switched off with the button.
-import { CommentThread, Button } from "march/ui"
+import { CommentThread, Button, type ThreadComment } from "march/ui"
 
 const me = { id: "me", name: "Sen" }
 
 export function CommentThreadLab() {
-  let $comments = [
+  let $comments: ThreadComment[] = [
     { id: "l1", author: { id: "a", name: "Ayşe" }, time: new Date(Date.now() - 3_600_000), body: "İlk yorum", reactions: [{ emoji: "👍", count: 1 }] },
     { id: "l2", parentId: "l1", author: { id: "b", name: "Mert" }, time: new Date(Date.now() - 1_800_000), body: "Yanıt 1" },
     { id: "l3", parentId: "l1", author: me, time: new Date(Date.now() - 900_000), body: "Yanıt 2 (benim)" },

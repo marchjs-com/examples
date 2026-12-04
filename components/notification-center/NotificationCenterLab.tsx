@@ -9,18 +9,18 @@
 // NotificationCenterLab.test.tsx (next to this file) checks this example; it runs in MarchIDE's Tests tab when you save.
 //
 // Animation: `animations` sets each one: enter "rise", leave with own timing, the bell swing off, the rest default.
-import { NotificationCenter } from "march/ui"
+import { NotificationCenter, type NotificationItem, type NotificationPreferences } from "march/ui"
 import { star } from "march/icons"
 
 export function NotificationCenterLab() {
-  let $items = [
+  let $items: NotificationItem[] = [
     { id: 1, kind: "like", actors: [{ name: "Ayşe" }], text: "beğendi", time: Date.now() - 60_000, thread: "p1" },
     { id: 2, kind: "like", actors: [{ name: "Mert" }], text: "beğendi", time: Date.now() - 120_000, thread: "p1" },
     { id: 3, kind: "star", title: "Rozet", text: "kazandın", time: Date.now() - 3_600_000 },
   ]
   let $open = false
   let $filter = "all"
-  let $prefs = {}
+  let $prefs: NotificationPreferences = {}
   let $log = ""
   const log = (s: string) => $log = s
   return <div sx={{ flex: "col", gap: 3 }}>
