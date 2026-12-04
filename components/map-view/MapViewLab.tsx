@@ -65,7 +65,7 @@ export function MapViewLab() {
       bind:center={$center} bind:zoom={$zoom} minZoom={8} maxZoom={17} maxBounds={[[26.5, 38.0], [27.6, 38.8]]}
       tiles={tileUrl} subdomains={["a", "b"]} tileSize={256} maxTileZoom={18}
       renderTile={paper} attribution="Kendi çizimimiz"
-      markers={PLACES} renderMarker={(m: MapMarker, s: { selected: boolean }) => <span class="lab-pin">{s.selected ? "◆" : "●"} {m.label}</span>}
+      markers={PLACES} renderMarker={(m: MapMarker, s: { selected: boolean }) => <span class="lab-pin">{`${s.selected ? "◆" : "●"} ${m.label}`}</span>}
       bind:selected={$picked} onMarkerSelect={(m: MapMarker) => { $log = `${m.label} seçildi` }}
       cluster={{ radius: 40, maxZoom: 11, color: "brand-blue" }}
       heat={$heat ? { radius: 30, max: 4, ramp: ["brand-blue", "brand-gold", "danger"], opacity: 0.8 } : false}

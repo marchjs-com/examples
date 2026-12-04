@@ -25,7 +25,7 @@ test("the map and its controls carry our names", () => {
 test("markers are named buttons with our content", () => {
   const s = renderTest(() => <MapViewLab />)
   expect(q(s, '.lab-map .m-map-marker[aria-label="Kordon"]')).toBeTruthy()
-  expect(q(s, '.lab-map .m-map-marker[aria-label="Kordon"] .lab-pin')!.textContent).toBe("● Kordon")
+  expect(q(s, '.lab-map .m-map-marker[aria-label="Kordon"] .lab-pin')!.textContent!.replace(/\s+/g, " ").trim()).toBe("● Kordon")
   expect(q(s, ".lab-map .lab-own")).toBeTruthy()
 })
 

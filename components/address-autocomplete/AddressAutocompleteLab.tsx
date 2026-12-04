@@ -27,7 +27,8 @@ const failing = async (): Promise<AddressSuggestion[]> => { throw new Error("kot
 const grow = { frames: [{ opacity: 0, transform: "scale(.94)" }, { opacity: 1, transform: "none" }], duration: 200, stagger: 40 }
 
 export function AddressAutocompleteLab() {
-  let $place: AddressSuggestion | null = null
+  // typed with `as`: a plain annotation would let TypeScript narrow the start value to null in the markup
+  let $place = null as AddressSuggestion | null
   let $picked = "—"
   let $changes = 0
   let $focus = "dışarıda"

@@ -18,7 +18,8 @@ const search = async (q: string) => PLACES.filter((p) => `${p.title} ${p.subtitl
 
 export function PinDrop() {
   // The value is the picked suggestion itself ({ title, subtitle, lat, lng, … }) or null.
-  let $place: AddressSuggestion | null = null
+  // typed with `as`: a plain annotation would let TypeScript narrow the start value to null in the markup
+  let $place = null as AddressSuggestion | null
   // AddressAutocomplete props:
   // - bind:value: the picked place; search: the hook above.
   // - minChars={1}: ask the service from the first letter (default 2).

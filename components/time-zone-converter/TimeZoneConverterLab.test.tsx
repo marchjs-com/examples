@@ -43,6 +43,8 @@ test("an arrow key moves the cursor one step; bind:instant and onChange follow",
 test("remove a zone with its row tool; a list from outside adds one", async () => {
   const s = renderTest(() => <TimeZoneConverterLab />)
   await s.click(q(s, '.lab-tzc [data-zone="Europe/London"] .m-row-tool-remove')!)
+  // the row leaves with its exit animation: wait until it is gone instead of expecting it on the next frame
+  await s.wait(() => q(s, '.lab-tzc [data-zone="Europe/London"]') === null)
   expect(q(s, '.lab-tzc [data-zone="Europe/London"]')).toBe(null)
   expect(q(s, ".lab-count")!.textContent).toContain("3 bölge")
   expect(q(s, ".lab-count")!.textContent).toContain("1 düzenleme")
