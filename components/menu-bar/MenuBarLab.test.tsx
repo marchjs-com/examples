@@ -37,7 +37,7 @@ test("Dosya › Yeni komutu args ile çalışır", async () => {
   expect(s.get(".lab-last")?.textContent).toBe("son komut: Yeni (rapor.md)")
 })
 
-// A hidden menu leaves the bar: turning "Yardım menüsü" off removes its button.
+// A hidden menu leaves the bar: turning "Yardım menüsü" (Help menu) off removes its button.
 test("Yardım menüsü kapanınca çubuktan kalkar", async () => {
   const s = renderTest(() => <MenuBarLab />)
   await s.click("Yardım menüsü")

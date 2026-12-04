@@ -29,7 +29,7 @@ test("kendi adıyla ve menü çubuğuyla açılır", async () => {
   expect(s.get("[role=menubar]") != null).toBe(true)
 })
 
-// A part switch is read live: turning "Menü çubuğu" off removes the menu bar, and the editor stays the same one.
+// A part switch is read live: turning "Menü çubuğu" (menu bar) off removes the menu bar, and the editor stays the same one.
 test("Menü çubuğu kapanınca menü kalkar, düzenleyici aynı kalır", async () => {
   const s = renderTest(() => <PhotoEditorLab />)
   await s.flush()

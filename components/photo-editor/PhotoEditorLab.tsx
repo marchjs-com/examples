@@ -114,7 +114,8 @@ export function PhotoEditorLab() {
         // Preferences to start with: centimetres on the rulers, 50 history steps, a small checkerboard.
         prefs={{ units: "cm", historyStates: 50, checker: "small" }}
         plugins={[watermark]}
-        api={(ed) => { $editor = ed; queueMicrotask(recount) }}
+        // the controller arrives once; the layer count follows the documents it opens and switches to
+        api={(ed) => { $editor = ed; ed.on("doc:open", () => queueMicrotask(recount)); ed.on("doc:active", () => queueMicrotask(recount)); queueMicrotask(recount) }}
         onChange={() => recount()}
         onExport={(_file, name) => { $exported = name }}
         height="34rem"
