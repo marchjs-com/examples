@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bloklarla not sayfası: \"/\" komutları, Markdown kısayolları, sürükleyerek sıralama; birlikte yazma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TripJournal.tsx",
+			"src": "examples://components/block-notes/TripJournal.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MeetingNotes.tsx",
+			"src": "examples://components/block-notes/MeetingNotes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BlockNotesLab.tsx",
+			"src": "examples://components/block-notes/BlockNotesLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "BlockNotesLab.test.tsx",
+			"src": "examples://components/block-notes/BlockNotesLab.test.tsx"
+		}
+	]
+}

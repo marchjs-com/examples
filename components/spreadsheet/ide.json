@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Formüller, biçimler, formül çubuğu, doldurma tutamacı, kopyala-yapıştır; march/collab ile birlikte düzenleme.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SplitTheBill.tsx",
+			"src": "examples://components/spreadsheet/SplitTheBill.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TeamBudget.tsx",
+			"src": "examples://components/spreadsheet/TeamBudget.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SpreadsheetLab.tsx",
+			"src": "examples://components/spreadsheet/SpreadsheetLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SpreadsheetLab.test.tsx",
+			"src": "examples://components/spreadsheet/SpreadsheetLab.test.tsx"
+		}
+	]
+}

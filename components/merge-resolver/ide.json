@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Üç yollu birleştirmenin çakışmaları: bizimki, onlarınki, ikisi ya da kendi metniniz.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "GrandmasRecipe.tsx",
+			"src": "examples://components/merge-resolver/GrandmasRecipe.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PolicyMerge.tsx",
+			"src": "examples://components/merge-resolver/PolicyMerge.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MergeResolverLab.tsx",
+			"src": "examples://components/merge-resolver/MergeResolverLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MergeResolverLab.test.tsx",
+			"src": "examples://components/merge-resolver/MergeResolverLab.test.tsx"
+		}
+	]
+}
