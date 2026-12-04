@@ -71,9 +71,9 @@ export function IconPickerLab() {
     </Section>
     {/* 2. Inline: the panel sits right in the page, without the button. icons: our own set; setLabel: its name in the set list.
         pageSize={6}: six icons are drawn at once (more as you scroll to the end). groups={false}: no filter chips. none={false}:
-        no "no icon" choice. class: a hook on the panel for tests and CSS. */}
+        no "no icon" choice. recent={0}: no row of recently picked icons. class: a hook on the panel for tests and CSS. */}
     <Section title="Satır içi seçki: sayfa 6, süzgeçsiz, simge yok seçeneği yok">
-      <IconPicker inline icons={picks} setLabel="Seçki" pageSize={6} groups={false} none={false} class="lab-picks"
+      <IconPicker inline icons={picks} setLabel="Seçki" pageSize={6} groups={false} none={false} recent={0} class="lab-picks"
         value={$pick} onChange={(n: string | null) => $pick = n} label="Seçki ikonu" placeholder="Seçkide ara" />
       <span>Seçki: {$pick ?? "yok"}</span>
     </Section>

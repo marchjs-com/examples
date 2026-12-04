@@ -48,6 +48,8 @@ test("Ctrl + → bir etiketi taşır, Backspace odaktaki etiketi siler", async (
   expect(s.text().includes("Etiketler: hata · acil")).toBe(true)
   await s.press("Backspace", acil)
   expect(s.text().includes("Etiketler: hata")).toBe(true)
+  // the removed tag leaves with a short exit animation: wait until it is gone
+  await s.wait(() => !s.get('[data-tag="acil"]'))
   expect(s.get('[data-tag="acil"]')).toBe(null)
 })
 

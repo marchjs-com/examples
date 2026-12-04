@@ -7,7 +7,7 @@
 // Use it as a reference when you need one specific option: find the prop below, copy the line.
 // PaletteBuilderLab.test.tsx (next to this file) checks this example; it runs in MarchIDE's Tests tab when you save.
 import { Card } from "march/ui"
-import { PaletteBuilder } from "march/entry"
+import { PaletteBuilder, type Harmony } from "march/entry"
 import { star, starFilled, sparkles } from "march/icons"
 
 // A tiny seeded random number generator (Lehmer). `random` expects a function that returns a number from 0 to 1 like
@@ -19,7 +19,7 @@ export function PaletteBuilderLab() {
   // one through its on... callback; we keep them in signals and print them under the builder.
   let $colors: string[] = []
   let $base = "#3a7bd5"
-  let $mode = "triadic"
+  let $mode: Harmony = "triadic"
   let $locked: number[] = [2]
   return <div sx={{ flex: "col", gap: 3 }}>
     {/* The main builder, prop group by prop group:
@@ -38,7 +38,7 @@ export function PaletteBuilderLab() {
         - class / aria-label: our own class (used by the tests) and the accessible name. */}
     <PaletteBuilder value={$colors} onChange={(c: string[]) => $colors = c}
       base={$base} onBaseChange={(b: string) => $base = b}
-      mode={$mode} onModeChange={(m: string) => $mode = m} modes={["triadic", "split", "tetradic", "shades"]}
+      mode={$mode} onModeChange={(m: Harmony) => $mode = m} modes={["triadic", "split", "tetradic", "shades"]}
       count={6} locked={[2]} onLockChange={(l: number[]) => $locked = l}
       shuffle random={seeded(7)} editor="picker" contrast textColors={["#ffffff", "#1b1f24", "#f5e9d0"]}
       export formats={["css", "json", "tokens"]} prefix="lab" names={["a", "b", "c", "d", "e", "f"]} hex motion="flip"

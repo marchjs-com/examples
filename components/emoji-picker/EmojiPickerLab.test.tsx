@@ -35,8 +35,10 @@ test("bir emoji seçmek onPick'e adını verir ve son kullanılanların başına
 // onSkinToneChange report it ("koyu"), and a thumbs-up picked afterwards carries that tone.
 test("ten rengi sinyali değişir; başparmak o tonla seçilir", async () => {
   const s = renderTest(() => <EmojiPickerLab />)
-  await s.wait(() => s.get(".lab-main .m-emo-tone"))
+  // the dataset loads lazily: wait for the thumbs-up, then open the tone row and wait for its six choices
+  await s.wait(() => s.get('.lab-main [data-c="👍"]'))
   await s.click(s.get(".lab-main .m-emo-tone") as Element)
+  await s.wait(() => s.all(".lab-main .m-emo-tone-opt").length === 6)
   await s.click(s.all(".lab-main .m-emo-tone-opt")[5] as Element)
   expect(s.text().includes("ton: koyu")).toBe(true)
   await s.click(s.get('.lab-main [data-c="👍"]') as Element)

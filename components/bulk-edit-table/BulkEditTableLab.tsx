@@ -53,13 +53,13 @@ export function BulkEditTableLab() {
   const history = undoHistory({ limit: 50 })
   return <div sx={{ flex: "col", gap: 2 }}>
     {/* The control row. It only drives the table from outside:
-        - "Örnek yapıştır" calls api.paste(text, at): `at.r = grid().count()` means "after the last row", so the text is
+        - "Örnek yapıştır" calls api.paste(text, at): `at.r = grid().table.rows().length` (the number of rows) means "after the last row", so the text is
           appended; the table grows (`grow`) and reads every cell by its field type.
         - "Sorunlu hücre" calls api.nextError(): the cursor jumps to the next invalid cell and the cell pulses.
         - "Geçmişten geri al" undoes one step of the shared `history`.
         - The last two flip the signals that `rowHeight` and `rows` read below. */}
     <div sx={{ flex: ["row", "wrap"], gap: 2 }}>
-      <Button size="sm" on:click={() => api?.paste(SAMPLE, { r: api.grid().count(), c: 0 })}>Örnek yapıştır</Button>
+      <Button size="sm" on:click={() => api?.paste(SAMPLE, { r: api.grid().table.rows().length, c: 0 })}>Örnek yapıştır</Button>
       <Button size="sm" on:click={() => api?.nextError()}>Sorunlu hücre</Button>
       <Button size="sm" on:click={() => void history.undo()}>Geçmişten geri al</Button>
       <Button size="sm" on:click={() => $dense = !$dense}>{() => ($dense ? "Rahat satırlar" : "Sıkı satırlar")}</Button>
