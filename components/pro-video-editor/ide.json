@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Klasörler, kaynak monitörü ve üç noktalı ekle / üzerine yaz, hız eğrileri, renk düzeltme ve kırpma monitörü; her düzenleme geri alınabilir.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TravelDiary.tsx",
+			"src": "examples://components/pro-video-editor/TravelDiary.tsx"
+		},
+		{
+			"type": "code",
+			"name": "NewsroomCut.tsx",
+			"src": "examples://components/pro-video-editor/NewsroomCut.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProVideoEditorLab.tsx",
+			"src": "examples://components/pro-video-editor/ProVideoEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProVideoEditorLab.test.tsx",
+			"src": "examples://components/pro-video-editor/ProVideoEditorLab.test.tsx"
+		}
+	]
+}
