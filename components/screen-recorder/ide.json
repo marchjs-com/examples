@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Ekranı köşedeki kamera balonu ve sesinle kaydet: 3-2-1, duraklat, sustur, sonra izle ve indir.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BugReport.tsx",
+			"src": "examples://components/screen-recorder/BugReport.tsx"
+		},
+		{
+			"type": "code",
+			"name": "QuickLoom.tsx",
+			"src": "examples://components/screen-recorder/QuickLoom.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ScreenRecorderLab.tsx",
+			"src": "examples://components/screen-recorder/ScreenRecorderLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ScreenRecorderLab.test.tsx",
+			"src": "examples://components/screen-recorder/ScreenRecorderLab.test.tsx"
+		}
+	]
+}

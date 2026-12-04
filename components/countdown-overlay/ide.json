@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Vizör üstünde büyük, hareketli 3-2-1: halka, flaş ve kendi metin animasyonun.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SelfTimer.tsx",
+			"src": "examples://components/countdown-overlay/SelfTimer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StartingSoon.tsx",
+			"src": "examples://components/countdown-overlay/StartingSoon.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CountdownOverlayLab.tsx",
+			"src": "examples://components/countdown-overlay/CountdownOverlayLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CountdownOverlayLab.test.tsx",
+			"src": "examples://components/countdown-overlay/CountdownOverlayLab.test.tsx"
+		}
+	]
+}

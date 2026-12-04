@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Fotoğraf, video, basılı tut ve seri kipleri; kayıtta kareye dönen disk ve dolan halka.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "Shutter.tsx",
+			"src": "examples://components/capture-button/Shutter.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VoiceNote.tsx",
+			"src": "examples://components/capture-button/VoiceNote.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CaptureButtonLab.tsx",
+			"src": "examples://components/capture-button/CaptureButtonLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CaptureButtonLab.test.tsx",
+			"src": "examples://components/capture-button/CaptureButtonLab.test.tsx"
+		}
+	]
+}

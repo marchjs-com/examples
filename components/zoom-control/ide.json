@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Yakınlaştırma hapları; basılı tutup sürükleyince ince ayar kadranı, iki parmakla sıkıştırma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MapMagnifier.tsx",
+			"src": "examples://components/zoom-control/MapMagnifier.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ZoomPills.tsx",
+			"src": "examples://components/zoom-control/ZoomPills.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ZoomControlLab.tsx",
+			"src": "examples://components/zoom-control/ZoomControlLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ZoomControlLab.test.tsx",
+			"src": "examples://components/zoom-control/ZoomControlLab.test.tsx"
+		}
+	]
+}
