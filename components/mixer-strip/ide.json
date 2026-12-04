@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Karıştırma masasının tek kanalı: LED ölçer, dB fader, pan, sessiz/solo/kayıt, gönderme ve araya ekleme yuvaları.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "OnAirMic.tsx",
+			"src": "examples://components/mixer-strip/OnAirMic.tsx"
+		},
+		{
+			"type": "code",
+			"name": "GuestMicChannel.tsx",
+			"src": "examples://components/mixer-strip/GuestMicChannel.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MixerStripLab.tsx",
+			"src": "examples://components/mixer-strip/MixerStripLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MixerStripLab.test.tsx",
+			"src": "examples://components/mixer-strip/MixerStripLab.test.tsx"
+		}
+	]
+}

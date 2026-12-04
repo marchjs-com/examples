@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sakinleştirici ses manzarası: yağmur, orman, kafe, gürültüler; hazır karışımlar ve uyku zamanlayıcısı, hepsi kodla üretilir.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RainyWindow.tsx",
+			"src": "examples://components/ambient-mixer/RainyWindow.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FocusTimer.tsx",
+			"src": "examples://components/ambient-mixer/FocusTimer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AmbientMixerLab.tsx",
+			"src": "examples://components/ambient-mixer/AmbientMixerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AmbientMixerLab.test.tsx",
+			"src": "examples://components/ambient-mixer/AmbientMixerLab.test.tsx"
+		}
+	]
+}

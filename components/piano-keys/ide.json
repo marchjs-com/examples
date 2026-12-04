@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Gerçek oranlı çalınabilir klavye: basılan yerden hız, glissando, bilgisayar tuşları, işaretli notalar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RainbowChimes.tsx",
+			"src": "examples://components/piano-keys/RainbowChimes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ChordTrainer.tsx",
+			"src": "examples://components/piano-keys/ChordTrainer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PianoKeysLab.tsx",
+			"src": "examples://components/piano-keys/PianoKeysLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PianoKeysLab.test.tsx",
+			"src": "examples://components/piano-keys/PianoKeysLab.test.tsx"
+		}
+	]
+}

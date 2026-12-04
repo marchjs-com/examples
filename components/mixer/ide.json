@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Stüdyonun karıştırma masası: iz başına şerit, veri yolları ve ana çıkış; canlı ölçerler, her sürükleme tek geri alma adımı.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RooftopJam.tsx",
+			"src": "examples://components/mixer/RooftopJam.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastMixdown.tsx",
+			"src": "examples://components/mixer/PodcastMixdown.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MixerLab.tsx",
+			"src": "examples://components/mixer/MixerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MixerLab.test.tsx",
+			"src": "examples://components/mixer/MixerLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bir sesi minik tanelerden bir buluta çevirir: XY ped konum ve yoğunluk, dondur, tane boyu, perde, parçacıklar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "GrainGalaxy.tsx",
+			"src": "examples://components/granular-pad/GrainGalaxy.tsx"
+		},
+		{
+			"type": "code",
+			"name": "FilmAmbience.tsx",
+			"src": "examples://components/granular-pad/FilmAmbience.tsx"
+		},
+		{
+			"type": "code",
+			"name": "GranularPadLab.tsx",
+			"src": "examples://components/granular-pad/GranularPadLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "GranularPadLab.test.tsx",
+			"src": "examples://components/granular-pad/GranularPadLab.test.tsx"
+		}
+	]
+}

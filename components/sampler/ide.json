@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "4×4 ped: kodla üretilen davul seti ya da kendi dosyan; kırp, kazanç, perde, döngü, susturma grubu.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SpaceSounds.tsx",
+			"src": "examples://components/sampler/SpaceSounds.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastSoundboard.tsx",
+			"src": "examples://components/sampler/PodcastSoundboard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SamplerLab.tsx",
+			"src": "examples://components/sampler/SamplerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SamplerLab.test.tsx",
+			"src": "examples://components/sampler/SamplerLab.test.tsx"
+		}
+	]
+}

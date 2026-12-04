@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Düzenleyicinin program monitörü: proje oynatma başında, sinematik sahnede, kılavuzlar, zaman kodu ve cam denetimlerle.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "NeonMusicVideo.tsx",
+			"src": "examples://components/video-viewer/NeonMusicVideo.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ReelSafeAreaCheck.tsx",
+			"src": "examples://components/video-viewer/ReelSafeAreaCheck.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoViewerLab.tsx",
+			"src": "examples://components/video-viewer/VideoViewerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoViewerLab.test.tsx",
+			"src": "examples://components/video-viewer/VideoViewerLab.test.tsx"
+		}
+	]
+}

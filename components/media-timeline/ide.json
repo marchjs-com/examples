@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Çok izli düzenleme zaman çizelgesi: klipleri sürükle, kes, kırp, yapıştır; her düzenleme tek geri alma adımı.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RainbowReel.tsx",
+			"src": "examples://components/media-timeline/RainbowReel.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastRoughCut.tsx",
+			"src": "examples://components/media-timeline/PodcastRoughCut.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MediaTimelineLab.tsx",
+			"src": "examples://components/media-timeline/MediaTimelineLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MediaTimelineLab.test.tsx",
+			"src": "examples://components/media-timeline/MediaTimelineLab.test.tsx"
+		}
+	]
+}

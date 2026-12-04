@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kodla üretilen kısa sesler için tasarım tahtası: pede bas, düğmelerle biçimlendir, dalgasını gör, WAV indir.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ArcadeBleeps.tsx",
+			"src": "examples://components/sound-pad/ArcadeBleeps.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AppSoundKit.tsx",
+			"src": "examples://components/sound-pad/AppSoundKit.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SoundPadLab.tsx",
+			"src": "examples://components/sound-pad/SoundPadLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SoundPadLab.test.tsx",
+			"src": "examples://components/sound-pad/SoundPadLab.test.tsx"
+		}
+	]
+}
