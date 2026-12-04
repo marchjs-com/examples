@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Telefonda ve masaüstünde hızlı video düzenleyici: monitör, zaman çizelgesi, medya kutusu, metin, denetçi, efektler ve dışa aktarma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BirthdayCardVideo.tsx",
+			"src": "examples://components/video-editor/BirthdayCardVideo.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ProductReelEditor.tsx",
+			"src": "examples://components/video-editor/ProductReelEditor.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoEditorLab.tsx",
+			"src": "examples://components/video-editor/VideoEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoEditorLab.test.tsx",
+			"src": "examples://components/video-editor/VideoEditorLab.test.tsx"
+		}
+	]
+}

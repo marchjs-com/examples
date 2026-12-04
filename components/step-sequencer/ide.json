@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Davul makinesi: satırlar, 8–32 adım, A–D desenleri, hız, olasılık ve tekrar; ses saatinde tam zamanında.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "EuclidMachine.tsx",
+			"src": "examples://components/step-sequencer/EuclidMachine.tsx"
+		},
+		{
+			"type": "code",
+			"name": "RhythmLesson.tsx",
+			"src": "examples://components/step-sequencer/RhythmLesson.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StepSequencerLab.tsx",
+			"src": "examples://components/step-sequencer/StepSequencerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StepSequencerLab.test.tsx",
+			"src": "examples://components/step-sequencer/StepSequencerLab.test.tsx"
+		}
+	]
+}

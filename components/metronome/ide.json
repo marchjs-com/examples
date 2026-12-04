@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Ses saatinde tempo: düğme ve vurarak tempo, 2/4'ten aksak 9/8'e ölçüler, alt bölümler, sarkaç, hız antrenörü.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "AksakDance.tsx",
+			"src": "examples://components/metronome/AksakDance.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PracticeTrainer.tsx",
+			"src": "examples://components/metronome/PracticeTrainer.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MetronomeLab.tsx",
+			"src": "examples://components/metronome/MetronomeLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MetronomeLab.test.tsx",
+			"src": "examples://components/metronome/MetronomeLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Mikrofonu ya da bir sesi dinleyen akort aleti: nota, sent sapması ibresi, strobe, gitar, bağlama, La4 referansı.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TuningPeg.tsx",
+			"src": "examples://components/tuner/TuningPeg.tsx"
+		},
+		{
+			"type": "code",
+			"name": "GuitarSetup.tsx",
+			"src": "examples://components/tuner/GuitarSetup.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TunerLab.tsx",
+			"src": "examples://components/tuner/TunerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TunerLab.test.tsx",
+			"src": "examples://components/tuner/TunerLab.test.tsx"
+		}
+	]
+}

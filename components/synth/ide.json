@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Üç osilatör, filtre, sürüklenen zarflar, LFO ve hazır seslerle çalınabilir synth; ses düz JSON.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ArpeggioToy.tsx",
+			"src": "examples://components/synth/ArpeggioToy.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SoundLibrary.tsx",
+			"src": "examples://components/synth/SoundLibrary.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SynthLab.tsx",
+			"src": "examples://components/synth/SynthLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SynthLab.test.tsx",
+			"src": "examples://components/synth/SynthLab.test.tsx"
+		}
+	]
+}
