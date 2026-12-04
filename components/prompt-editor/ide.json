@@ -1,6 +1,6 @@
 {
 	"layout": "component",
-	"description": "İstem şablonu: {{değişken}} çipleri, değişken alanları, kayıtlı şablonlar, token sayacı ve yan yana çıktı sütunları.",
+	"description": "İstem şablonu: değişken çipleri, değişken alanları, kayıtlı şablonlar, token sayacı ve yan yana çıktı sütunları.",
 	"sources": [
 		{
 			"type": "code",
