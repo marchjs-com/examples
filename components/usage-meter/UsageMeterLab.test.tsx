@@ -16,9 +16,12 @@ test("one resource: meter values, levels past our thresholds, onLevel and upgrad
   expect(meter.getAttribute("aria-label")).toBe("Credits")
   expect(meter.getAttribute("aria-valuenow")).toBe("60")
   expect(meter.getAttribute("aria-valuemax")).toBe("100")
+  // the level follows the gliding value: wait for the spring to pass the warn threshold
+  await s.wait(() => q(s, ".lab-one .m-um-item")!.classList.contains("is-warn"))
   expect(q(s, ".lab-one .m-um-item")!.classList.contains("is-warn")).toBe(true)
   await s.click(q(s, ".lab-more")!)
   expect(meter.getAttribute("aria-valuenow")).toBe("80")
+  await s.wait(() => q(s, ".lab-one .m-um-item")!.classList.contains("is-danger"))
   expect(q(s, ".lab-one .m-um-item")!.classList.contains("is-danger")).toBe(true)
   expect(q(s, ".lab-levels")!.textContent).toContain("danger")
   await s.click(q(s, ".lab-one .m-um-upgrade")!)

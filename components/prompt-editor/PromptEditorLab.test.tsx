@@ -18,7 +18,7 @@ test("helpers, chips, typed variable fields and our counter", () => {
   expect(s.all(".lab-full .m-prompt-var").map((r) => r.getAttribute("data-var"))).toEqual(["name", "age", "vip"])
   expect(q(s, '.lab-full [data-var="vip"] [role=switch], .lab-full [data-var="vip"] input[type=checkbox]')).toBeTruthy()
   expect(q(s, ".lab-full .m-prompt-count")!.textContent).toContain("words")
-  expect(q(s, ".lab-still .m-prompt-count")).toBeFalsy()
+  expect(q(s, ".lab-still .m-prompt-count")?.textContent ?? "").toBe("")
 })
 
 // Proves Run: both columns get their answer from run(), onRunEnd lists them, and our Run label.

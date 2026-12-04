@@ -19,7 +19,7 @@ export function ShopStatus() {
   const endsAt = Date.now() + 15 * 60e3
   return <Card>
     <div sx={{ flex: "col", gap: 3 }}>
-      <Segmented value={$kind} setValue={(v: ErrorPageKind) => { $kind = v }} ariaLabel="Durum"
+      <Segmented value={$kind} setValue={(v: ErrorPageKind | null) => { if (v) $kind = v }} ariaLabel="Durum"
         options={[{ value: "500", label: "500" }, { value: "maintenance", label: "Bakım" }, { value: "forbidden", label: "Yetki" }, { value: "offline", label: "Çevrimdışı" }]} />
       {/* The page reads $kind through a function, so switching redraws its parts in place. */}
       {() => <ErrorPage kind={$kind} size="section" headingLevel={2}
