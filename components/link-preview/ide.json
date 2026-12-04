@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Yapıştırılan bağlantıyı site, başlık, açıklama ve görselle bir karta açan bağlantı önizlemesi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "RecipeLinks.tsx",
+      "src": "examples://components/link-preview/RecipeLinks.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ChatComposer.tsx",
+      "src": "examples://components/link-preview/ChatComposer.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LinkPreviewLab.tsx",
+      "src": "examples://components/link-preview/LinkPreviewLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LinkPreviewLab.test.tsx",
+      "src": "examples://components/link-preview/LinkPreviewLab.test.tsx"
+    }
+  ]
+}

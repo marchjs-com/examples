@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Komutlarını kendisi yazıp çıktılarını basan, durdurulup yeniden oynatılabilen terminal gösterimi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CoffeeMachine.tsx",
+      "src": "examples://components/terminal-demo/CoffeeMachine.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InstallGuide.tsx",
+      "src": "examples://components/terminal-demo/InstallGuide.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TerminalDemoLab.tsx",
+      "src": "examples://components/terminal-demo/TerminalDemoLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TerminalDemoLab.test.tsx",
+      "src": "examples://components/terminal-demo/TerminalDemoLab.test.tsx"
+    }
+  ]
+}

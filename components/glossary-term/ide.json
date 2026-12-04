@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Üzerine gelince ya da odaklanınca anlamını küçük bir kartta gösteren sözlük terimi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "AlienDictionary.tsx",
+      "src": "examples://components/glossary-term/AlienDictionary.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PrivacyNotice.tsx",
+      "src": "examples://components/glossary-term/PrivacyNotice.tsx"
+    },
+    {
+      "type": "code",
+      "name": "GlossaryTermLab.tsx",
+      "src": "examples://components/glossary-term/GlossaryTermLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "GlossaryTermLab.test.tsx",
+      "src": "examples://components/glossary-term/GlossaryTermLab.test.tsx"
+    }
+  ]
+}

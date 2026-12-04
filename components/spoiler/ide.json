@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Okur isteyene dek bulanık, şeritli ya da kumlu bir örtünün altında saklanan sürpriz bozan metin ya da blok.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "RiddleCards.tsx",
+      "src": "examples://components/spoiler/RiddleCards.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SeriesReview.tsx",
+      "src": "examples://components/spoiler/SeriesReview.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SpoilerLab.tsx",
+      "src": "examples://components/spoiler/SpoilerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SpoilerLab.test.tsx",
+      "src": "examples://components/spoiler/SpoilerLab.test.tsx"
+    }
+  ]
+}

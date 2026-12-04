@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Yay, dalga, daire ya da kendi yolun boyunca dizilen, kayan ya da dönen yazı.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CoffeeStamp.tsx",
+      "src": "examples://components/text-on-path/CoffeeStamp.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SummerSaleBanner.tsx",
+      "src": "examples://components/text-on-path/SummerSaleBanner.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TextOnPathLab.tsx",
+      "src": "examples://components/text-on-path/TextOnPathLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TextOnPathLab.test.tsx",
+      "src": "examples://components/text-on-path/TextOnPathLab.test.tsx"
+    }
+  ]
+}
