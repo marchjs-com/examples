@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "\"Asistan şunu yapmak istiyor\" kartı: risk, neyin değişeceği, düzenlenebilir parametreler, onay ve Geri al.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RobotChef.tsx",
+			"src": "examples://components/action-approval/RobotChef.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AgentInbox.tsx",
+			"src": "examples://components/action-approval/AgentInbox.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ActionApprovalLab.tsx",
+			"src": "examples://components/action-approval/ActionApprovalLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ActionApprovalLab.test.tsx",
+			"src": "examples://components/action-approval/ActionApprovalLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Asistan sohbeti: akan Markdown, araç kartları, kaynak çipleri, katlanan düşünme, dallar ve Gönder / Durdur.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "EchoParrot.tsx",
+			"src": "examples://components/ai-chat/EchoParrot.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SupportAssistant.tsx",
+			"src": "examples://components/ai-chat/SupportAssistant.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AiChatLab.tsx",
+			"src": "examples://components/ai-chat/AiChatLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AiChatLab.test.tsx",
+			"src": "examples://components/ai-chat/AiChatLab.test.tsx"
+		}
+	]
+}

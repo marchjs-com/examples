@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "404, 500, bakım, çevrimdışı ve erişim yok: hareketli çizim, sonraki adımlar, arama, bakım geri sayımı ve hata ayrıntıları.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "LostHiker.tsx",
+			"src": "examples://components/error-page/LostHiker.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ShopStatus.tsx",
+			"src": "examples://components/error-page/ShopStatus.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ErrorPageLab.tsx",
+			"src": "examples://components/error-page/ErrorPageLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ErrorPageLab.test.tsx",
+			"src": "examples://components/error-page/ErrorPageLab.test.tsx"
+		}
+	]
+}

@@ -1,7 +1,7 @@
 // LanguagePickerLab: every LanguagePicker prop in one place.
 //
-// Three pickers over the same languages: a menu with every option set, a select, and a footer list. They share the
-// app's locale, so they always agree. Below them a log shows each onChange. Use it to see how the props combine before
+// Four pickers over the same languages: a menu with every option set, a select, a footer list and the searchable
+// list. They share the app's locale, so they always agree. Below them a log shows each onChange. Use it to see how the props combine before
 // you pick the few your app needs.
 import { LanguagePicker, Card } from "march/ui"
 import { globe } from "march/icons"
@@ -39,6 +39,12 @@ export function LanguagePickerLab() {
       <LanguagePicker languages={languages} variant="select" names="local" auto={false} persist={false} label="Language (select)" onChange={note} />
       {/* The list look for a footer: links in their own language, alphabetical (order "name"), the current one marked. */}
       <LanguagePicker languages={languages} variant="list" names="native" order="name" auto={false} persist={false} label="Footer languages" onChange={note} />
+      {/* The search look for many languages: a button with the current language's own name opens a list with a search
+          field (it finds a language by its own name, its name in the current language, its English name or its code).
+          With no search the visitor's own languages (suggest, from the browser) and the last picks (recent) sit on top.
+          It is its own part, loaded the first time it is drawn. searchLabel names the field. */}
+      <LanguagePicker languages={["en", "tr", "de", "fr", "es", "it", "ja", "ar", "az"]} variant="search" recent={2} suggest
+        searchLabel="Find a language" auto={false} persist={false} label="Language (search)" onChange={note} />
       <ul sx={{ flex: "col", gap: 1 }} aria-label="Change log">
         {$log.map((line) => <li>{line}</li>)}
       </ul>

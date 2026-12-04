@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Bağlantı kopunca kayarak gelen ince şerit; bekleyen değişiklikler, yeniden dene ve kısa bir \"yeniden çevrimiçi\".",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TrainTunnel.tsx",
+			"src": "examples://components/offline-band/TrainTunnel.tsx"
+		},
+		{
+			"type": "code",
+			"name": "NotesSync.tsx",
+			"src": "examples://components/offline-band/NotesSync.tsx"
+		},
+		{
+			"type": "code",
+			"name": "OfflineBandLab.tsx",
+			"src": "examples://components/offline-band/OfflineBandLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "OfflineBandLab.test.tsx",
+			"src": "examples://components/offline-band/OfflineBandLab.test.tsx"
+		}
+	]
+}

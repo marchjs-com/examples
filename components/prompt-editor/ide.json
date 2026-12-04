@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "İstem şablonu: {{değişken}} çipleri, değişken alanları, kayıtlı şablonlar, token sayacı ve yan yana çıktı sütunları.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "HaikuMaker.tsx",
+			"src": "examples://components/prompt-editor/HaikuMaker.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ShopDescriptions.tsx",
+			"src": "examples://components/prompt-editor/ShopDescriptions.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PromptEditorLab.tsx",
+			"src": "examples://components/prompt-editor/PromptEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PromptEditorLab.test.tsx",
+			"src": "examples://components/prompt-editor/PromptEditorLab.test.tsx"
+		}
+	]
+}
