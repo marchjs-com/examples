@@ -12,7 +12,7 @@ import { CastButtonLab } from "./CastButtonLab.tsx"
 // - s.sees(text) is true when that text is on screen.
 // - expect(x).toBe(y), toBeTruthy, toBeFalsy…: the assertions, as in Jest or Vitest.
 
-// Proves hideWhenUnavailable={false}, label and class.
+// Proves hideWhenUnavailable={false}, label and class (in a browser that can cast: Chrome, Edge, Safari).
 test("gösterilen düğme kendi adı ve sınıfıyla", () => {
   const s = renderTest(() => <CastButtonLab />)
   const b = s.get(".lab-shown .m-cast")!

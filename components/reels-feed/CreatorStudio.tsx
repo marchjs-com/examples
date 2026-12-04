@@ -8,7 +8,7 @@ export function CreatorStudio() {
     author: { name: `yaratici.${n}`, avatar: `/media/cover-${n}.jpg` }, caption: `Deneme ${n}`, likes: n * 100 }))
   let $index = 0
   let $log = "—"
-  return <div sx={{ flex: "col", gap: 2, align: "center" }}>
+  return <div sx={{ flex: ["col", "center"], gap: 2 }}>
     <div style={{ width: "min(22rem, 100%)", borderRadius: "1.25rem", overflow: "hidden" }}>
       {/* bind:index: the reel in view; onLike / onComment / onShare / onFollow: your handlers. more={false}: no ⋯ button.
           music={false}: no music line. remember={false}: the unmute choice is not kept between visits. */}

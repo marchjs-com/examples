@@ -1,4 +1,4 @@
-import { Video360 } from "march/video"
+import { Video360 } from "march/components/video/video-360"
 
 // PanoramaTour: a 360° picture you look around in: drag, wheel or pinch to zoom, arrow keys and + / −, Home resets.
 // It turns slowly by itself until the first touch; the compass shows where forward is.

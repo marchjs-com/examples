@@ -15,7 +15,7 @@ const TITLES: VideoTitle[] = [
 // "top10" variant with a rank; motion="lift" lifts instead of growing.
 // Use this pattern for a ranked row.
 export function TopTen() {
-  return <div sx={{ flex: ["row", "start"], gap: 4, p: 4, wrap: true }}>
+  return <div sx={{ flex: ["row", "wrap"], gap: 4, p: 4 }}>
     {TITLES.slice(0, 4).map((t, i) => <div style={{ width: "11rem" }}><TitleCard title={t} variant="top10" rank={i + 1} motion="lift" /></div>)}
   </div>
 }

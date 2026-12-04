@@ -7,7 +7,7 @@ const T: VideoTitle = { id: "k", title: "Kuzey Işığı", image: "/media/cover-
 
 export function TitleCardLab() {
   let $log = "—"
-  return <div sx={{ flex: ["row", "start"], gap: 4, p: 4, wrap: true }}>
+  return <div sx={{ flex: ["row", "wrap"], gap: 4, p: 4 }}>
     {/* continue: a watched bar; actions / tags: which of them show; labels: every text (watched as a function) */}
     <div class="lab-main" style={{ width: "15rem" }}><TitleCard title={T} variant="continue" actions={["play", "info"]} tags={["rating", "match"]} delay={0}
       onPlay={() => { $log = "oynat" }} onOpenChange={(o) => { $log = o ? "açık" : "kapalı" }} labels={{ play: "Başlat", watched: (p) => `%${p} izlendi` }} /></div>

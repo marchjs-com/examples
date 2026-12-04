@@ -1,4 +1,4 @@
-import { VideoPlayer } from "march/player"
+import { VideoPlayer, type VideoHandle } from "march/player"
 import { BufferingVeil } from "march/video"
 
 // SlowStream: the liquid veil instead of the spinner. It follows the player: it shows only after the player has waited
@@ -7,5 +7,5 @@ import { BufferingVeil } from "march/video"
 // Use this pattern on any player where a stall should feel calm, not broken.
 export function SlowStream() {
   // spinner={false}: turn VideoPlayer's own ring off, the veil replaces it (in the overlay slot, with the handle).
-  return <VideoPlayer src="/media/video.webm" title="Bir gün" muted spinner={false} overlay={(p) => <BufferingVeil player={p} />} />
+  return <VideoPlayer src="/media/video.webm" title="Bir gün" muted spinner={false} overlay={(p: VideoHandle) => <BufferingVeil player={p} />} />
 }

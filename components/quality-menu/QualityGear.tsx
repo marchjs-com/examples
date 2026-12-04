@@ -1,4 +1,4 @@
-import { VideoPlayer } from "march/player"
+import { VideoPlayer, type VideoHandle } from "march/player"
 import { QualityMenu, type QualitySource } from "march/video"
 
 // QualityGear: the quality gear in the player's bar. The sources are listed by height with HD / 4K tags, and "Auto"
@@ -14,5 +14,5 @@ export function QualityGear() {
     { src: "/media/video.webm#480", height: 480, bitrate: 1.2 },
   ]
   // controlsEnd: a slot at the start of the bar's right group; as a function it gets the player handle.
-  return <VideoPlayer src="/media/video.webm" title="Bir gün" muted controlsEnd={(p) => <QualityMenu sources={sources} player={p} />} />
+  return <VideoPlayer src="/media/video.webm" title="Bir gün" muted controlsEnd={(p: VideoHandle) => <QualityMenu sources={sources} player={p} />} />
 }

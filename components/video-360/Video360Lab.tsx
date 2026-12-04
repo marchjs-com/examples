@@ -1,4 +1,4 @@
-import { Video360 } from "march/video"
+import { Video360 } from "march/components/video/video-360"
 
 // Video360Lab: every Video360 prop in one place, so you can see what each one changes and copy the line you need.
 // Props shown below: src / image, poster, yaw / bind:yaw, pitch / bind:pitch, fov / bind:fov, autoRotate, controls,

@@ -23,6 +23,8 @@ test("kendi başlık ve çocuk etiketi", () => {
 test("seçim ve ekleme", async () => {
   const s = renderTest(() => <ProfilePickerLab />)
   await s.click(s.all(".lab-main .m-profile-tile")[0]!)
+  // the picked tile grows and the others fade first (motion engine), then onPick: wait for the animation
+  await new Promise((r) => setTimeout(r, 1200))
   expect(s.get(".lab-log")!.textContent).toBe("seçildi: Ada")
 })
 

@@ -12,7 +12,7 @@ const REELS: Reel[] = [
 export function ReelsFeedLab() {
   let $muted = true
   let $log = "—"
-  return <div sx={{ flex: ["row", "start"], gap: 3, wrap: true }}>
+  return <div sx={{ flex: ["row", "wrap"], gap: 3 }}>
     <div class="lab-main" style={{ width: "18rem" }}>
       {/* labels: every text; reel(reel, i, count) is each reel's spoken name. bind:muted: the feed's one sound switch. */}
       <ReelsFeed items={REELS} height="26rem" bind:muted={$muted} remember={false} onMore={(r) => { $log = `daha: ${r.id}` }}

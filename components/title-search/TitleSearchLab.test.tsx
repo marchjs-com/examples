@@ -14,8 +14,10 @@ import { TitleSearchLab } from "./TitleSearchLab.tsx"
 // - expect(x).toBe(y), toBeTruthy, toBeFalsy…: the assertions, as in Jest or Vitest.
 
 // Proves the query: "kuz" finds two titles; our count text says so.
-test("sorgu iki yapım bulur", () => {
+test("sorgu iki yapım bulur", async () => {
   const s = renderTest(() => <TitleSearchLab />)
+  // typing is debounced: wait for the search to run
+  await new Promise((r) => setTimeout(r, 600))
   expect(s.all(".lab-main .m-tsearch-item").length).toBe(2)
   expect(s.sees("2 sonuç")).toBe(true)
 })

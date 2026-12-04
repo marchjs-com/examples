@@ -16,7 +16,7 @@ const TITLES: VideoTitle[] = [
 // Use this pattern for any browse grid of videos.
 export function BrowseGrid() {
   let $list = new Set<string>()
-  return <div sx={{ grid: 3, gap: 3, p: 4 }}>
+  return <div sx={{ display: "grid", cols: 3, gap: 3, p: 4 }}>
     {/* inList / onAdd: the My List toggle (we keep the set); onPlay / onInfo: the other actions */}
     {TITLES.map((t) => <TitleCard title={t} inList={() => $list.has(t.id)} onAdd={(on) => { const n = new Set($list); on ? n.add(t.id) : n.delete(t.id); $list = n }} />)}
   </div>

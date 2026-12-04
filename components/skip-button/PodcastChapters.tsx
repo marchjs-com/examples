@@ -10,10 +10,10 @@ export function PodcastChapters() {
     {/* - time: the current time as a function (no player). onSkip(range): we jump to range.end ourselves.
         - placement="inline": no absolute positioning, it sits in the flow; look="solid": a filled button.
         - labels: own texts per kind. */}
-    <div sx={{ h: 12 }}>
+    <div style={{ minHeight: "3rem" }}>
       <SkipButton time={() => $t} placement="inline" look="solid" onSkip={(r) => { $t = r.end }}
         ranges={[{ start: 0, end: 20, kind: "recap" }, { start: 40, end: 70, kind: "ad" }]} labels={{ ad: "Reklamı geç" }} />
     </div>
-    <Slider bind:value={$t} min={0} max={120} label="Bölüm zamanı" />
+    <Slider bind:value={$t} min={0} max={120} ariaLabel="Bölüm zamanı" />
   </div>
 }

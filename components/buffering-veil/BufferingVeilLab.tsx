@@ -5,7 +5,7 @@ import { BufferingVeil } from "march/video"
 const Box = (props: { class: string; children?: unknown }) => <div class={props.class} style={{ position: "relative", height: "9rem", borderRadius: ".75rem", overflow: "hidden", background: "center / cover url(/media/dusk.jpg)" }}>{props.children}</div>
 
 export function BufferingVeilLab() {
-  return <div sx={{ grid: 3, gap: 2 }}>
+  return <div sx={{ display: "grid", cols: 3, gap: 2 }}>
     {/* the three drawings; delay={0} so they show at once */}
     <Box class="lab-liquid"><BufferingVeil active delay={0} variant="liquid" label="Sıvı" /></Box>
     <Box class="lab-ring"><BufferingVeil active delay={0} variant="ring" dim={false} /></Box>

@@ -1,4 +1,4 @@
-import { VideoPlayer } from "march/player"
+import { VideoPlayer, type VideoHandle } from "march/player"
 import { StillWatching } from "march/video"
 
 // SleepyViewer: after the video looped three times without a touch, the player asks "Are you still watching?" and
@@ -11,6 +11,6 @@ export function SleepyViewer() {
     // count a loop each time the time jumps back to the start
     onTimeUpdate={(t: number) => { if (t < last - 1) $loops++; last = t }}
     // player: StillWatching pauses it when it opens. open: an accessor. image: a still behind the question.
-    overlay={(p) => <StillWatching player={p} open={() => $loops >= 3} title="Bir gün" image="/media/dusk.jpg"
+    overlay={(p: VideoHandle) => <StillWatching player={p} open={() => $loops >= 3} title="Bir gün" image="/media/dusk.jpg"
       onContinue={() => { $loops = 0; void p.play() }} onExit={() => { $loops = 0 }} />} />
 }

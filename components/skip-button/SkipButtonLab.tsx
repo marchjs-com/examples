@@ -4,7 +4,7 @@ import { SkipButton } from "march/video"
 // Props shown below: player / time, ranges, onSkip, hide, fill, icon, placement, motion, look, labels and class.
 const Row = (props: { title: string; children?: unknown }) => <div sx={{ flex: "col", gap: 1 }}>
   <span sx={{ text: "xs", color: "muted" }}>{props.title}</span>
-  <div sx={{ h: 12 }}>{props.children}</div>
+  <div style={{ minHeight: "3rem" }}>{props.children}</div>
 </div>
 
 export function SkipButtonLab() {
