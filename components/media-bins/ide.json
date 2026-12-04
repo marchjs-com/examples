@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Klasör ağacı, akıllı koleksiyonlar, yazım hatasını affeden arama, renk etiketleri, alt klipler ve zaman çizelgesine sürükleme.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MoodBoard.tsx",
+			"src": "examples://components/media-bins/MoodBoard.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ArchiveShelf.tsx",
+			"src": "examples://components/media-bins/ArchiveShelf.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MediaBinsLab.tsx",
+			"src": "examples://components/media-bins/MediaBinsLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "MediaBinsLab.test.tsx",
+			"src": "examples://components/media-bins/MediaBinsLab.test.tsx"
+		}
+	]
+}

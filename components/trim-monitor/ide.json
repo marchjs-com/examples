@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kesmenin iki yanı yan yana: zaman kodu ve fark, ripple ve roll düğmeleri, [ ] \\ tuşları.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "FlipBookCut.tsx",
+			"src": "examples://components/trim-monitor/FlipBookCut.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DialogueTrim.tsx",
+			"src": "examples://components/trim-monitor/DialogueTrim.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TrimMonitorLab.tsx",
+			"src": "examples://components/trim-monitor/TrimMonitorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TrimMonitorLab.test.tsx",
+			"src": "examples://components/trim-monitor/TrimMonitorLab.test.tsx"
+		}
+	]
+}

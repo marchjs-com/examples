@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "SMPTE zaman kodu, giriş / çıkış işaretleri, J-K-L ve shuttle, güvenli alan kılavuzları, ekle ve üzerine yaz.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "BellHunt.tsx",
+			"src": "examples://components/video-monitor/BellHunt.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LoggingStation.tsx",
+			"src": "examples://components/video-monitor/LoggingStation.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoMonitorLab.tsx",
+			"src": "examples://components/video-monitor/VideoMonitorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "VideoMonitorLab.test.tsx",
+			"src": "examples://components/video-monitor/VideoMonitorLab.test.tsx"
+		}
+	]
+}

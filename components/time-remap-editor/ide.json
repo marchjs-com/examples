@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Hız grafiğinde sürüklenen bölümler, rampalar, mermi zamanı, kare dondurma, ters oynatma ve kare harmanlama.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SlowMoMoment.tsx",
+			"src": "examples://components/time-remap-editor/SlowMoMoment.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SportsReplay.tsx",
+			"src": "examples://components/time-remap-editor/SportsReplay.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimeRemapEditorLab.tsx",
+			"src": "examples://components/time-remap-editor/TimeRemapEditorLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TimeRemapEditorLab.test.tsx",
+			"src": "examples://components/time-remap-editor/TimeRemapEditorLab.test.tsx"
+		}
+	]
+}
