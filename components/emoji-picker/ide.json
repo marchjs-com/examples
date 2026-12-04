@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Tam emoji klavyesi: Türkçe ve İngilizce arama, kategoriler, ten rengi, son kullanılanlar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "TodayEmoji.tsx",
+			"src": "examples://components/emoji-picker/TodayEmoji.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ChatReactions.tsx",
+			"src": "examples://components/emoji-picker/ChatReactions.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EmojiPickerLab.tsx",
+			"src": "examples://components/emoji-picker/EmojiPickerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EmojiPickerLab.test.tsx",
+			"src": "examples://components/emoji-picker/EmojiPickerLab.test.tsx"
+		}
+	]
+}

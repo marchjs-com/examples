@@ -1,7 +1,9 @@
 // DrawerLab: the full-featured Drawer example; it uses every prop at least once.
 //
 // Props shown here: open, onClose, side, size, modal, dragToClose, snapPoints, snap, onSnap, handle, handleLabel,
-// closeButton, motion, title (`target` is described in the docs; the default, the nearest scope, is used here).
+// closeButton, motion, title, peek (the smallest snap point is a peek: the page stays usable under the sheet there) and
+// haptic (a short vibration when a drag settles at another snap point) (`target` is described in the docs; the
+// default, the nearest scope, is used here).
 // Use it as a reference when you need one specific option: find the prop below, copy the line.
 // DrawerLab.test.tsx (next to this file) checks this example; it runs in MarchIDE's Tests tab when you save.
 import { Drawer, Button, Segmented, Toggle, ListRow, Badge } from "march/ui"
@@ -30,6 +32,8 @@ export function DrawerLab(props: { startOpen?: boolean }) {
   let $snaps = true
   let $snap = 0
   let $drag = true
+  // peek: the smallest snap point leaves the page usable (only with snap points)
+  let $peek = false
   return <div sx={{ flex: "col", gap: 3 }}>
     <div sx={{ flex: ["row", "center", "wrap"], gap: 2 }}>
       <Button variant="primary" on:click={() => $open = true}>Çekmeceyi aç</Button>
@@ -46,11 +50,12 @@ export function DrawerLab(props: { startOpen?: boolean }) {
       <Toggle label="Durma noktaları" bind:value={$snaps} />
       <Toggle label="Modal" bind:value={$modal} />
       <Toggle label="Sürükleyip kapat" bind:value={$drag} />
+      <Toggle label="Göz atma" bind:value={$peek} disabled={!$snaps} />
     </div>
     {() => {
       // side, modal and snapPoints are read when the drawer opens, so the drawer is rebuilt whenever one of these signals changes
       // (this function re-runs, and it re-reads them). open / snap are passed as signals and stay live.
-      const side = $side, size = $size, modal = $modal, snaps = $snaps, drag = $drag
+      const side = $side, size = $size, modal = $modal, snaps = $snaps, drag = $drag, peek = $peek
       // The Drawer:
       //   open + onClose: shown while open is true; onClose runs on Escape, the scrim, the close button or a drag past the edge,
       //     and we set $open to false there.
@@ -58,13 +63,17 @@ export function DrawerLab(props: { startOpen?: boolean }) {
       //   modal: true adds a scrim, a focus trap and locks the page; false leaves the page usable.
       //   dragToClose: drag toward the edge to close it.
       //   snapPoints: resting heights as fractions of the viewport (0.35 and 0.8 here); snap / onSnap: the current index, kept
-      //     in $snap, so the drawer and the button agree. The grab handle steps through the points with Enter or Space.
+      //     in $snap, so the drawer and the button agree. The grab handle steps through the points with Enter or Space,
+      //     and the arrow keys grow (the arrow pointing away from the edge) or shrink it; Home / End jump to the ends.
+      //   peek: with snap points, the smallest one is a "peek": the sheet is non-modal there and the page stays usable;
+      //     growing it dims the page, and a press on the dimmed page brings it back to the peek.
+      //   haptic: "selection" vibrates briefly (on phones that can) when a drag settles at another snap point.
       //   handle / handleLabel: the grab handle and its accessible name; closeButton: the x in the head.
       //   motion: an object sets your own timing ({ duration } in ms); false makes it appear at once. The engine honours
       //     reduced motion, so the panel appears at once for people who ask for that.
       //   title: the heading, which also names the dialog; class: a class on the drawer.
       return <Drawer open={$open} onClose={() => $open = false} side={side} size={size} modal={modal} dragToClose={drag}
-        snapPoints={snaps ? [0.35, 0.8] : undefined} snap={() => $snap} onSnap={(i: number) => $snap = i}
+        snapPoints={snaps ? [0.35, 0.8] : undefined} snap={() => $snap} onSnap={(i: number) => $snap = i} peek={peek} haptic="selection"
         handle handleLabel="Çekmeceyi sürükle" closeButton motion={{ duration: 200 }} title="Duyurular" class="lab-drawer">
         {NEWS.map((n) => <ListRow lead={n.icon} title={n.title} sub={n.sub} trail={n.tag ? <Badge tone="success">{n.tag}</Badge> : null} />)}
       </Drawer>

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Excel'den yapıştır, aralık seç, doldur, geri al; şema doğrular.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PlantJournal.tsx",
+      "src": "examples://components/bulk-edit-table/PlantJournal.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PriceListImport.tsx",
+      "src": "examples://components/bulk-edit-table/PriceListImport.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BulkEditTableLab.tsx",
+      "src": "examples://components/bulk-edit-table/BulkEditTableLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BulkEditTableLab.test.tsx",
+      "src": "examples://components/bulk-edit-table/BulkEditTableLab.test.tsx"
+    }
+  ]
+}

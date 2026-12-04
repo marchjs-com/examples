@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bir hareketi parmakla gösteren ipucu: dokun, kaydır, sıkıştır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MagicPhoto.tsx",
+      "src": "examples://components/gesture-hint/MagicPhoto.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InboxSwipe.tsx",
+      "src": "examples://components/gesture-hint/InboxSwipe.tsx"
+    },
+    {
+      "type": "code",
+      "name": "GestureHintLab.tsx",
+      "src": "examples://components/gesture-hint/GestureHintLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "GestureHintLab.test.tsx",
+      "src": "examples://components/gesture-hint/GestureHintLab.test.tsx"
+    }
+  ]
+}

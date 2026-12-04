@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Telefonda tek elle kullanım: uygulama başparmağın altına iner.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "ThumbReach.tsx",
+      "src": "examples://components/one-handed/ThumbReach.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ChatInbox.tsx",
+      "src": "examples://components/one-handed/ChatInbox.tsx"
+    },
+    {
+      "type": "code",
+      "name": "OneHandedLab.tsx",
+      "src": "examples://components/one-handed/OneHandedLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "OneHandedLab.test.tsx",
+      "src": "examples://components/one-handed/OneHandedLab.test.tsx"
+    }
+  ]
+}

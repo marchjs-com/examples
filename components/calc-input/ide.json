@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sayı alanı küçük bir hesap makinesi: 12*3+4 ya da =1,5×4 yaz, sonuç anında görünür; Enter tutar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RecipeScaler.tsx",
+			"src": "examples://components/calc-input/RecipeScaler.tsx"
+		},
+		{
+			"type": "code",
+			"name": "InvoiceLine.tsx",
+			"src": "examples://components/calc-input/InvoiceLine.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CalcInputLab.tsx",
+			"src": "examples://components/calc-input/CalcInputLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CalcInputLab.test.tsx",
+			"src": "examples://components/calc-input/CalcInputLab.test.tsx"
+		}
+	]
+}

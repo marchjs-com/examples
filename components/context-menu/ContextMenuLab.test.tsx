@@ -31,3 +31,17 @@ test("when false döndürünce menü açılmaz", async () => {
   expect(s.sees("Hedefi yaz")).toBe(false)
   expect(s.get(".lab-area")).toBeTruthy()
 })
+
+// longPress: a touch press held for 400 ms opens the menu at the finger, and preview lifts a copy of the held button
+// (.m-ctxmenu-lifted) out of the dimmed page. The long press is wired when its part has loaded (the host then carries
+// data-m-hold), so the test waits for that first, then sends a touch pointerdown and waits for the menu.
+test("dokunarak basılı tutmak menüyü açar ve düğmeyi kaldırır", async () => {
+  const s = renderTest(() => <ContextMenuLab />)
+  await s.wait(() => s.get(".lab-area[data-m-hold]"))
+  const press = new Event("pointerdown", { bubbles: true, cancelable: true })
+  Object.assign(press, { pointerType: "touch", pointerId: 1, button: 0, clientX: 5, clientY: 5 })
+  s.get(".lab-on")?.dispatchEvent(press)
+  await s.wait(() => s.sees("Hedefi yaz"), { timeout: 2000 })
+  expect(s.sees("Hedefi yaz")).toBe(true)
+  expect(!!document.querySelector(".m-ctxmenu-lifted")).toBe(true)
+})
