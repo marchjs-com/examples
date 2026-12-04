@@ -35,7 +35,7 @@ export function NotificationCenterLab() {
     <NotificationCenter class="lab-bell" bind:items={$items} bind:open={$open} defaultOpen={false} onOpenChange={(o: boolean) => log(`open:${o}`)}
       filters={["all", "unread", "mentions", { id: "stars", label: "Rozetler", kinds: ["star"] }]} bind:filter={$filter} onFilterChange={(f: string) => log(`filter:${f}`)}
       groupBy="day" groupLabel={(b: string) => (b === "today" ? "Bugün olanlar" : b)} stack kinds={{ star: { label: "Rozetler", icon: star, color: "brand-gold" } }}
-      tools={["read", "archive", "snooze"]} swipe snoozeFor={60_000} onOpen={(n: { id: number }) => log(`item:${n.id}`)} closeOnOpen={false}
+      tools={["read", "archive", "snooze"]} swipe snoozeFor={60_000} onOpen={(n: NotificationItem) => log(`item:${n.id}`)} closeOnOpen={false}
       onRead={() => log("read")} onReadAll={() => log("readAll")} onArchive={() => log("archive")} onMute={() => log("mute")} onSnooze={() => log("snooze")}
       onAction={() => log("action")} loadMore={() => []} hasMore loading={false}
       bind:preferences={$prefs} onPreferencesChange={() => log("prefs")} channels={["inApp", "push"]} quietHours
