@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Çevrim içi kursun dersleri: tamamlandı işaretleri, ana iliştirilen notlar ve videoyla ilerleyen döküm.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "FirstCourse.tsx",
+			"src": "examples://components/course-player/FirstCourse.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StudyNotes.tsx",
+			"src": "examples://components/course-player/StudyNotes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CoursePlayerLab.tsx",
+			"src": "examples://components/course-player/CoursePlayerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CoursePlayerLab.test.tsx",
+			"src": "examples://components/course-player/CoursePlayerLab.test.tsx"
+		}
+	]
+}

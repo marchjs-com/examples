@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "7+, 13+, 18+ ya da PG-13: tona göre renk, içerik uyarıları ve ebeveyn kilidi işareti.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "RatingsShelf.tsx",
+			"src": "examples://components/age-badge/RatingsShelf.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ParentalLock.tsx",
+			"src": "examples://components/age-badge/ParentalLock.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AgeBadgeLab.tsx",
+			"src": "examples://components/age-badge/AgeBadgeLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "AgeBadgeLab.test.tsx",
+			"src": "examples://components/age-badge/AgeBadgeLab.test.tsx"
+		}
+	]
+}

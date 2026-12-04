@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Giriş, özet ya da jenerik aralığındayken görünen hap; kalan süreyi doldurur, basınca aralığın sonuna atlar.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SkipTheIntro.tsx",
+			"src": "examples://components/skip-button/SkipTheIntro.tsx"
+		},
+		{
+			"type": "code",
+			"name": "PodcastChapters.tsx",
+			"src": "examples://components/skip-button/PodcastChapters.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SkipButtonLab.tsx",
+			"src": "examples://components/skip-button/SkipButtonLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SkipButtonLab.test.tsx",
+			"src": "examples://components/skip-button/SkipButtonLab.test.tsx"
+		}
+	]
+}

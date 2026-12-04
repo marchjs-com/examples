@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Sezon seçici ve bölüm satırları: küçük görsel, süre, özet, izlenen çizgi, tamamlandı işareti.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "SeriesEpisodes.tsx",
+			"src": "examples://components/episode-list/SeriesEpisodes.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CourseOutline.tsx",
+			"src": "examples://components/episode-list/CourseOutline.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EpisodeListLab.tsx",
+			"src": "examples://components/episode-list/EpisodeListLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "EpisodeListLab.test.tsx",
+			"src": "examples://components/episode-list/EpisodeListLab.test.tsx"
+		}
+	]
+}

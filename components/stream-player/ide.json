@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Yayın hizmeti oynatıcısı: girişi atla, jenerikte sıradaki bölüm, hâlâ izliyor musun, kaldığın yerden, bölümler ve ses / altyazı panelleri.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "MiniSeries.tsx",
+			"src": "examples://components/stream-player/MiniSeries.tsx"
+		},
+		{
+			"type": "code",
+			"name": "WatchHistory.tsx",
+			"src": "examples://components/stream-player/WatchHistory.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StreamPlayerLab.tsx",
+			"src": "examples://components/stream-player/StreamPlayerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "StreamPlayerLab.test.tsx",
+			"src": "examples://components/stream-player/StreamPlayerLab.test.tsx"
+		}
+	]
+}

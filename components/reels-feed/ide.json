@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Dikey kısa videolar: ekran başına bir video, dokun duraklat, çift dokun beğen, tek ses açma.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "ShortClips.tsx",
+			"src": "examples://components/reels-feed/ShortClips.tsx"
+		},
+		{
+			"type": "code",
+			"name": "CreatorStudio.tsx",
+			"src": "examples://components/reels-feed/CreatorStudio.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ReelsFeedLab.tsx",
+			"src": "examples://components/reels-feed/ReelsFeedLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "ReelsFeedLab.test.tsx",
+			"src": "examples://components/reels-feed/ReelsFeedLab.test.tsx"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Başlıklı kart sırası: tam görünüm sayfalama, sonrakinin ucu, sayfa çizgileri, Tümünü keşfet.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "HomeRows.tsx",
+			"src": "examples://components/title-row/HomeRows.tsx"
+		},
+		{
+			"type": "code",
+			"name": "LazyRow.tsx",
+			"src": "examples://components/title-row/LazyRow.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TitleRowLab.tsx",
+			"src": "examples://components/title-row/TitleRowLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TitleRowLab.test.tsx",
+			"src": "examples://components/title-row/TitleRowLab.test.tsx"
+		}
+	]
+}

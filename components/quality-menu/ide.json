@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Kaynaklar (HD / 4K) ve ağa göre seçen Otomatik; seçim zamanı ve oynatma durumunu korur.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "QualityGear.tsx",
+			"src": "examples://components/quality-menu/QualityGear.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DataSaver.tsx",
+			"src": "examples://components/quality-menu/DataSaver.tsx"
+		},
+		{
+			"type": "code",
+			"name": "QualityMenuLab.tsx",
+			"src": "examples://components/quality-menu/QualityMenuLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "QualityMenuLab.test.tsx",
+			"src": "examples://components/quality-menu/QualityMenuLab.test.tsx"
+		}
+	]
+}

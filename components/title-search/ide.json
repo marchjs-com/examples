@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "Katalog araması: Türkçe katlamalı bulanık sıralama, tür çipleri, yerine kayan sonuç kartları.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "CatalogSearch.tsx",
+			"src": "examples://components/title-search/CatalogSearch.tsx"
+		},
+		{
+			"type": "code",
+			"name": "RemoteSearch.tsx",
+			"src": "examples://components/title-search/RemoteSearch.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TitleSearchLab.tsx",
+			"src": "examples://components/title-search/TitleSearchLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "TitleSearchLab.test.tsx",
+			"src": "examples://components/title-search/TitleSearchLab.test.tsx"
+		}
+	]
+}
