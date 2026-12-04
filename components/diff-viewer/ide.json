@@ -1,0 +1,26 @@
+{
+	"layout": "component",
+	"description": "İki metin ya da JSON arasındaki fark: yan yana, kelime vurgusu, katlama, değişiklik değişiklik inceleme.",
+	"sources": [
+		{
+			"type": "code",
+			"name": "PoemDraft.tsx",
+			"src": "examples://components/diff-viewer/PoemDraft.tsx"
+		},
+		{
+			"type": "code",
+			"name": "SettingsReview.tsx",
+			"src": "examples://components/diff-viewer/SettingsReview.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DiffViewerLab.tsx",
+			"src": "examples://components/diff-viewer/DiffViewerLab.tsx"
+		},
+		{
+			"type": "code",
+			"name": "DiffViewerLab.test.tsx",
+			"src": "examples://components/diff-viewer/DiffViewerLab.test.tsx"
+		}
+	]
+}
