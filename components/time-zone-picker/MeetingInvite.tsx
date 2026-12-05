@@ -32,7 +32,7 @@ export function MeetingInvite() {
       </Field>
       {g ? <span sx={{ text: "sm" }}>
         {`Orada: ${local(g)} `}
-        {hour(g) < 9 || hour(g) >= 18 ? <Badge color="warning">mesai dışı</Badge> : <Badge color="success">mesai içinde</Badge>}
+        {hour(g) < 9 || hour(g) >= 18 ? <Badge tone="warn">mesai dışı</Badge> : <Badge tone="success">mesai içinde</Badge>}
       </span> : null}
     </div>)}
   </Card>

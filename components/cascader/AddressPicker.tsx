@@ -13,7 +13,7 @@
 import { Cascader } from "march/entry"
 import { Field, Button } from "march/ui"
 
-type Place = { value: string; label: string; isLeaf?: boolean; children?: Place[] }
+type Place = { value: string; label: string; isLeaf?: boolean; children?: readonly Place[] | null }
 
 const PLACES: Place[] = [
   { value: "tr", label: "Türkiye", children: [
@@ -30,7 +30,7 @@ export function AddressPicker() {
   let $sent = false
   let calls = 0
   // A pretend server: 700 ms, every third call fails. In your app this is a fetch; the component only needs a promise.
-  const load = (node: Place): Promise<Place[]> => new Promise((ok, fail) => setTimeout(() => {
+  const load = (node: { value: string }): Promise<Place[]> => new Promise((ok, fail) => setTimeout(() => {
     if (++calls % 3 === 0) fail(new Error("Ağ hatası"))
     else ok((DISTRICTS[node.value] ?? []).map((label) => ({ value: label.toLocaleLowerCase("tr"), label, isLeaf: true })))
   }, 700))

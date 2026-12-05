@@ -28,8 +28,10 @@ test("sıfırlama varsayılanı yazar ve geri al sunar", async () => {
   await s.flush()
   expect(s.sees("Yakınlaştırma: 100")).toBe(true)
   expect(s.sees("sıfırlandı: 150 → 100")).toBe(true)
-  expect(s.sees("Yakınlaştırma varsayılana döndü")).toBe(true)
-  await s.click("Geri al")
+  // the Undo toast lives in the page's toast layer (a portal outside the Lab), so we read the whole document
+  await s.wait(() => (document.body.textContent ?? "").includes("Yakınlaştırma varsayılana döndü"))
+  const undo = [...document.querySelectorAll("button")].find((b) => b.textContent?.trim() === "Geri al")
+  undo?.click()
   await s.flush()
   expect(s.sees("Yakınlaştırma: 150")).toBe(true)
   s.dispose()

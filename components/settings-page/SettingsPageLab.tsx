@@ -5,10 +5,11 @@
 // Use it as a reference when you need one specific option: find the prop below, copy the line.
 // SettingsPageLab.test.tsx (next to this file) checks this example; it runs in MarchIDE's Tests tab when you save.
 import { Button } from "march/ui"
-import { SettingsPage, type SettingsPageApi } from "march/settings"
+import { SettingsPage, type SettingsPageApi, type SettingsSection } from "march/settings"
 import { animate } from "march/motion"
 
-const SECTIONS = [
+// typed as SettingsSection[] so each row's `kind` keeps its literal type ("toggle", "choice"…)
+const SECTIONS: SettingsSection[] = [
   { id: "editor", title: "Düzenleyici", icon: "lucide:code", description: "Kod yazarken", rows: [
     { key: "tabSize", label: "Sekme genişliği", kind: "choice", options: [{ value: 2, label: "2" }, { value: 4, label: "4" }, { value: 8, label: "8" }], default: 2, keywords: "girinti indent" },
     { key: "wordWrap", label: "Satır kaydır", description: "Uzun satırlar pencereye sığar", default: false },

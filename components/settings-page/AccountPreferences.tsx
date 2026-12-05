@@ -13,11 +13,12 @@
 // - `hidden(values)` hides a sub-setting while its switch is off (the digest hour without the digest).
 // When to use it: the settings page of a product; pair it with UnsavedChangesBar when changes are saved on purpose.
 import { Button, Swatch } from "march/ui"
-import { SettingsPage, UnsavedChangesBar, type SettingsPageApi } from "march/settings"
+import { SettingsPage, UnsavedChangesBar, type SettingsPageApi, type SettingsSection } from "march/settings"
 
 const ACCENTS = ["brand-orange", "brand-blue", "brand-green", "brand-purple"]
 
-const SECTIONS = [
+// typed as SettingsSection[] so each row's `kind` keeps its literal type ("toggle", "choice"…)
+const SECTIONS: SettingsSection[] = [
   { id: "look", title: "Görünüm", icon: "lucide:palette", description: "Uygulama bu cihazda nasıl görünsün", rows: [
     { key: "theme", label: "Tema", kind: "choice", keywords: "karanlık gece koyu", default: "system",
       options: [{ value: "light", label: "Açık" }, { value: "dark", label: "Koyu" }, { value: "system", label: "Sistem" }] },

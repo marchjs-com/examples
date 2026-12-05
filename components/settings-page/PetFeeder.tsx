@@ -10,9 +10,10 @@
 // - Each row whose value differs from its default gets a small ↺ reset button (FieldReset) on its own.
 // - The search above filters rows across sections and marks the words; the nav on the side follows the scroll.
 // When to use it: any device, app or profile settings screen; give it data, not markup.
-import { SettingsPage } from "march/settings"
+import { SettingsPage, type SettingsSection } from "march/settings"
 
-const SECTIONS = [
+// typed as SettingsSection[] so each row's `kind` keeps its literal type ("toggle", "choice"…)
+const SECTIONS: SettingsSection[] = [
   { id: "food", title: "Mama", icon: "lucide:bone", rows: [
     { key: "portion", label: "Öğün başına porsiyon", kind: "number", min: 10, max: 120, step: 5, unit: "g", default: 40 },
     { key: "meals", label: "Günde kaç öğün", kind: "choice", options: [{ value: 2, label: "2" }, { value: 3, label: "3" }, { value: 4, label: "4" }], default: 3 },

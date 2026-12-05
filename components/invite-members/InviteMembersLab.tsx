@@ -9,7 +9,7 @@ import { Button } from "march/ui"
 import { InviteMembers } from "march/account"
 import { animate } from "march/motion"
 
-type Pending = { id: string; email: string; role?: string; sentAt: number }
+type Pending = { id: string; email: string; role?: string; sentAt: Date | number | string }
 type Request = { emails: string[]; role: string; message: string }
 
 // A fixed "now": the "3 days ago" texts never depend on the machine's clock (and the tests stay stable).

@@ -34,7 +34,7 @@ export function ShiftPlanner() {
         isDisabled={(w: string) => PAYROLLED.has(w)} now={() => new Date(2026, 5, 10)}
         labels={{ field: (n: number, range: string) => `${n}. hafta (${range})` }} />
     </Field>
-    {() => ($week && PAYROLLED.has($week) ? <Badge color="warning">Bordrosu kesildi</Badge> : null)}
+    {() => ($week && PAYROLLED.has($week) ? <Badge tone="warn">Bordrosu kesildi</Badge> : null)}
     <div sx={{ flex: "col", gap: 1, text: "sm" }} role="status">
       {() => rota().map((r) => <div sx={{ flex: "row", gap: 2 }} style={{ justifyContent: "space-between" }}>
         <span>{r.day}</span><span>{`Açılış: ${r.open} · Kapanış: ${r.close}`}</span>
