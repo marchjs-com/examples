@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Eylemlerini etiketleriyle yukarı, yana ya da bir yay üstünde açan yüzen eylem düğmesi: sırayla gelen hareket, karartılmış arka plan, köşeye iğneleme, menü klavyesi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PaintPalette.tsx",
+      "src": "examples://components/speed-dial/PaintPalette.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MailCompose.tsx",
+      "src": "examples://components/speed-dial/MailCompose.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SpeedDialLab.tsx",
+      "src": "examples://components/speed-dial/SpeedDialLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SpeedDialLab.test.tsx",
+      "src": "examples://components/speed-dial/SpeedDialLab.test.tsx"
+    }
+  ]
+}

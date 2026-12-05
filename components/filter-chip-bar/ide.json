@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Sayıları ve ikonlarıyla filtre çipleri: tek ya da çoklu seçim, tümünü temizle, kaldırılabilen uygulanmış filtreler, kaydırma, alt satır ya da +N menüsü.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CafeMenu.tsx",
+      "src": "examples://components/filter-chip-bar/CafeMenu.tsx"
+    },
+    {
+      "type": "code",
+      "name": "IssueFilters.tsx",
+      "src": "examples://components/filter-chip-bar/IssueFilters.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FilterChipBarLab.tsx",
+      "src": "examples://components/filter-chip-bar/FilterChipBarLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FilterChipBarLab.test.tsx",
+      "src": "examples://components/filter-chip-bar/FilterChipBarLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Tablonun dışa aktarma penceresi: CSV, TSV, JSON ya da Excel; hangi sütunlar hangi sırayla (sürükle ya da klavye), tüm / süzülen / seçilen satırlar, dosya adı, ayraç ve ondalık işareti, dosyanın canlı önizlemesi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PlaylistExport.tsx",
+      "src": "examples://components/export-dialog/PlaylistExport.tsx"
+    },
+    {
+      "type": "code",
+      "name": "OrderReportExport.tsx",
+      "src": "examples://components/export-dialog/OrderReportExport.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ExportDialogLab.tsx",
+      "src": "examples://components/export-dialog/ExportDialogLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ExportDialogLab.test.tsx",
+      "src": "examples://components/export-dialog/ExportDialogLab.test.tsx"
+    }
+  ]
+}

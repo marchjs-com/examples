@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Arama sayfasının sonuçları: sorgudaki kelimeler işaretli, \"Bunu mu demek istediniz\", tür sekmeleri, kayıtlı aramalar, yükleniyor iskeleti, boş durum ve daha fazla yükle.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "RecipeFinder.tsx",
+      "src": "examples://components/search-results/RecipeFinder.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HelpCenterSearch.tsx",
+      "src": "examples://components/search-results/HelpCenterSearch.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SearchResultsLab.tsx",
+      "src": "examples://components/search-results/SearchResultsLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SearchResultsLab.test.tsx",
+      "src": "examples://components/search-results/SearchResultsLab.test.tsx"
+    }
+  ]
+}

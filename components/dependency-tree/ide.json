@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bir paketin ya da işin bağımlılıkları kılavuz çizgili ağaçta: sürüm, durum, tekrarlar ve döngüler işaretli, süzgeç ve kökten gelen yol.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "RecipeParts.tsx",
+      "src": "examples://components/dependency-tree/RecipeParts.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AuditReport.tsx",
+      "src": "examples://components/dependency-tree/AuditReport.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DependencyTreeLab.tsx",
+      "src": "examples://components/dependency-tree/DependencyTreeLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DependencyTreeLab.test.tsx",
+      "src": "examples://components/dependency-tree/DependencyTreeLab.test.tsx"
+    }
+  ]
+}

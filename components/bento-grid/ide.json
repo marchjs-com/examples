@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Farklı boyutlarda (1×1, 2×1, 2×2…) karoların sıkıca yerleştiği ızgara: görününce sırayla gelir, üzerine gelince kalkar; düzenleme kipinde karolar sürükleyerek ya da klavyeyle taşınır ve boyutlandırılır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MoodBoard.tsx",
+      "src": "examples://components/bento-grid/MoodBoard.tsx"
+    },
+    {
+      "type": "code",
+      "name": "StoreDashboard.tsx",
+      "src": "examples://components/bento-grid/StoreDashboard.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BentoGridLab.tsx",
+      "src": "examples://components/bento-grid/BentoGridLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BentoGridLab.test.tsx",
+      "src": "examples://components/bento-grid/BentoGridLab.test.tsx"
+    }
+  ]
+}
