@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Klasik besin etiketi, ön yüz trafik ışıkları ya da dolan çubuklar; porsiyon ya da 100 g başına, AB referans alımı ya da ABD günlük değeri.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "SnackDuel.tsx",
+      "src": "examples://components/nutrition-label/SnackDuel.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CafeMenuDish.tsx",
+      "src": "examples://components/nutrition-label/CafeMenuDish.tsx"
+    },
+    {
+      "type": "code",
+      "name": "NutritionLabelLab.tsx",
+      "src": "examples://components/nutrition-label/NutritionLabelLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "NutritionLabelLab.test.tsx",
+      "src": "examples://components/nutrition-label/NutritionLabelLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Ortak hesabı bölüştürür: bahşiş, kişiler, eşit ya da paya göre; paylar kuruşu kuruşuna toplamı tutar, yukarı yuvarlama farkı gösterilir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PizzaNight.tsx",
+      "src": "examples://components/bill-splitter/PizzaNight.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FamilyDinnerSplit.tsx",
+      "src": "examples://components/bill-splitter/FamilyDinnerSplit.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BillSplitterLab.tsx",
+      "src": "examples://components/bill-splitter/BillSplitterLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BillSplitterLab.test.tsx",
+      "src": "examples://components/bill-splitter/BillSplitterLab.test.tsx"
+    }
+  ]
+}

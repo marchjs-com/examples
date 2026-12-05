@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Tutar, yıllık oran, vade ve geri ödeme yönteminden aylık taksit, toplam geri ödeme ve faiz; yıllara göre anapara ve faiz grafiği. Planlama içindir, tavsiye vermez.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "BikeLoanSketch.tsx",
+      "src": "examples://components/loan-calculator/BikeLoanSketch.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HousingLoanPage.tsx",
+      "src": "examples://components/loan-calculator/HousingLoanPage.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LoanCalculatorLab.tsx",
+      "src": "examples://components/loan-calculator/LoanCalculatorLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LoanCalculatorLab.test.tsx",
+      "src": "examples://components/loan-calculator/LoanCalculatorLab.test.tsx"
+    }
+  ]
+}

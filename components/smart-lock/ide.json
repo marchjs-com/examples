@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Açmak için basılı tutulan kilit: kilitle düğmesi, otomatik kilit geri sayımı, meşgul ve sıkıştı durumları, pil ve son olay.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "TreehouseLock.tsx",
+      "src": "examples://components/smart-lock/TreehouseLock.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HomeDoorsPanel.tsx",
+      "src": "examples://components/smart-lock/HomeDoorsPanel.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SmartLockLab.tsx",
+      "src": "examples://components/smart-lock/SmartLockLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SmartLockLab.test.tsx",
+      "src": "examples://components/smart-lock/SmartLockLab.test.tsx"
+    }
+  ]
+}

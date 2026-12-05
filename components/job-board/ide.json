@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Açık pozisyonlar: arama, sayılı ekip / tür / çalışma yeri süzgeçleri, yeni rozeti, başvur ve ayrıntı düğmeleri; süzgeç değişince kartlar kayar.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CampVolunteerBoard.tsx",
+      "src": "examples://components/job-board/CampVolunteerBoard.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CareersPage.tsx",
+      "src": "examples://components/job-board/CareersPage.tsx"
+    },
+    {
+      "type": "code",
+      "name": "JobBoardLab.tsx",
+      "src": "examples://components/job-board/JobBoardLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "JobBoardLab.test.tsx",
+      "src": "examples://components/job-board/JobBoardLab.test.tsx"
+    }
+  ]
+}

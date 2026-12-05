@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Logolar ve dosyaları, kopyalanan renk kodları, yazı tipleri, kısa ve uzun tanıtım metni, bilgiler, fotoğraflar ve basın iletişimi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "LemonadeStandKit.tsx",
+      "src": "examples://components/press-kit/LemonadeStandKit.tsx"
+    },
+    {
+      "type": "code",
+      "name": "StartupPressPage.tsx",
+      "src": "examples://components/press-kit/StartupPressPage.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PressKitLab.tsx",
+      "src": "examples://components/press-kit/PressKitLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PressKitLab.test.tsx",
+      "src": "examples://components/press-kit/PressKitLab.test.tsx"
+    }
+  ]
+}

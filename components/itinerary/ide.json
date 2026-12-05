@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Gün gün gezi: duraklar zaman çizelgesinde tür ikonlarıyla, yer düğmeleri, notlar ve sonraki durağa yol; şimdi verilince biten duraklar solar, süren durak atar.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "TreasureHunt.tsx",
+      "src": "examples://components/itinerary/TreasureHunt.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CappadociaTrip.tsx",
+      "src": "examples://components/itinerary/CappadociaTrip.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ItineraryLab.tsx",
+      "src": "examples://components/itinerary/ItineraryLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ItineraryLab.test.tsx",
+      "src": "examples://components/itinerary/ItineraryLab.test.tsx"
+    }
+  ]
+}

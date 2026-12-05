@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Aylık gelir ve harcama satırları: kalanı da gösteren halka grafik, sona yaklaşınca uyaran harcama çubuğu, kayarak değişen rakamlar.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PocketMoney.tsx",
+      "src": "examples://components/budget-planner/PocketMoney.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HouseholdBudget.tsx",
+      "src": "examples://components/budget-planner/HouseholdBudget.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BudgetPlannerLab.tsx",
+      "src": "examples://components/budget-planner/BudgetPlannerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BudgetPlannerLab.test.tsx",
+      "src": "examples://components/budget-planner/BudgetPlannerLab.test.tsx"
+    }
+  ]
+}

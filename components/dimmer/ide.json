@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Parlaklıkla yükselen dolgulu uzun hap: sürükle ya da ok tuşları, basınca aç / kapa, renk sıcaklığına göre ışıltı.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MoodLamp.tsx",
+      "src": "examples://components/dimmer/MoodLamp.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LivingRoomLights.tsx",
+      "src": "examples://components/dimmer/LivingRoomLights.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DimmerLab.tsx",
+      "src": "examples://components/dimmer/DimmerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DimmerLab.test.tsx",
+      "src": "examples://components/dimmer/DimmerLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Porsiyona göre ölçeklenen malzemeler (½, ¾ gibi), metrik ya da İngiliz birimler, işaretlenen malzemeler, zamanlayıcılı adımlar ve pişirirken ekranı açık tutma.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PancakeParty.tsx",
+      "src": "examples://components/recipe-card/PancakeParty.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SoupNightRecipe.tsx",
+      "src": "examples://components/recipe-card/SoupNightRecipe.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RecipeCardLab.tsx",
+      "src": "examples://components/recipe-card/RecipeCardLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RecipeCardLab.test.tsx",
+      "src": "examples://components/recipe-card/RecipeCardLab.test.tsx"
+    }
+  ]
+}

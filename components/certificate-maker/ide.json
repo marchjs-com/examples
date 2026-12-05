@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Ad listesinden katılım sertifikaları: klasik, modern ya da sade tasarım, imzacılar, mühür; her ada yatay bir sayfa, isteğe bağlı doğrulama QR kodu.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "LittleChefDiplomas.tsx",
+      "src": "examples://components/certificate-maker/LittleChefDiplomas.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WorkshopCertificates.tsx",
+      "src": "examples://components/certificate-maker/WorkshopCertificates.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CertificateMakerLab.tsx",
+      "src": "examples://components/certificate-maker/CertificateMakerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CertificateMakerLab.test.tsx",
+      "src": "examples://components/certificate-maker/CertificateMakerLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Özgeçmişi yaz, kâğıt üstünde gör: deneyim ve eğitim girdileri, etiket olarak yetenekler; klasik, modern ya da sıkı şablon; yazdır ya da PDF kaydet.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CatCv.tsx",
+      "src": "examples://components/cv-builder/CatCv.tsx"
+    },
+    {
+      "type": "code",
+      "name": "JobApplicationCv.tsx",
+      "src": "examples://components/cv-builder/JobApplicationCv.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CvBuilderLab.tsx",
+      "src": "examples://components/cv-builder/CvBuilderLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CvBuilderLab.test.tsx",
+      "src": "examples://components/cv-builder/CvBuilderLab.test.tsx"
+    }
+  ]
+}

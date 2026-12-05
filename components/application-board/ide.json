@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kanban üzerinde işe alım: aşama sütunları, aday kartları, puan ve aşamada geçen gün; sürükle ya da Alt + okla taşı.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "AdoptionPipeline.tsx",
+      "src": "examples://components/application-board/AdoptionPipeline.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HiringPipeline.tsx",
+      "src": "examples://components/application-board/HiringPipeline.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ApplicationBoardLab.tsx",
+      "src": "examples://components/application-board/ApplicationBoardLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ApplicationBoardLab.test.tsx",
+      "src": "examples://components/application-board/ApplicationBoardLab.test.tsx"
+    }
+  ]
+}

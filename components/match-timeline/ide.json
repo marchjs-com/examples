@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Dakika dakika maç: goller ve kartlar şeridi, orta çizginin iki yanında olaylar, ara skor, oyuncu değişikliği ve VAR; süzgeç ve sıra.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "StreetCupStory.tsx",
+      "src": "examples://components/match-timeline/StreetCupStory.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LiveMatchCentre.tsx",
+      "src": "examples://components/match-timeline/LiveMatchCentre.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MatchTimelineLab.tsx",
+      "src": "examples://components/match-timeline/MatchTimelineLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MatchTimelineLab.test.tsx",
+      "src": "examples://components/match-timeline/MatchTimelineLab.test.tsx"
+    }
+  ]
+}

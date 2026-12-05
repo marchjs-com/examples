@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Ekip çipleri ve arama, kişi kartları; açılan kart satır boyunca genişleyip özgeçmiş, yetenekler ve bağlantıları gösterir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "OfficePetsGrid.tsx",
+      "src": "examples://components/team-grid/OfficePetsGrid.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AboutUsTeam.tsx",
+      "src": "examples://components/team-grid/AboutUsTeam.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamGridLab.tsx",
+      "src": "examples://components/team-grid/TeamGridLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamGridLab.test.tsx",
+      "src": "examples://components/team-grid/TeamGridLab.test.tsx"
+    }
+  ]
+}

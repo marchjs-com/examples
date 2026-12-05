@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Puan, averaj, son beş maç, sıra değişim okları ve renkli bölgeler; sonuçlar değişince satırlar yeni yerlerine kayar.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "DishwasherLeague.tsx",
+      "src": "examples://components/league-table/DishwasherLeague.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AmateurLeagueStandings.tsx",
+      "src": "examples://components/league-table/AmateurLeagueStandings.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LeagueTableLab.tsx",
+      "src": "examples://components/league-table/LeagueTableLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LeagueTableLab.test.tsx",
+      "src": "examples://components/league-table/LeagueTableLab.test.tsx"
+    }
+  ]
+}

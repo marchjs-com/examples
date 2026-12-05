@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Adım adım ürün: kart seçimleri, renkler ve ekler; sürüklenince dönen önizleme sahnesi, fiyat satırları ve kayarak değişen toplam.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PizzaBuilder.tsx",
+      "src": "examples://components/product-configurator/PizzaBuilder.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BikeOrderPage.tsx",
+      "src": "examples://components/product-configurator/BikeOrderPage.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProductConfiguratorLab.tsx",
+      "src": "examples://components/product-configurator/ProductConfiguratorLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProductConfiguratorLab.test.tsx",
+      "src": "examples://components/product-configurator/ProductConfiguratorLab.test.tsx"
+    }
+  ]
+}

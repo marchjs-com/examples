@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Uzunluk, kütle, sıcaklık, hacim, hız, alan ve veri birimleri arasında dönüştürme: iki yanda birim seçici, dönen değiştir düğmesi, kayarak değişen sonuç ve her birimdeki karşılık.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "BananaScale.tsx",
+      "src": "examples://components/unit-converter/BananaScale.tsx"
+    },
+    {
+      "type": "code",
+      "name": "KitchenConverter.tsx",
+      "src": "examples://components/unit-converter/KitchenConverter.tsx"
+    },
+    {
+      "type": "code",
+      "name": "UnitConverterLab.tsx",
+      "src": "examples://components/unit-converter/UnitConverterLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "UnitConverterLab.test.tsx",
+      "src": "examples://components/unit-converter/UnitConverterLab.test.tsx"
+    }
+  ]
+}

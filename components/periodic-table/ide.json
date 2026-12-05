@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "118 element kategoriye, bloğa ya da hale göre renkli; arama ve kategori çipleri, seçilen elementin kartı, ok tuşlarıyla gezinme, dalga gibi beliren hücreler.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "SymbolSpeller.tsx",
+      "src": "examples://components/periodic-table/SymbolSpeller.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ElementLesson.tsx",
+      "src": "examples://components/periodic-table/ElementLesson.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PeriodicTableLab.tsx",
+      "src": "examples://components/periodic-table/PeriodicTableLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PeriodicTableLab.test.tsx",
+      "src": "examples://components/periodic-table/PeriodicTableLab.test.tsx"
+    }
+  ]
+}

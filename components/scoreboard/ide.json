@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Yayın görünümünde skor: gol gelince dönen rakamlar, dakika ve uzatma, canlı rozeti, golcüler ve ortadan büyüyen istatistik çubukları.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "BackyardDerby.tsx",
+      "src": "examples://components/scoreboard/BackyardDerby.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MatchCenter.tsx",
+      "src": "examples://components/scoreboard/MatchCenter.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ScoreboardLab.tsx",
+      "src": "examples://components/scoreboard/ScoreboardLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ScoreboardLab.test.tsx",
+      "src": "examples://components/scoreboard/ScoreboardLab.test.tsx"
+    }
+  ]
+}

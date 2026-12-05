@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Grafik hesap makinesi: x'in formülleri tek grafikte kendi renkleriyle; hatalı formül yerini söyler; x dışındaki harfler oynatılabilen parametre kaydırıcıları olur, eğriler dönüşerek değişir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "HeartCurve.tsx",
+      "src": "examples://components/function-plot/HeartCurve.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ThrowLesson.tsx",
+      "src": "examples://components/function-plot/ThrowLesson.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FunctionPlotLab.tsx",
+      "src": "examples://components/function-plot/FunctionPlotLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FunctionPlotLab.test.tsx",
+      "src": "examples://components/function-plot/FunctionPlotLab.test.tsx"
+    }
+  ]
+}

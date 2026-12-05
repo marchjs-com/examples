@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Uçak, tren ya da otobüs bileti: kodlar arasındaki yayda ilerleyen araç, kapı, biniş saati, koltuk, QR kodlu koçan, durum rozeti; arka yüzü çevrilir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MoonTicket.tsx",
+      "src": "examples://components/boarding-pass/MoonTicket.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TrainTicketWallet.tsx",
+      "src": "examples://components/boarding-pass/TrainTicketWallet.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BoardingPassLab.tsx",
+      "src": "examples://components/boarding-pass/BoardingPassLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BoardingPassLab.test.tsx",
+      "src": "examples://components/boarding-pass/BoardingPassLab.test.tsx"
+    }
+  ]
+}

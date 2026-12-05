@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Satır satır kişilerden gerçek boyutlu yaka kartları ve etiketler: boyut, düzen, vurgu bandı, QR kod; sayfalara dizilir, yazdırılır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CatShowLabels.tsx",
+      "src": "examples://components/badge-designer/CatShowLabels.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MeetupBadgeDesk.tsx",
+      "src": "examples://components/badge-designer/MeetupBadgeDesk.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BadgeDesignerLab.tsx",
+      "src": "examples://components/badge-designer/BadgeDesignerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BadgeDesignerLab.test.tsx",
+      "src": "examples://components/badge-designer/BadgeDesignerLab.test.tsx"
+    }
+  ]
+}

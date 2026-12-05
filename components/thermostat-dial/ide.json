@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Gösterge kadranında termostat: hedefi sürükle, tuşlarla ya da − / + ile ayarla; odanın sıcaklığı ikinci ibre; ısıtma turuncu, soğutma mavi; kip seçimi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PenguinRoom.tsx",
+      "src": "examples://components/thermostat-dial/PenguinRoom.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HomeClimatePanel.tsx",
+      "src": "examples://components/thermostat-dial/HomeClimatePanel.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ThermostatDialLab.tsx",
+      "src": "examples://components/thermostat-dial/ThermostatDialLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ThermostatDialLab.test.tsx",
+      "src": "examples://components/thermostat-dial/ThermostatDialLab.test.tsx"
+    }
+  ]
+}

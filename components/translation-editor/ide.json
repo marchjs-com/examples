@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Anahtar anahtar çeviri: eksikler, dilin istediği çoğul biçimleri, dil başına ilerleme ve sağdan sola önizleme.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "FishTankWords.tsx",
+      "src": "examples://components/translation-editor/FishTankWords.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AppStringsDesk.tsx",
+      "src": "examples://components/translation-editor/AppStringsDesk.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TranslationEditorLab.tsx",
+      "src": "examples://components/translation-editor/TranslationEditorLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TranslationEditorLab.test.tsx",
+      "src": "examples://components/translation-editor/TranslationEditorLab.test.tsx"
+    }
+  ]
+}

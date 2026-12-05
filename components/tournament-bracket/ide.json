@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Eleme turnuvası: sütun sütun turlar, skorlu maç kartları, sonraki maça bağlanan çizgiler; bir takımın yolu vurgulanır, tohumlama ve bay hazır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "DessertCup.tsx",
+      "src": "examples://components/tournament-bracket/DessertCup.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SchoolCupBracket.tsx",
+      "src": "examples://components/tournament-bracket/SchoolCupBracket.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TournamentBracketLab.tsx",
+      "src": "examples://components/tournament-bracket/TournamentBracketLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TournamentBracketLab.test.tsx",
+      "src": "examples://components/tournament-bracket/TournamentBracketLab.test.tsx"
+    }
+  ]
+}

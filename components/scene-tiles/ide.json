@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Tek dokunuşla sahneler: renkli karolar, bekleme göstergesi, hatada sallanma ve basılan noktadan yayılan dolgu; tek ya da çoklu seçim.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CatModeTiles.tsx",
+      "src": "examples://components/scene-tiles/CatModeTiles.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LivingRoomScenes.tsx",
+      "src": "examples://components/scene-tiles/LivingRoomScenes.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SceneTilesLab.tsx",
+      "src": "examples://components/scene-tiles/SceneTilesLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SceneTilesLab.test.tsx",
+      "src": "examples://components/scene-tiles/SceneTilesLab.test.tsx"
+    }
+  ]
+}

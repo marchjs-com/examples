@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Denetlenen alanlarla iletişim formu, gönderme kancası ve teşekkür ekranı; yanında haritada ofis, adres, saatler ve doğrudan bağlantılar.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "NewYearWishBox.tsx",
+      "src": "examples://components/contact-form/NewYearWishBox.tsx"
+    },
+    {
+      "type": "code",
+      "name": "OfficeContactPage.tsx",
+      "src": "examples://components/contact-form/OfficeContactPage.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ContactFormLab.tsx",
+      "src": "examples://components/contact-form/ContactFormLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ContactFormLab.test.tsx",
+      "src": "examples://components/contact-form/ContactFormLab.test.tsx"
+    }
+  ]
+}

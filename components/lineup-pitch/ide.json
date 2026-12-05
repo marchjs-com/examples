@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Dizilişe göre sahaya yerleşen oyuncular: formada numara, kaptan işareti; diziliş değişince kayarak yer değiştirirler, iki oyuncu takas edilebilir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PicnicSevens.tsx",
+      "src": "examples://components/lineup-pitch/PicnicSevens.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MatchPreviewLineup.tsx",
+      "src": "examples://components/lineup-pitch/MatchPreviewLineup.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LineupPitchLab.tsx",
+      "src": "examples://components/lineup-pitch/LineupPitchLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LineupPitchLab.test.tsx",
+      "src": "examples://components/lineup-pitch/LineupPitchLab.test.tsx"
+    }
+  ]
+}
