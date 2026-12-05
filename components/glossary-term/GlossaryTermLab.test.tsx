@@ -14,7 +14,7 @@ import { GlossaryTermLab } from "./GlossaryTermLab.tsx"
 // Focus shows the tip with the glossary's definition, and the word is described by it.
 test("odaklanınca sözlükteki tanım görünür", async () => {
   const s = renderTest(() => <GlossaryTermLab />)
-  await s.focus(s.get(".lab-gloss"))
+  await s.focus(s.get(".lab-gloss")!)
   await s.flush()
   expect(s.get(".m-gloss-tip .m-gloss-def")?.textContent).toBe("Değişince yalnız onu okuyan yerleri güncelleyen değer.")
   expect(s.get(".lab-gloss")?.getAttribute("aria-describedby")).toBeTruthy()
@@ -23,7 +23,7 @@ test("odaklanınca sözlükteki tanım görünür", async () => {
 // Escape hides the tip again.
 test("Escape ipucunu gizler", async () => {
   const s = renderTest(() => <GlossaryTermLab />)
-  await s.focus(s.get(".lab-gloss"))
+  await s.focus(s.get(".lab-gloss")!)
   await s.press("Escape", s.get(".lab-gloss"))
   await s.flush()
   expect(s.get(".m-gloss-tip")).toBe(null)
@@ -33,7 +33,7 @@ test("Escape ipucunu gizler", async () => {
 test("kendi tanımı sözlüğün önüne geçer", async () => {
   const s = renderTest(() => <GlossaryTermLab />)
   await s.click("Kendi tanımı")
-  await s.focus(s.get(".lab-gloss"))
+  await s.focus(s.get(".lab-gloss")!)
   await s.flush()
   expect(s.get(".m-gloss-tip .m-gloss-def")?.textContent).toBe("Bu cümleye özel, elle yazılmış bir tanım.")
 })
@@ -42,7 +42,7 @@ test("kendi tanımı sözlüğün önüne geçer", async () => {
 test("başlık gizlenebilir", async () => {
   const s = renderTest(() => <GlossaryTermLab />)
   await s.click("Başlığı gizle")
-  await s.focus(s.get(".lab-gloss"))
+  await s.focus(s.get(".lab-gloss")!)
   await s.flush()
   expect(s.get(".m-gloss-tip .m-gloss-title")).toBe(null)
   expect(s.get(".m-gloss-tip .m-gloss-def")).not.toBe(null)
