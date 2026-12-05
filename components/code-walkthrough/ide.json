@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kod görünürde kalırken notlarla adım adım ilerleyen, satırları yakan kod turu.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CoinFlipTour.tsx",
+      "src": "examples://components/code-walkthrough/CoinFlipTour.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TodoTutorial.tsx",
+      "src": "examples://components/code-walkthrough/TodoTutorial.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CodeWalkthroughLab.tsx",
+      "src": "examples://components/code-walkthrough/CodeWalkthroughLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CodeWalkthroughLab.test.tsx",
+      "src": "examples://components/code-walkthrough/CodeWalkthroughLab.test.tsx"
+    }
+  ]
+}

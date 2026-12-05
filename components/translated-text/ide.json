@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Okurun dilinde gösterilen, tek dokunuşla aslına dönen çevrilmiş metin.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PenPalLetters.tsx",
+      "src": "examples://components/translated-text/PenPalLetters.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProductReviews.tsx",
+      "src": "examples://components/translated-text/ProductReviews.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TranslatedTextLab.tsx",
+      "src": "examples://components/translated-text/TranslatedTextLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TranslatedTextLab.test.tsx",
+      "src": "examples://components/translated-text/TranslatedTextLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kelimeye bağlı numaralı not: geniş ekranda yanda, dar ekranda yerinde ya da yüzen panelde açılır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "GrandmaRecipe.tsx",
+      "src": "examples://components/footnote/GrandmaRecipe.tsx"
+    },
+    {
+      "type": "code",
+      "name": "NewsArticle.tsx",
+      "src": "examples://components/footnote/NewsArticle.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FootnoteLab.tsx",
+      "src": "examples://components/footnote/FootnoteLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FootnoteLab.test.tsx",
+      "src": "examples://components/footnote/FootnoteLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Metnin üstüne kendiliğinden çizilen el yapımı altı çizili, daire, kutu ya da fosforlu kalem işareti.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "TeacherCorrections.tsx",
+      "src": "examples://components/hand-mark/TeacherCorrections.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PricingHighlights.tsx",
+      "src": "examples://components/hand-mark/PricingHighlights.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HandMarkLab.tsx",
+      "src": "examples://components/hand-mark/HandMarkLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HandMarkLab.test.tsx",
+      "src": "examples://components/hand-mark/HandMarkLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kayarak, yazılarak ya da harf harf gelen, her zaman okunur kalan hareketli metin.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "BirthdayBanner.tsx",
+      "src": "examples://components/kinetic-text/BirthdayBanner.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProductHero.tsx",
+      "src": "examples://components/kinetic-text/ProductHero.tsx"
+    },
+    {
+      "type": "code",
+      "name": "KineticTextLab.tsx",
+      "src": "examples://components/kinetic-text/KineticTextLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "KineticTextLab.test.tsx",
+      "src": "examples://components/kinetic-text/KineticTextLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Okur tıklayana dek başka siteden hiçbir şey yüklemeyen, KVKK dostu gömülü içerik.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "SecretDoor.tsx",
+      "src": "examples://components/consent-embed/SecretDoor.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ContactPage.tsx",
+      "src": "examples://components/consent-embed/ContactPage.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ConsentEmbedLab.tsx",
+      "src": "examples://components/consent-embed/ConsentEmbedLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ConsentEmbedLab.test.tsx",
+      "src": "examples://components/consent-embed/ConsentEmbedLab.test.tsx"
+    }
+  ]
+}
