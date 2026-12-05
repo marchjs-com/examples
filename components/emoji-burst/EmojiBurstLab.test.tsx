@@ -2,8 +2,8 @@
 //
 // How these tests are written (march/testing):
 // - renderTest(() => <EmojiBurstLab />) mounts the Lab in a fresh, isolated root and returns a handle `s`.
-// - s.click("text") clicks the button showing that text (or a switch's label); s.all(selector) lists elements in the
-//   whole page: the burst's pieces live in the fx layer above everything (`.m-eburst-piece`), not inside the Lab.
+// - s.click("text") clicks the button showing that text (or a switch's label). The burst's pieces live in the fx layer
+//   above everything (`.m-eburst-piece`), outside the Lab's root, so `pieces` counts them in the whole document.
 // - A burst is off under reduced motion, and a test browser may ask for reduced motion: `burstsOn` reads the same
 //   media query EmojiBurst follows, so each test expects pieces only where the browser lets them fly.
 // - We count the pieces right after the press (they are created at once) and never wait for the flight, so the
@@ -12,7 +12,8 @@
 import { test, expect, renderTest } from "march/testing"
 import { EmojiBurstLab } from "./EmojiBurstLab.tsx"
 
-const pieces = (s: { all(sel: string): Element[] }, sel = ".m-eburst-piece") => s.all(sel).length
+// the pieces fly in the page-wide fx layer, outside the test's own root: count them in the whole document
+const pieces = (_s: unknown, sel = ".m-eburst-piece") => document.querySelectorAll(sel).length
 const burstsOn = !globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches
 
 // Pressing the child bursts `count` pieces (14) and the child's own click still runs.
