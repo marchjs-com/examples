@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kaydırarak onaylama: başparmağı sona sürükle, yazı kaydıkça solar, eşikten önce bırakınca yaylanıp döner; sonunda titreşim, onay işareti ve onConfirm; sağdan sola aynalı, klavye ve ekran okuyucu düğmesi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "UnlockDoor.tsx",
+      "src": "examples://components/slide-to-confirm/UnlockDoor.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WipeDevice.tsx",
+      "src": "examples://components/slide-to-confirm/WipeDevice.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SlideToConfirmLab.tsx",
+      "src": "examples://components/slide-to-confirm/SlideToConfirmLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SlideToConfirmLab.test.tsx",
+      "src": "examples://components/slide-to-confirm/SlideToConfirmLab.test.tsx"
+    }
+  ]
+}

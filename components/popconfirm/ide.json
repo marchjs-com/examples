@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Düğmesinin yanında açılan küçük onay balonu: soru, açıklama, Vazgeç / Onayla, tehlike tonu, beklenen onConfirm sırasında meşgul, hata panelde; Escape ve dışarı basmak vazgeçer, odak içeri girip geri döner.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PopTheBalloon.tsx",
+      "src": "examples://components/popconfirm/PopTheBalloon.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamMembers.tsx",
+      "src": "examples://components/popconfirm/TeamMembers.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PopconfirmLab.tsx",
+      "src": "examples://components/popconfirm/PopconfirmLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PopconfirmLab.test.tsx",
+      "src": "examples://components/popconfirm/PopconfirmLab.test.tsx"
+    }
+  ]
+}

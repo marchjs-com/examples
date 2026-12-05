@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bütün bir haftayı seçen takvim: satırın üstüne gelince hafta tek bant olur, hafta numarası sütunu, ISO hafta değeri (2026-W24) ve alanda \"24. hafta · 8–14 Haz\".",
+  "sources": [
+    {
+      "type": "code",
+      "name": "WeekStreak.tsx",
+      "src": "examples://components/week-picker/WeekStreak.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShiftPlanner.tsx",
+      "src": "examples://components/week-picker/ShiftPlanner.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WeekPickerLab.tsx",
+      "src": "examples://components/week-picker/WeekPickerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WeekPickerLab.test.tsx",
+      "src": "examples://components/week-picker/WeekPickerLab.test.tsx"
+    }
+  ]
+}

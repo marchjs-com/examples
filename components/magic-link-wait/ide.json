@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Sihirli bağlantı bekleme ekranı: süzülen zarf çizimi, e-posta uygulaması düğmeleri, geri sayımlı yeniden gönder, parolaya dönüş ve bağlantı açılınca başarıya dönen denetim.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PaperPlaneWait.tsx",
+      "src": "examples://components/magic-link-wait/PaperPlaneWait.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PasswordlessLogin.tsx",
+      "src": "examples://components/magic-link-wait/PasswordlessLogin.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MagicLinkWaitLab.tsx",
+      "src": "examples://components/magic-link-wait/MagicLinkWaitLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MagicLinkWaitLab.test.tsx",
+      "src": "examples://components/magic-link-wait/MagicLinkWaitLab.test.tsx"
+    }
+  ]
+}

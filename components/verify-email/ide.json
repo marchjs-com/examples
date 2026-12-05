@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "E-posta doğrulama: yapıştırınca dolan ve dolunca kendini gönderen 6 haneli kod, yanlış kodda sallanıp boşalan kutular, geri sayımlı yeniden gönder ve başarı işareti.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "SecretDoor.tsx",
+      "src": "examples://components/verify-email/SecretDoor.tsx"
+    },
+    {
+      "type": "code",
+      "name": "NewAccountVerify.tsx",
+      "src": "examples://components/verify-email/NewAccountVerify.tsx"
+    },
+    {
+      "type": "code",
+      "name": "VerifyEmailLab.tsx",
+      "src": "examples://components/verify-email/VerifyEmailLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "VerifyEmailLab.test.tsx",
+      "src": "examples://components/verify-email/VerifyEmailLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Ağaç açan seçim alanı: tek düğüm ya da üç durumlu onay kutularıyla çoklu seçim; seçilenler kaldırılabilir chip'ler, süzgeç eşleşmeye giden yolu korur.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MenuPicker.tsx",
+      "src": "examples://components/tree-select/MenuPicker.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InviteTeams.tsx",
+      "src": "examples://components/tree-select/InviteTeams.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TreeSelectLab.tsx",
+      "src": "examples://components/tree-select/TreeSelectLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TreeSelectLab.test.tsx",
+      "src": "examples://components/tree-select/TreeSelectLab.test.tsx"
+    }
+  ]
+}

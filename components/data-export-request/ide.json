@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "KVKK / GDPR \"verilerimi indir\" bölümü: kategori ve biçim seçimi, istek, hazırlanıyor, indirilebilir (geri sayımlı), süresi doldu ya da başarısız durumları, önceki istekler ve yasal not.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "TimeCapsule.tsx",
+      "src": "examples://components/data-export-request/TimeCapsule.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PrivacyCenter.tsx",
+      "src": "examples://components/data-export-request/PrivacyCenter.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DataExportRequestLab.tsx",
+      "src": "examples://components/data-export-request/DataExportRequestLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DataExportRequestLab.test.tsx",
+      "src": "examples://components/data-export-request/DataExportRequestLab.test.tsx"
+    }
+  ]
+}

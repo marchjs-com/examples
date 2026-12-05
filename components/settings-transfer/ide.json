@@ -1,0 +1,10 @@
+{
+  "layout": "component",
+  "description": "Ayarları içe ve dışa aktarma: JSON indir; dosyayı ya da yapıştırılan metni denetle (JSON, bilinmeyen anahtar, yanlış tür), her farkı eski → yeni olarak onay kutusuyla göster ve seçilenleri uygula.",
+  "sources": [
+    { "type": "code", "name": "ThemeShare.tsx", "src": "examples://components/settings-transfer/ThemeShare.tsx" },
+    { "type": "code", "name": "CloudBackup.tsx", "src": "examples://components/settings-transfer/CloudBackup.tsx" },
+    { "type": "code", "name": "SettingsTransferLab.tsx", "src": "examples://components/settings-transfer/SettingsTransferLab.tsx" },
+    { "type": "code", "name": "SettingsTransferLab.test.tsx", "src": "examples://components/settings-transfer/SettingsTransferLab.test.tsx" }
+  ]
+}

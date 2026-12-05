@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Yeni bir özelliğin köşesinde atan nokta: basınca görsel, başlık, açıklama, \"Anladım\" ve isteğe bağlı \"Daha fazla bilgi\" ile ipucu açılır; görülünce nokta gider ve id'ye göre hatırlanır; çocuğu sarar ya da bir hedefe asılır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "TreasureMap.tsx",
+      "src": "examples://components/feature-beacon/TreasureMap.tsx"
+    },
+    {
+      "type": "code",
+      "name": "NewInEditor.tsx",
+      "src": "examples://components/feature-beacon/NewInEditor.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FeatureBeaconLab.tsx",
+      "src": "examples://components/feature-beacon/FeatureBeaconLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FeatureBeaconLab.test.tsx",
+      "src": "examples://components/feature-beacon/FeatureBeaconLab.test.tsx"
+    }
+  ]
+}

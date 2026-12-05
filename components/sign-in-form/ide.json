@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Giriş ekranı: e-posta ve parola, beni hatırla, parolamı unuttum, Caps Lock uyarısı, sağlayıcı düğmeleri ve e-postayla bağlantı; her eylem bir kanca, hata uyarıda ve ilgili alana odak.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "BookClubLogin.tsx",
+      "src": "examples://components/sign-in-form/BookClubLogin.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamSignIn.tsx",
+      "src": "examples://components/sign-in-form/TeamSignIn.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SignInFormLab.tsx",
+      "src": "examples://components/sign-in-form/SignInFormLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SignInFormLab.test.tsx",
+      "src": "examples://components/sign-in-form/SignInFormLab.test.tsx"
+    }
+  ]
+}

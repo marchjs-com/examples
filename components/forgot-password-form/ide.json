@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Parolamı unuttum: e-posta, ardından adresle birlikte “gelen kutuna bak”, geri sayımlı yeniden gönder ve girişe dönüş; her eylem bir kanca.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PostcardReset.tsx",
+      "src": "examples://components/forgot-password-form/PostcardReset.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BankReset.tsx",
+      "src": "examples://components/forgot-password-form/BankReset.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ForgotPasswordFormLab.tsx",
+      "src": "examples://components/forgot-password-form/ForgotPasswordFormLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ForgotPasswordFormLab.test.tsx",
+      "src": "examples://components/forgot-password-form/ForgotPasswordFormLab.test.tsx"
+    }
+  ]
+}

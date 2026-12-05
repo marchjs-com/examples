@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Basılı tutarak onaylama düğmesi: tutarken dolgu ya da halka dolar, erken bırakınca yaylanıp geri döner, sonunda titreşim, onay işareti ve onConfirm; meşgul ve hata durumları, Boşluk / Enter ile de çalışır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "RocketLaunch.tsx",
+      "src": "examples://components/hold-button/RocketLaunch.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DeleteRepository.tsx",
+      "src": "examples://components/hold-button/DeleteRepository.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HoldButtonLab.tsx",
+      "src": "examples://components/hold-button/HoldButtonLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HoldButtonLab.test.tsx",
+      "src": "examples://components/hold-button/HoldButtonLab.test.tsx"
+    }
+  ]
+}

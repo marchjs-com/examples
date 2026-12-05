@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Tekrarlanan alan grupları: \"bir telefon daha ekle\", adresler, misafirler; ekle, çoğalt, kaldır, sürükleyerek ya da oklarla sırala, en az / en çok ve boş durum.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PizzaToppings.tsx",
+      "src": "examples://components/field-repeater/PizzaToppings.tsx"
+    },
+    {
+      "type": "code",
+      "name": "GuestList.tsx",
+      "src": "examples://components/field-repeater/GuestList.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FieldRepeaterLab.tsx",
+      "src": "examples://components/field-repeater/FieldRepeaterLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FieldRepeaterLab.test.tsx",
+      "src": "examples://components/field-repeater/FieldRepeaterLab.test.tsx"
+    }
+  ]
+}

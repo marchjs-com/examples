@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Yan yana iki liste: seçilebilenler ve seçilenler; arama, onay kutuları, taşıma düğmeleri, Enter ya da çift tıkla taşıma, listeler arası sürükleme ve seçilenleri sıralama.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PizzaToppings.tsx",
+      "src": "examples://components/transfer-list/PizzaToppings.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RolePermissions.tsx",
+      "src": "examples://components/transfer-list/RolePermissions.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TransferListLab.tsx",
+      "src": "examples://components/transfer-list/TransferListLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TransferListLab.test.tsx",
+      "src": "examples://components/transfer-list/TransferListLab.test.tsx"
+    }
+  ]
+}

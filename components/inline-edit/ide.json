@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Değer metin olarak görünür, tıklayınca yerinde düzenleyiciye dönüşür: Enter kaydeder, Esc vazgeçer; onSave sürerken meşgul, hata altında görünür, genişlik zıplamaz.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "StickyNote.tsx",
+      "src": "examples://components/inline-edit/StickyNote.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamRoster.tsx",
+      "src": "examples://components/inline-edit/TeamRoster.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InlineEditLab.tsx",
+      "src": "examples://components/inline-edit/InlineEditLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InlineEditLab.test.tsx",
+      "src": "examples://components/inline-edit/InlineEditLab.test.tsx"
+    }
+  ]
+}

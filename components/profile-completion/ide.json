@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Profil tamamlanma ölçeri: değişince kayan halka ya da çubuk, ağırlıklı eksik adımlar ve her birinin eylemi, işaretli tamamlananlar, öne çıkan sıradaki en iyi adım; %100'de sakin bir kutlamayla katlanır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "TripPacking.tsx",
+      "src": "examples://components/profile-completion/TripPacking.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProfileSetup.tsx",
+      "src": "examples://components/profile-completion/ProfileSetup.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProfileCompletionLab.tsx",
+      "src": "examples://components/profile-completion/ProfileCompletionLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProfileCompletionLab.test.tsx",
+      "src": "examples://components/profile-completion/ProfileCompletionLab.test.tsx"
+    }
+  ]
+}

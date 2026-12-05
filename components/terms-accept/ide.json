@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kaydırarak kabul edilen koşullar: okuma çizgisi, sona kaydır düğmesi, sona gelince açılan Kabul et ya da onay kutusu, sürüm ve tarih, yazdır ve indir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "HouseRules.tsx",
+      "src": "examples://components/terms-accept/HouseRules.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SignupTerms.tsx",
+      "src": "examples://components/terms-accept/SignupTerms.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TermsAcceptLab.tsx",
+      "src": "examples://components/terms-accept/TermsAcceptLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TermsAcceptLab.test.tsx",
+      "src": "examples://components/terms-accept/TermsAcceptLab.test.tsx"
+    }
+  ]
+}

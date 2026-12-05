@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "İçerikten önce yaş doğrulama: dilin sırasıyla gün, ay, yıl alanları, takvim ya da evet / hayır; artık yıl güvenli yaş hesabı, hatırlanan geçiş ve çıkışlı engel ekranı; doğum tarihi istenmedikçe saklanmaz.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MovieNight.tsx",
+      "src": "examples://components/age-gate/MovieNight.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WineShopGate.tsx",
+      "src": "examples://components/age-gate/WineShopGate.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AgeGateLab.tsx",
+      "src": "examples://components/age-gate/AgeGateLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AgeGateLab.test.tsx",
+      "src": "examples://components/age-gate/AgeGateLab.test.tsx"
+    }
+  ]
+}

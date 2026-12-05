@@ -1,0 +1,10 @@
+{
+  "layout": "component",
+  "description": "Veriden aranabilir ayarlar ekranı: kaydırmayı izleyen bölüm gezintisi, hazır ya da kendi denetimli satırlar, işaretli kelimelerle arama, bir ayara derin bağlantı, satır başına varsayılana sıfırla ve değişti işaretleri.",
+  "sources": [
+    { "type": "code", "name": "PetFeeder.tsx", "src": "examples://components/settings-page/PetFeeder.tsx" },
+    { "type": "code", "name": "AccountPreferences.tsx", "src": "examples://components/settings-page/AccountPreferences.tsx" },
+    { "type": "code", "name": "SettingsPageLab.tsx", "src": "examples://components/settings-page/SettingsPageLab.tsx" },
+    { "type": "code", "name": "SettingsPageLab.test.tsx", "src": "examples://components/settings-page/SettingsPageLab.test.tsx" }
+  ]
+}
