@@ -39,7 +39,7 @@ export function DeliveryRoute() {
       <div sx={{ flex: "row", gap: 2 }} style={{ alignItems: "center", justifyContent: "space-between" }}>
         {/* The ETA appears with onDone; aria-live reads it out when it does. */}
         <span aria-live="polite">{() => ($arrived ? "Tahmini varış: 12 dk" : "Rota hesaplanıyor…")}</span>
-        {() => $arrived && <Badge color="success">Kurye yolda</Badge>}
+        {() => $arrived && <Badge tone="success">Kurye yolda</Badge>}
       </div>
       <Button variant="ghost" icon="lucide:phone">Kuryeyi ara</Button>
     </div>

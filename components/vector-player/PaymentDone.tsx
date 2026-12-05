@@ -46,7 +46,7 @@ export function PaymentDone() {
       <div sx={{ flex: "col", gap: 1 }}>
         <span>Seramik kupa seti × 2</span>
         <strong>₺ 640,00</strong>
-        <Badge color="success">Kartla ödendi</Badge>
+        <Badge tone="success">Kartla ödendi</Badge>
       </div>
       <div sx={{ flex: ["row", "wrap"], gap: 2 }} style={{ justifyContent: "center" }}>
         {() => $finished && <Button icon="lucide:truck">Siparişi takip et</Button>}
