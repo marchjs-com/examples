@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "March'ın kendi JSON biçimindeki (march.vector/v1) vektör animasyonlarını oynatır: katmanlar, anahtar kareler, çizilen çizgiler, dönüşen yollar, işaretler, oynat / duraklat ve sarma çubuğu; tema renklerini izler.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "SunnyMorning.tsx",
+      "src": "examples://components/vector-player/SunnyMorning.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PaymentDone.tsx",
+      "src": "examples://components/vector-player/PaymentDone.tsx"
+    },
+    {
+      "type": "code",
+      "name": "VectorPlayerLab.tsx",
+      "src": "examples://components/vector-player/VectorPlayerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "VectorPlayerLab.test.tsx",
+      "src": "examples://components/vector-player/VectorPlayerLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bir .zip arşivinin içi, tarayıcıda okunur ve hiçbir yere açılmaz: klasörler geri dönen yolla listelenir, özet dosya sayısını ve boyutları söyler, açılan dosya yalnız o girdi açılarak bir önizlemede gösterilir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "TimeCapsule.tsx",
+      "src": "examples://components/zip-viewer/TimeCapsule.tsx"
+    },
+    {
+      "type": "code",
+      "name": "HomeworkInbox.tsx",
+      "src": "examples://components/zip-viewer/HomeworkInbox.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ZipViewerLab.tsx",
+      "src": "examples://components/zip-viewer/ZipViewerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ZipViewerLab.test.tsx",
+      "src": "examples://components/zip-viewer/ZipViewerLab.test.tsx"
+    }
+  ]
+}

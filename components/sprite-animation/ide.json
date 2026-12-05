@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Sprite sayfasından kare kare animasyon: tek görselde ızgaradaki kareler hareket saatinde oynar; döngü, ileri-geri ya da bir kez, ekrandayken, üzerine gelince ya da istenince; bind:frame ile kareye gidilir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PixelCoins.tsx",
+      "src": "examples://components/sprite-animation/PixelCoins.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProductSpin.tsx",
+      "src": "examples://components/sprite-animation/ProductSpin.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SpriteAnimationLab.tsx",
+      "src": "examples://components/sprite-animation/SpriteAnimationLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SpriteAnimationLab.test.tsx",
+      "src": "examples://components/sprite-animation/SpriteAnimationLab.test.tsx"
+    }
+  ]
+}

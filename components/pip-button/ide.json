@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bir videoyu resim içinde resme alan düğme: video küçük, yüzen bir pencerede oynamayı sürdürür; gerçek durumu izler, tarayıcı, sayfa ya da video izin vermediğinde nedenini söyleyerek kapanır ya da gizlenir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "FloatingAquarium.tsx",
+      "src": "examples://components/pip-button/FloatingAquarium.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CookingClass.tsx",
+      "src": "examples://components/pip-button/CookingClass.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PipButtonLab.tsx",
+      "src": "examples://components/pip-button/PipButtonLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PipButtonLab.test.tsx",
+      "src": "examples://components/pip-button/PipButtonLab.test.tsx"
+    }
+  ]
+}

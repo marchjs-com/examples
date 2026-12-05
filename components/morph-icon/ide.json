@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bir ikonu değiştirmek yerine ötekine dönüştürür: menü çarpıya, oynat duraklata, artı onaya yay gibi akar; kendi şekillerini ekleyebilir, hareketi ayarlayıp kapatabilirsin.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MorphMachine.tsx",
+      "src": "examples://components/morph-icon/MorphMachine.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PodcastApp.tsx",
+      "src": "examples://components/morph-icon/PodcastApp.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MorphIconLab.tsx",
+      "src": "examples://components/morph-icon/MorphIconLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MorphIconLab.test.tsx",
+      "src": "examples://components/morph-icon/MorphIconLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "\"Bu uygulamayı yükle\" önerisi doğru anda: yüklenebilen sitede uygulamanın simgesi, adı ve yararlarıyla kart, şerit ya da tek düğme; iPhone'da iki adımı gösterir, yüklüyse hiç görünmez, \"Şimdi değil\" günlerce hatırlanır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PlantPal.tsx",
+      "src": "examples://components/install-prompt/PlantPal.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TransitApp.tsx",
+      "src": "examples://components/install-prompt/TransitApp.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InstallPromptLab.tsx",
+      "src": "examples://components/install-prompt/InstallPromptLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InstallPromptLab.test.tsx",
+      "src": "examples://components/install-prompt/InstallPromptLab.test.tsx"
+    }
+  ]
+}

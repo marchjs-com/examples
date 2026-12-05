@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Çizgilerin kendini çizdiği bir çizim: imza, rota, logo; görününce, açılışta, üzerine gelince ya da bir değer değişince sırayla çizer, ardından dolguyu belirginleştirir, istenirse döngüye girer.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "Constellation.tsx",
+      "src": "examples://components/path-draw/Constellation.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DeliveryRoute.tsx",
+      "src": "examples://components/path-draw/DeliveryRoute.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PathDrawLab.tsx",
+      "src": "examples://components/path-draw/PathDrawLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PathDrawLab.test.tsx",
+      "src": "examples://components/path-draw/PathDrawLab.test.tsx"
+    }
+  ]
+}

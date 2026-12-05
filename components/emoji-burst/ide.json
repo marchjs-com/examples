@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bir beğeniden, gönderilen mesajdan ya da biten dersten fışkıran emojiler ve çıkartmalar: çocuğa basılınca, bir değer değişince ya da emojiBurst() ile koddan patlar; parçalar fx katmanında uçar ve kendini temizler.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "BirthdayCake.tsx",
+      "src": "examples://components/emoji-burst/BirthdayCake.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LessonComplete.tsx",
+      "src": "examples://components/emoji-burst/LessonComplete.tsx"
+    },
+    {
+      "type": "code",
+      "name": "EmojiBurstLab.tsx",
+      "src": "examples://components/emoji-burst/EmojiBurstLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "EmojiBurstLab.test.tsx",
+      "src": "examples://components/emoji-burst/EmojiBurstLab.test.tsx"
+    }
+  ]
+}

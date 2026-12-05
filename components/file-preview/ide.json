@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Her dosyanın içine sayfadan çıkmadan bakış: tür addan ve tipten bulunur; resim, video ve ses oynatılır, metin ve kod renkli, JSON ağaç, CSV tablo, zip içerik listesi, yazı tipi örnek, PDF kart, gerisi onaltılık olarak gösterilir; kendi önizleyicini de ekleyebilirsin.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MysteryGifts.tsx",
+      "src": "examples://components/file-preview/MysteryGifts.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TicketAttachments.tsx",
+      "src": "examples://components/file-preview/TicketAttachments.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FilePreviewLab.tsx",
+      "src": "examples://components/file-preview/FilePreviewLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FilePreviewLab.test.tsx",
+      "src": "examples://components/file-preview/FilePreviewLab.test.tsx"
+    }
+  ]
+}

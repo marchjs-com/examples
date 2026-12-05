@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Masaüstü dosya yöneticisi gibi klasörler ve dosyalar: kutucuk ya da satır görünümü, geri dönen yol, sürükleyip taşıma, yerinde yeniden adlandırma, Delete ile silme ve sistemden bırakılan dosyalar; veri senin düz listende kalır, her değişiklik bir kancayla gelir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PantryShelves.tsx",
+      "src": "examples://components/file-explorer/PantryShelves.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamDrive.tsx",
+      "src": "examples://components/file-explorer/TeamDrive.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FileExplorerLab.tsx",
+      "src": "examples://components/file-explorer/FileExplorerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FileExplorerLab.test.tsx",
+      "src": "examples://components/file-explorer/FileExplorerLab.test.tsx"
+    }
+  ]
+}

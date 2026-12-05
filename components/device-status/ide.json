@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Telefonun durum çubuğu gibi pil ve bağlantı bir bakışta: sinyal çubukları, bağlantı adı, veri tasarrufu işareti ve yaylı pil göstergesi; değerler aygıttan ya da senin verdiğin değerlerden gelir, tarayıcı söylemezse \"bilinmiyor\" der.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "RobotBuddy.tsx",
+      "src": "examples://components/device-status/RobotBuddy.tsx"
+    },
+    {
+      "type": "code",
+      "name": "VideoCallCheck.tsx",
+      "src": "examples://components/device-status/VideoCallCheck.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DeviceStatusLab.tsx",
+      "src": "examples://components/device-status/DeviceStatusLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DeviceStatusLab.test.tsx",
+      "src": "examples://components/device-status/DeviceStatusLab.test.tsx"
+    }
+  ]
+}

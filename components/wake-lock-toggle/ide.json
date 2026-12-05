@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "\"Ekranı açık tut\" anahtarı: açıkken sayfa ekranı uyanık tutar, sekme gizlenip geri gelince kilidi yeniden ister; tarayıcı desteklemiyorsa ya da reddederse nedenini yazar; etiketli bir anahtar ya da basılı kalan bir ikon düğme.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "NightLight.tsx",
+      "src": "examples://components/wake-lock-toggle/NightLight.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RecipeCookMode.tsx",
+      "src": "examples://components/wake-lock-toggle/RecipeCookMode.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WakeLockToggleLab.tsx",
+      "src": "examples://components/wake-lock-toggle/WakeLockToggleLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WakeLockToggleLab.test.tsx",
+      "src": "examples://components/wake-lock-toggle/WakeLockToggleLab.test.tsx"
+    }
+  ]
+}

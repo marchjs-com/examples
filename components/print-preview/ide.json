@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "İçeriği yazdırmadan önce kâğıt üzerinde gösterir: kâğıt boyutu, yön ve kenar boşluğu sayfaları anında değiştirir, her sayfada üst ve alt bilgi (sayfa numarası) durur; Yazdır tam olarak görünen sayfaları basar.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "RecipeCard.tsx",
+      "src": "examples://components/print-preview/RecipeCard.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InvoicePrint.tsx",
+      "src": "examples://components/print-preview/InvoicePrint.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PrintPreviewLab.tsx",
+      "src": "examples://components/print-preview/PrintPreviewLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "PrintPreviewLab.test.tsx",
+      "src": "examples://components/print-preview/PrintPreviewLab.test.tsx"
+    }
+  ]
+}

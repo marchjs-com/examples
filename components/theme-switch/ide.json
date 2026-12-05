@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Açık / koyu tema anahtarı: yeni görünüm anahtarın kendisinden bir daire (ya da damla, sprey, süpürme, leke) olarak yayılır; gündüz gökyüzü geceye, güneş aya döner; sayfanın temasını ya da kendi değerini değiştirir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "DayNightLake.tsx",
+      "src": "examples://components/theme-switch/DayNightLake.tsx"
+    },
+    {
+      "type": "code",
+      "name": "NewsReaderHeader.tsx",
+      "src": "examples://components/theme-switch/NewsReaderHeader.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ThemeSwitchLab.tsx",
+      "src": "examples://components/theme-switch/ThemeSwitchLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ThemeSwitchLab.test.tsx",
+      "src": "examples://components/theme-switch/ThemeSwitchLab.test.tsx"
+    }
+  ]
+}

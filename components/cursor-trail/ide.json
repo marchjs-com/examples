@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "İmleci izleyen oyuncu bir iz: marka renklerinde noktalar, bir şerit ya da emojiler bir alanın ya da tüm sayfanın üzerinde süzülür; dokunmatikte ve azaltılmış harekette görünmez, yalnız süstür.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MagicWand.tsx",
+      "src": "examples://components/cursor-trail/MagicWand.tsx"
+    },
+    {
+      "type": "code",
+      "name": "LaunchHero.tsx",
+      "src": "examples://components/cursor-trail/LaunchHero.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CursorTrailLab.tsx",
+      "src": "examples://components/cursor-trail/CursorTrailLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CursorTrailLab.test.tsx",
+      "src": "examples://components/cursor-trail/CursorTrailLab.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Her cihazda iyi \"Paylaş\": sistem paylaşım sayfası varsa önce o açılır; yoksa ya da istenirse alttan kendi sayfamız gelir: önizleme kartı, bağlantıyı kopyala, e-posta, mesaj, QR kod ve kendi hedeflerin.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "PostcardShare.tsx",
+      "src": "examples://components/share-sheet/PostcardShare.tsx"
+    },
+    {
+      "type": "code",
+      "name": "EventInvite.tsx",
+      "src": "examples://components/share-sheet/EventInvite.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShareSheetLab.tsx",
+      "src": "examples://components/share-sheet/ShareSheetLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShareSheetLab.test.tsx",
+      "src": "examples://components/share-sheet/ShareSheetLab.test.tsx"
+    }
+  ]
+}
