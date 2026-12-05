@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Hesap ve çalışma alanı değiştirici: avatar, ad ve alanı gösteren tetikleyici; planlı, okunmamış sayılı hesap listesi, arama, ok tuşları ve yazarak atlama; geçiş, ekleme ve çıkış kancalarla.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "FamilyTablet.tsx",
+      "src": "examples://components/account-switcher/FamilyTablet.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamSidebar.tsx",
+      "src": "examples://components/account-switcher/TeamSidebar.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AccountSwitcherLab.tsx",
+      "src": "examples://components/account-switcher/AccountSwitcherLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AccountSwitcherLab.test.tsx",
+      "src": "examples://components/account-switcher/AccountSwitcherLab.test.tsx"
+    }
+  ]
+}

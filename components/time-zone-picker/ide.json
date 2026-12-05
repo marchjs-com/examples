@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Saat dilimi seçici: bölgelere göre gruplanmış her dilim, satırda şehir, ülke bayrağı, UTC farkı ve şimdiki saat; şehir, ülke, kısaltma ya da farkla arama, Bul düğmesi ve son seçimler üstte.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "WhereAreYou.tsx",
+      "src": "examples://components/time-zone-picker/WhereAreYou.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MeetingInvite.tsx",
+      "src": "examples://components/time-zone-picker/MeetingInvite.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TimeZonePickerLab.tsx",
+      "src": "examples://components/time-zone-picker/TimeZonePickerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TimeZonePickerLab.test.tsx",
+      "src": "examples://components/time-zone-picker/TimeZonePickerLab.test.tsx"
+    }
+  ]
+}

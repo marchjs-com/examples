@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kayıt ekranı: ad, e-posta, yazarken işaretlenen kurallar ve güç ölçerli yeni parola, parola tekrarı, bağlantılı koşul onayı ve sağlayıcılar; her eylem bir kanca.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "RocketSignUp.tsx",
+      "src": "examples://components/sign-up-form/RocketSignUp.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShopSignUp.tsx",
+      "src": "examples://components/sign-up-form/ShopSignUp.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SignUpFormLab.tsx",
+      "src": "examples://components/sign-up-form/SignUpFormLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SignUpFormLab.test.tsx",
+      "src": "examples://components/sign-up-form/SignUpFormLab.test.tsx"
+    }
+  ]
+}

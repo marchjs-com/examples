@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kendiliğinden kaydeden belgenin küçük durum satırı: kaydedilmemiş, kaydediliyor, \"Kaydedildi · 2 dakika önce\", hata ve Yeniden dene, çevrimdışı; autosave() yardımcısıyla.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MoodJournal.tsx",
+      "src": "examples://components/autosave-indicator/MoodJournal.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DraftEditor.tsx",
+      "src": "examples://components/autosave-indicator/DraftEditor.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AutosaveIndicatorLab.tsx",
+      "src": "examples://components/autosave-indicator/AutosaveIndicatorLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AutosaveIndicatorLab.test.tsx",
+      "src": "examples://components/autosave-indicator/AutosaveIndicatorLab.test.tsx"
+    }
+  ]
+}

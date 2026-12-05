@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Klavye kısayolları sayfası: ? ile açılan pencerede gruplanmış kısayollar, platforma göre tuş başlıkları, arama ve genişliğe sığan sütunlar; uygulamanın kısayollarından, komutlardan ya da kendi listenden.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MoodKeys.tsx",
+      "src": "examples://components/shortcut-sheet/MoodKeys.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShortcutsSettings.tsx",
+      "src": "examples://components/shortcut-sheet/ShortcutsSettings.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShortcutSheetLab.tsx",
+      "src": "examples://components/shortcut-sheet/ShortcutSheetLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShortcutSheetLab.test.tsx",
+      "src": "examples://components/shortcut-sheet/ShortcutSheetLab.test.tsx"
+    }
+  ]
+}

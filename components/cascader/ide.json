@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Sütun sütun açılan seçim alanı: ülke → il → ilçe gibi bir yolu seçer; tüm yollarda arama, gecikmeli yüklenen alt düzeyler ve her düzeyi seçebilme.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "EmojiShelf.tsx",
+      "src": "examples://components/cascader/EmojiShelf.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AddressPicker.tsx",
+      "src": "examples://components/cascader/AddressPicker.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CascaderLab.tsx",
+      "src": "examples://components/cascader/CascaderLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CascaderLab.test.tsx",
+      "src": "examples://components/cascader/CascaderLab.test.tsx"
+    }
+  ]
+}

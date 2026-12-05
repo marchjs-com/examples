@@ -1,0 +1,10 @@
+{
+  "layout": "component",
+  "description": "Kaydedilmemiş değişiklik çubuğu: \"3 kaydedilmemiş değişikliğiniz var\", Vazgeç ve Kaydet (meşgul, hata, kaydedildi); sekme kapanırken ve sayfadan ayrılırken uyarır, ayrılma reddedilince sallanır, Ctrl + S kaydeder.",
+  "sources": [
+    { "type": "code", "name": "NoteDraft.tsx", "src": "examples://components/unsaved-changes-bar/NoteDraft.tsx" },
+    { "type": "code", "name": "ProfileEditor.tsx", "src": "examples://components/unsaved-changes-bar/ProfileEditor.tsx" },
+    { "type": "code", "name": "UnsavedChangesBarLab.tsx", "src": "examples://components/unsaved-changes-bar/UnsavedChangesBarLab.tsx" },
+    { "type": "code", "name": "UnsavedChangesBarLab.test.tsx", "src": "examples://components/unsaved-changes-bar/UnsavedChangesBarLab.test.tsx" }
+  ]
+}

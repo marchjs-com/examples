@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "\"Çok fazla deneme. 0:42 sonra yeniden deneyin\": Retry-After saniyesinden, bir tarihten ya da hız kotasından geri sayan, halka ya da çubukla azalan, koruduğu düğmeyi süre dolana dek bekleten bildirim.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CookieJar.tsx",
+      "src": "examples://components/rate-limit-notice/CookieJar.tsx"
+    },
+    {
+      "type": "code",
+      "name": "VerifyCode.tsx",
+      "src": "examples://components/rate-limit-notice/VerifyCode.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RateLimitNoticeLab.tsx",
+      "src": "examples://components/rate-limit-notice/RateLimitNoticeLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RateLimitNoticeLab.test.tsx",
+      "src": "examples://components/rate-limit-notice/RateLimitNoticeLab.test.tsx"
+    }
+  ]
+}

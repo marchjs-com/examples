@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kendini güncel tutan göreli zaman: \"3 dakika önce\", \"2 saat içinde\"; tüm sayfa için tek ortak saat, sekme gizliyken durur, eşikten sonra tarih, tam tarih ipucu ve yumuşakça dönen sayı.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "LaunchCountdown.tsx",
+      "src": "examples://components/relative-time/LaunchCountdown.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CommentThread.tsx",
+      "src": "examples://components/relative-time/CommentThread.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RelativeTimeLab.tsx",
+      "src": "examples://components/relative-time/RelativeTimeLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RelativeTimeLab.test.tsx",
+      "src": "examples://components/relative-time/RelativeTimeLab.test.tsx"
+    }
+  ]
+}

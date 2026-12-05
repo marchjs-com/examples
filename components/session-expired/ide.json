@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "\"Oturumunuzun süresi doldu\" ekranı: küçük hareketli çizim, neden (süre doldu, başka yerde giriş, erişim kaldırıldı), kaydedilmemiş işin korunduğu notu ve yeniden giriş kancası; tam sayfa, üst katman ya da kart.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "NapTime.tsx",
+      "src": "examples://components/session-expired/NapTime.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamWorkspace.tsx",
+      "src": "examples://components/session-expired/TeamWorkspace.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SessionExpiredLab.tsx",
+      "src": "examples://components/session-expired/SessionExpiredLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SessionExpiredLab.test.tsx",
+      "src": "examples://components/session-expired/SessionExpiredLab.test.tsx"
+    }
+  ]
+}

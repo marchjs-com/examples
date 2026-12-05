@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Hareketsizlik uyarısı: bir süre işlem yapılmayınca \"Hâlâ orada mısınız?\" penceresi ve geri sayım halkası; oturumu açık tut, şimdi çıkış yap ve süre dolunca çıkış kancaları.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CoffeeBreak.tsx",
+      "src": "examples://components/idle-warning/CoffeeBreak.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BankSession.tsx",
+      "src": "examples://components/idle-warning/BankSession.tsx"
+    },
+    {
+      "type": "code",
+      "name": "IdleWarningLab.tsx",
+      "src": "examples://components/idle-warning/IdleWarningLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "IdleWarningLab.test.tsx",
+      "src": "examples://components/idle-warning/IdleWarningLab.test.tsx"
+    }
+  ]
+}

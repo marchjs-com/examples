@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Hesap silmenin tehlike bölgesi: neyin silineceği, yasal olarak neyin kaldığı, isteğe bağlı neden ve geri bildirim, yazarak onay, son onay penceresi ve iptal edilebilen bekleme süresi.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "FarewellNote.tsx",
+      "src": "examples://components/delete-account/FarewellNote.tsx"
+    },
+    {
+      "type": "code",
+      "name": "AccountDangerZone.tsx",
+      "src": "examples://components/delete-account/AccountDangerZone.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DeleteAccountLab.tsx",
+      "src": "examples://components/delete-account/DeleteAccountLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DeleteAccountLab.test.tsx",
+      "src": "examples://components/delete-account/DeleteAccountLab.test.tsx"
+    }
+  ]
+}

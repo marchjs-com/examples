@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Ekip arkadaşı davet etme: yazılan ya da yapıştırılan e-posta adresleri (geçersizler işaretli), açıklamalı rol, kişisel mesaj, boş koltuk sınırı, adres başına sonuç, bekleyen davetler ve süreli davet bağlantısı; her eylem bir kanca.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "BookClubInvite.tsx",
+      "src": "examples://components/invite-members/BookClubInvite.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamSettings.tsx",
+      "src": "examples://components/invite-members/TeamSettings.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InviteMembersLab.tsx",
+      "src": "examples://components/invite-members/InviteMembersLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InviteMembersLab.test.tsx",
+      "src": "examples://components/invite-members/InviteMembersLab.test.tsx"
+    }
+  ]
+}

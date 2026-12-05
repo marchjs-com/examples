@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "\"Başlarken\" kartı: ilerleme halkası ve \"3 / 5\", açıklamalı adımlar, eylem kancası ve atla; biten adım çizilerek işaretlenir, kart köşede küçük bir hapa katlanır, kapatılabilir; %100'de sakin bir kutlama ve bitiş mesajı.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MorningRoutine.tsx",
+      "src": "examples://components/onboarding-checklist/MorningRoutine.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShopSetup.tsx",
+      "src": "examples://components/onboarding-checklist/ShopSetup.tsx"
+    },
+    {
+      "type": "code",
+      "name": "OnboardingChecklistLab.tsx",
+      "src": "examples://components/onboarding-checklist/OnboardingChecklistLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "OnboardingChecklistLab.test.tsx",
+      "src": "examples://components/onboarding-checklist/OnboardingChecklistLab.test.tsx"
+    }
+  ]
+}

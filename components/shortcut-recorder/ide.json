@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bir tuş birleşimini kaydeden alan: tuşlar Kbd olarak görünür (Mac'te ⌘⌥⇧), Esc vazgeçer, Backspace temizler, kayıtlı kısayollarla çakışmayı söyler.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "SecretCombo.tsx",
+      "src": "examples://components/shortcut-recorder/SecretCombo.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShortcutSettings.tsx",
+      "src": "examples://components/shortcut-recorder/ShortcutSettings.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShortcutRecorderLab.tsx",
+      "src": "examples://components/shortcut-recorder/ShortcutRecorderLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShortcutRecorderLab.test.tsx",
+      "src": "examples://components/shortcut-recorder/ShortcutRecorderLab.test.tsx"
+    }
+  ]
+}

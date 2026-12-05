@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Ay ya da yıl seçici: alan açılınca yıl başlığı ve on iki ay ızgarası; oklar yıl sınırını aşar, PageUp / PageDown yılı değiştirir, en erken / en geç ay ve kapalı aylar; yıl değişince ızgara kayar.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MonthMood.tsx",
+      "src": "examples://components/month-picker/MonthMood.tsx"
+    },
+    {
+      "type": "code",
+      "name": "StatementMonth.tsx",
+      "src": "examples://components/month-picker/StatementMonth.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MonthPickerLab.tsx",
+      "src": "examples://components/month-picker/MonthPickerLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MonthPickerLab.test.tsx",
+      "src": "examples://components/month-picker/MonthPickerLab.test.tsx"
+    }
+  ]
+}

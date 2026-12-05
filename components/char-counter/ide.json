@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Metin alanının sayacı: \"120 / 280\" ya da dolan halka, sınıra yaklaşınca uyarı, aşınca \"-12\"; emoji ve Türkçe harfleri bir kez sayar, yalnız eşiklerde duyurur.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "HaikuPad.tsx",
+      "src": "examples://components/char-counter/HaikuPad.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ProfileBio.tsx",
+      "src": "examples://components/char-counter/ProfileBio.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CharCounterLab.tsx",
+      "src": "examples://components/char-counter/CharCounterLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CharCounterLab.test.tsx",
+      "src": "examples://components/char-counter/CharCounterLab.test.tsx"
+    }
+  ]
+}

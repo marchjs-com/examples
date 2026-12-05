@@ -1,0 +1,10 @@
+{
+  "layout": "component",
+  "description": "Tek bir alanın yanındaki küçük \"varsayılana sıfırla\" düğmesi: değer varsayılandan farklıyken görünür, ipucu varsayılanı söyler, basınca ikon dönerek varsayılanı geri koyar; istenirse geri al bildirimi.",
+  "sources": [
+    { "type": "code", "name": "MoodDial.tsx", "src": "examples://components/field-reset/MoodDial.tsx" },
+    { "type": "code", "name": "PrivacyCard.tsx", "src": "examples://components/field-reset/PrivacyCard.tsx" },
+    { "type": "code", "name": "FieldResetLab.tsx", "src": "examples://components/field-reset/FieldResetLab.tsx" },
+    { "type": "code", "name": "FieldResetLab.test.tsx", "src": "examples://components/field-reset/FieldResetLab.test.tsx" }
+  ]
+}
