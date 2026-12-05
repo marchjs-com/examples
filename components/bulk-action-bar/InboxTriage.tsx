@@ -49,7 +49,7 @@ export function InboxTriage() {
         readers). Its aria-label names it, because the row text is not its label. */}
     <div role="list" aria-label="Gelen kutusu">
       {() => $mails.map((m) => <ListRow role="listitem" title={m.from} sub={m.subject} selected={() => has(m.id)}
-        lead={<Checkbox aria-label={`${m.from} seç`} value={() => has(m.id)} onChange={(on: boolean) => toggle(m.id, on)} />}
+        lead={<Checkbox aria-label={`${m.from} seç`} value={has(m.id)} onChange={(on: boolean) => toggle(m.id, on)} />}
         trail={m.unread ? <Badge tone="info">yeni</Badge> : null} />)}
     </div>
   </div>

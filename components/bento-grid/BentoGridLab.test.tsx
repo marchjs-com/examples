@@ -44,5 +44,5 @@ test("sütun sayısı değişir", async () => {
   const s = renderTest(() => <BentoGridLab />)
   await s.click("Sütun: otomatik")
   await s.flush()
-  expect(s.get(".lab-bento")?.style.getPropertyValue("--m-bento-cols")).toBe("2")
+  expect((s.get(".lab-bento") as HTMLElement | null)?.style.getPropertyValue("--m-bento-cols")).toBe("2")
 })
