@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Üzerinde dokunulabilir noktalar olan görsel: atan iğneler ya da hep görünen etiketler, basınca resim, başlık, fiyat ve bağlantılı bir kart açılır; \"Etiketleri göster\" hepsini birden gösterir, oklarla noktalar arasında gezilir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CuriousCat.tsx",
+      "src": "examples://components/image-hotspots/CuriousCat.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShopTheRoom.tsx",
+      "src": "examples://components/image-hotspots/ShopTheRoom.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ImageHotspotsLab.tsx",
+      "src": "examples://components/image-hotspots/ImageHotspotsLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ImageHotspotsLab.test.tsx",
+      "src": "examples://components/image-hotspots/ImageHotspotsLab.test.tsx"
+    }
+  ]
+}

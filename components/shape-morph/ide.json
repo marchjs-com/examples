@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Bir görselin, avatarın ya da renk alanının dış çizgisini şekilden şekle akıtır: daire, damla, çiçek, yıldız, altıgen…; denetimli şekil, ekrandayken döngü ya da üzerine gelince başka şekil.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "MoodBlob.tsx",
+      "src": "examples://components/shape-morph/MoodBlob.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CreatorProfile.tsx",
+      "src": "examples://components/shape-morph/CreatorProfile.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShapeMorphLab.tsx",
+      "src": "examples://components/shape-morph/ShapeMorphLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShapeMorphLab.test.tsx",
+      "src": "examples://components/shape-morph/ShapeMorphLab.test.tsx"
+    }
+  ]
+}

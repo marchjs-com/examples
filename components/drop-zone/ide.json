@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Ne getirilirse alan tek bir yer: dosya bırakılır, Gözat ile seçilir ya da Ctrl + V ile ekran görüntüsü, metin veya bağlantı yapıştırılır; yanlış tür ve büyük dosya nedeniyle reddedilir, alınan şey sözle ve küçük bir hareketle onaylanır; istenirse tüm pencere hedef olur.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "HungryMonster.tsx",
+      "src": "examples://components/drop-zone/HungryMonster.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SupportTicket.tsx",
+      "src": "examples://components/drop-zone/SupportTicket.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DropZoneLab.tsx",
+      "src": "examples://components/drop-zone/DropZoneLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DropZoneLab.test.tsx",
+      "src": "examples://components/drop-zone/DropZoneLab.test.tsx"
+    }
+  ]
+}

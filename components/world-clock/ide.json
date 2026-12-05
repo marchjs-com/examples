@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Birkaç şehrin saati bir arada: kadran, çevrilen kart ya da büyük rakamlar; gece/gündüz işareti, tarih ve kendi diliminize göre fark, sabit bir an (toplantı planı) ve şehir ekleyip kaldırma.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "SleepyFriends.tsx",
+      "src": "examples://components/world-clock/SleepyFriends.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SupportDeskPlanner.tsx",
+      "src": "examples://components/world-clock/SupportDeskPlanner.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WorldClockLab.tsx",
+      "src": "examples://components/world-clock/WorldClockLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "WorldClockLab.test.tsx",
+      "src": "examples://components/world-clock/WorldClockLab.test.tsx"
+    }
+  ]
+}

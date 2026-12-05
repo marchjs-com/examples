@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Aygıtın baktığı yöne dönen pusula: yön hareket algılayıcılarından, sürükleyerek çevrilen bir denemeden ya da senin değerinden gelir; bir hedef yön verilince kadranda işaretler ve \"40° sağa dönün\", sonra \"Rotada\" diye yol gösterir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "LostBird.tsx",
+      "src": "examples://components/device-compass/LostBird.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SunsetSpot.tsx",
+      "src": "examples://components/device-compass/SunsetSpot.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DeviceCompassLab.tsx",
+      "src": "examples://components/device-compass/DeviceCompassLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "DeviceCompassLab.test.tsx",
+      "src": "examples://components/device-compass/DeviceCompassLab.test.tsx"
+    }
+  ]
+}

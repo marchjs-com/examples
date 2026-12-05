@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Herhangi bir öğeyi (oynatıcı, harita, oyun tahtası) ya da tüm sayfayı tam ekrana alıp geri getiren tek düğme; Escape ve sistem düğmelerini izler, tam ekran olmayan yerde nedenini söyleyerek kapanır ya da gizlenir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "ArtFrame.tsx",
+      "src": "examples://components/fullscreen-button/ArtFrame.tsx"
+    },
+    {
+      "type": "code",
+      "name": "RouteMap.tsx",
+      "src": "examples://components/fullscreen-button/RouteMap.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FullscreenButtonLab.tsx",
+      "src": "examples://components/fullscreen-button/FullscreenButtonLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FullscreenButtonLab.test.tsx",
+      "src": "examples://components/fullscreen-button/FullscreenButtonLab.test.tsx"
+    }
+  ]
+}

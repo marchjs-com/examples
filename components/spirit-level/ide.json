@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Su terazisi: düz yatan telefon için yuvarlak kabarcık, kenarı üstünde duran için tüp; açılar hareket algılayıcılarından, sürükleyerek eğilen bir denemeden ya da senin değerlerinden gelir, düz olunca kabarcık ortaya oturur, renk değişir ve kısa bir titreşim verir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CrookedFrame.tsx",
+      "src": "examples://components/spirit-level/CrookedFrame.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ShelfInstall.tsx",
+      "src": "examples://components/spirit-level/ShelfInstall.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SpiritLevelLab.tsx",
+      "src": "examples://components/spirit-level/SpiritLevelLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "SpiritLevelLab.test.tsx",
+      "src": "examples://components/spirit-level/SpiritLevelLab.test.tsx"
+    }
+  ]
+}
