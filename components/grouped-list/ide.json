@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Yapışkan başlıklı gruplu liste: harfe ya da kendi anahtarına göre gruplar, katlanan başlıklar ve sayılar, A–Z rayı, tekli ya da çoklu seçim, gruplar arası sürükle bırak.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "FruitBasket.tsx",
+      "src": "examples://components/grouped-list/FruitBasket.tsx"
+    },
+    {
+      "type": "code",
+      "name": "TeamDirectory.tsx",
+      "src": "examples://components/grouped-list/TeamDirectory.tsx"
+    },
+    {
+      "type": "code",
+      "name": "GroupedListLab.tsx",
+      "src": "examples://components/grouped-list/GroupedListLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "GroupedListLab.test.tsx",
+      "src": "examples://components/grouped-list/GroupedListLab.test.tsx"
+    }
+  ]
+}

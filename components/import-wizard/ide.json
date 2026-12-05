@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "CSV, TSV ya da Excel dosyasını ya da yapıştırılan hücreleri bir şemanın kayıtlarına aktaran dört adımlı sihirbaz: yükle, sütunları eşle, hatalı hücreleri yerinde düzelt, ilerlemeyle içe aktar.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "BookShelfImport.tsx",
+      "src": "examples://components/import-wizard/BookShelfImport.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CustomerImport.tsx",
+      "src": "examples://components/import-wizard/CustomerImport.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ImportWizardLab.tsx",
+      "src": "examples://components/import-wizard/ImportWizardLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ImportWizardLab.test.tsx",
+      "src": "examples://components/import-wizard/ImportWizardLab.test.tsx"
+    }
+  ]
+}

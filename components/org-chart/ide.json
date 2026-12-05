@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kişi ağacı: fotoğraf, ad, unvan ve bağlı kişi sayısı; dallar kayarak açılıp kapanır, arama kişiyi bulur, fotoğrafı sürükleyerek yönetici değişir.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "StartupCrew.tsx",
+      "src": "examples://components/org-chart/StartupCrew.tsx"
+    },
+    {
+      "type": "code",
+      "name": "CompanyDirectory.tsx",
+      "src": "examples://components/org-chart/CompanyDirectory.tsx"
+    },
+    {
+      "type": "code",
+      "name": "OrgChartLab.tsx",
+      "src": "examples://components/org-chart/OrgChartLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "OrgChartLab.test.tsx",
+      "src": "examples://components/org-chart/OrgChartLab.test.tsx"
+    }
+  ]
+}

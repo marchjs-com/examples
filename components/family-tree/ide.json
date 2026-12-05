@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Kuşaklar yukarıdan aşağı: kişi ve eşi yan yana, çocuklar çiftin altında; seçilen kişinin soyu parlar, aileler kayarak katlanır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "CatPedigree.tsx",
+      "src": "examples://components/family-tree/CatPedigree.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FamilyArchive.tsx",
+      "src": "examples://components/family-tree/FamilyArchive.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FamilyTreeLab.tsx",
+      "src": "examples://components/family-tree/FamilyTreeLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "FamilyTreeLab.test.tsx",
+      "src": "examples://components/family-tree/FamilyTreeLab.test.tsx"
+    }
+  ]
+}

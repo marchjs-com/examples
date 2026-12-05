@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Ortada bir konu, iki yana renkli dallar: Enter, Tab, F2 ve Delete ile düzenlenir, oklarla gezilir, her değişiklik kayarak yerine oturur.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "StorySeeds.tsx",
+      "src": "examples://components/mind-map/StorySeeds.tsx"
+    },
+    {
+      "type": "code",
+      "name": "KickoffNotes.tsx",
+      "src": "examples://components/mind-map/KickoffNotes.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MindMapLab.tsx",
+      "src": "examples://components/mind-map/MindMapLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "MindMapLab.test.tsx",
+      "src": "examples://components/mind-map/MindMapLab.test.tsx"
+    }
+  ]
+}

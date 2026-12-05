@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Seçim yapılınca kayarak gelen toplu eylem çubuğu: kaç öge seçili, tümünü seç, temizle ve sığmayınca menüye geçen eylemler; kementle seçimle birlikte.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "StickerSheet.tsx",
+      "src": "examples://components/bulk-action-bar/StickerSheet.tsx"
+    },
+    {
+      "type": "code",
+      "name": "InboxTriage.tsx",
+      "src": "examples://components/bulk-action-bar/InboxTriage.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BulkActionBarLab.tsx",
+      "src": "examples://components/bulk-action-bar/BulkActionBarLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "BulkActionBarLab.test.tsx",
+      "src": "examples://components/bulk-action-bar/BulkActionBarLab.test.tsx"
+    }
+  ]
+}

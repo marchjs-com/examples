@@ -1,0 +1,26 @@
+{
+  "layout": "component",
+  "description": "Uzun listenin kenarındaki A–Z rayı: parmağı kaydırınca harfe atlar, balonda harfi gösterir, dokunsal tık verir; Türkçe alfabe, boş harfler soluk, kısa rayda noktalara katlanır.",
+  "sources": [
+    {
+      "type": "code",
+      "name": "AnimalAlphabet.tsx",
+      "src": "examples://components/index-rail/AnimalAlphabet.tsx"
+    },
+    {
+      "type": "code",
+      "name": "ContactsPhone.tsx",
+      "src": "examples://components/index-rail/ContactsPhone.tsx"
+    },
+    {
+      "type": "code",
+      "name": "IndexRailLab.tsx",
+      "src": "examples://components/index-rail/IndexRailLab.tsx"
+    },
+    {
+      "type": "code",
+      "name": "IndexRailLab.test.tsx",
+      "src": "examples://components/index-rail/IndexRailLab.test.tsx"
+    }
+  ]
+}
